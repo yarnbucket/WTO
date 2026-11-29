@@ -1,0 +1,31 @@
+{
+  "run_type": "sunday_6am_update",
+  "base_commit": "06c356e507673961c1c8756bec4ef79daf61d3ea",
+  "candidate_sha256": "ae2ea2fd2ed77e7efce21cb8d34946b0004abf5f799256f3b38e4dbb1cd12314",
+  "proposed_live_files": [
+    "ff26-nfl-lines-2026.json"
+  ],
+  "staging_files": [
+    "maintenance/staging/2026-11-29-sunday/candidate-records.json",
+    "maintenance/staging/2026-11-29-sunday/validation-report.json"
+  ],
+  "checks": {
+    "json_parse": true,
+    "week12_game_ids_preserved": true,
+    "change_scope_exact": true,
+    "teams_and_kickoffs_preserved": true,
+    "final_scores_and_grading": true,
+    "sunday_markets_complete_and_append_only": true,
+    "all_sunday_games_have_saved_pregame_projection": true,
+    "my_picks_untouched": true,
+    "preseason_excluded": true
+  },
+  "errors": [],
+  "unresolved_optional_fields": [
+    "Explicit archived closing spread/total/prices for the five repaired finals were unavailable; Last Verified grading is separate.",
+    "Full team box-score fields beyond total yards and turnovers were not available in the verified shared schedule source.",
+    "Sunday 90-minute inactive lists were not available at 6 AM ET.",
+    "Weather was not refreshed; Sunday weather is optional and did not block results or odds."
+  ],
+  "publish_decision": "publish"
+}

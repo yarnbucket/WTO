@@ -1,0 +1,40 @@
+{
+  "run_type": "sunday_6am_update",
+  "generated_at": "2026-11-29T11:10:40.513063+00:00",
+  "base_file_sha256": "8cad9df7a3af0bd3c0cec378d2f935913e05ed82bd78db0413b3bb1d8532a48e",
+  "candidate_file": "maintenance/staging/2026-11-29-sunday/candidate-records.json",
+  "result_repairs": [
+    "2026-W12-GB-LAR",
+    "2026-W12-CHI-DET",
+    "2026-W12-PHI-DAL",
+    "2026-W12-KC-BUF",
+    "2026-W12-DEN-PIT"
+  ],
+  "sunday_market_snapshots": [
+    "2026-W12-NYG-IND",
+    "2026-W12-BAL-HOU",
+    "2026-W12-ATL-MIN",
+    "2026-W12-NO-CIN",
+    "2026-W12-NYJ-MIA",
+    "2026-W12-TEN-JAX",
+    "2026-W12-NE-LAC",
+    "2026-W12-WAS-ARI",
+    "2026-W12-SEA-SF",
+    "2026-W12-LV-CLE"
+  ],
+  "sources": [
+    "https://www.nfl.com/schedules/2026/by-week/week-12",
+    "https://www.pro-football-reference.com/years/2026/games.htm",
+    "https://www.boydsbets.com/nfl-odds/",
+    "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+    "https://www.fantasypros.com/2026/11/the-primer-week-12-edition-2026-fantasy-football/"
+  ],
+  "weather": {
+    "status": "not_refreshed",
+    "reason": "Optional Sunday context did not block independently verified results and odds."
+  },
+  "inactive_lists": {
+    "status": "pending",
+    "reason": "Official 90-minute inactive lists were not yet available at the 6 AM run."
+  }
+}

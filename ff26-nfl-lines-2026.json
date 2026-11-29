@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-28T13:05:44.821Z",
+  "updated_at": "2026-11-29T11:10:40.513063+00:00",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -59130,9 +59130,9 @@
           "schedule_detail": "Wed, November 25th at 8:00 PM EST",
           "away": "GB",
           "home": "LAR",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 13,
+          "home_score": 26,
           "market_favorite": "LAR",
           "market_spread": -2.5,
           "market_total": 44.5,
@@ -59143,10 +59143,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "LAR",
+          "ats_winner": "LAR",
+          "total_result": "under",
+          "combined_points": 39,
           "market_snapshots": [
             {
               "favorite": "LAR",
@@ -59248,7 +59248,100 @@
           "opening_market_as_of": null,
           "price_provider": "bet365 via FOX Sports",
           "market_as_of": "2026-11-23T15:22:00-05:00",
-          "price_timestamp": null
+          "price_timestamp": null,
+          "verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_favorite": "LAR",
+          "grading_spread": -2.5,
+          "grading_total": 44.5,
+          "grading_provider": "bet365 via FOX Sports",
+          "grading_market_as_of": "2026-11-24T20:40:50.921Z",
+          "grading_verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Unavailable",
+          "postgame_summary": "Los Angeles broke a 13–13 halftime tie by scoring all 13 second-half points and won the turnover margin 3–1. WTO had no saved pregame projection for this game, so the forecast is not graded.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            },
+            {
+              "provider": "Pro-Football-Reference",
+              "url": "https://www.pro-football-reference.com/years/2026/games.htm",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T11:10:40.513063+00:00",
+            "reason": "No source-explicit archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.espn.com/nfl/game/_/gameId/401873079/packers-rams"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T11:10:40.513063+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.espn.com/nfl/game/_/gameId/401873079/packers-rams"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "Final scores were verified, but these sources did not explicitly identify a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "provider": "Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "away": {
+              "team": "GB",
+              "total_yards": 244,
+              "turnovers": 3
+            },
+            "home": {
+              "team": "LAR",
+              "total_yards": 373,
+              "turnovers": 1
+            },
+            "unavailable_fields": [
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards",
+              "third_down",
+              "red_zone",
+              "sacks_yards_lost"
+            ]
+          },
+          "postgame_evidence": {
+            "provider": "NFL and Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "metrics": {
+              "GB_total_yards": 244,
+              "GB_turnovers": 3,
+              "LAR_total_yards": 373,
+              "LAR_turnovers": 1,
+              "final_score": "LAR 26, GB 13"
+            },
+            "comparison_to_prediction": "had no saved pregame projection for this game, so the forecast is not graded."
+          }
         },
         {
           "game_id": "2026-W12-CHI-DET",
@@ -59257,9 +59350,9 @@
           "schedule_detail": "Thu, November 26th at 1:00 PM EST",
           "away": "CHI",
           "home": "DET",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 39,
+          "home_score": 35,
           "market_favorite": "CHI",
           "market_spread": -1.5,
           "market_total": 56.5,
@@ -59270,10 +59363,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "CHI",
+          "ats_winner": "CHI",
+          "total_result": "over",
+          "combined_points": 74,
           "market_snapshots": [
             {
               "favorite": "CHI",
@@ -59438,7 +59531,100 @@
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_favorite": "CHI",
+          "grading_spread": -1.5,
+          "grading_total": 56.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-11-26T16:59:35.754688+00:00",
+          "grading_verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Missed",
+          "postgame_summary": "Chicago won 39–35 even though Detroit gained 549 yards to Chicago's 458, with one turnover by each team; the available team totals do not support a narrower causal claim. WTO projected Detroit 27–25, so the winner call missed.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            },
+            {
+              "provider": "Pro-Football-Reference",
+              "url": "https://www.pro-football-reference.com/years/2026/games.htm",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T11:10:40.513063+00:00",
+            "reason": "No source-explicit archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T11:10:40.513063+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "Final scores were verified, but these sources did not explicitly identify a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "provider": "Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "away": {
+              "team": "CHI",
+              "total_yards": 458,
+              "turnovers": 1
+            },
+            "home": {
+              "team": "DET",
+              "total_yards": 549,
+              "turnovers": 1
+            },
+            "unavailable_fields": [
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards",
+              "third_down",
+              "red_zone",
+              "sacks_yards_lost"
+            ]
+          },
+          "postgame_evidence": {
+            "provider": "NFL and Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "metrics": {
+              "CHI_total_yards": 458,
+              "CHI_turnovers": 1,
+              "DET_total_yards": 549,
+              "DET_turnovers": 1,
+              "final_score": "DET 35, CHI 39"
+            },
+            "comparison_to_prediction": "projected Detroit 27–25, so the winner call missed."
+          }
         },
         {
           "game_id": "2026-W12-PHI-DAL",
@@ -59447,9 +59633,9 @@
           "schedule_detail": "Thu, November 26th at 4:30 PM EST",
           "away": "PHI",
           "home": "DAL",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 39,
+          "home_score": 38,
           "market_favorite": "DAL",
           "market_spread": -8.5,
           "market_total": 49.5,
@@ -59460,10 +59646,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "PHI",
+          "ats_winner": "PHI",
+          "total_result": "over",
+          "combined_points": 77,
           "market_snapshots": [
             {
               "favorite": "DAL",
@@ -59628,7 +59814,100 @@
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_favorite": "DAL",
+          "grading_spread": -8.5,
+          "grading_total": 49.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-11-26T16:59:35.775868+00:00",
+          "grading_verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Missed",
+          "postgame_summary": "Philadelphia scored 22 fourth-quarter points to turn a 31–17 deficit into a 39–38 win. WTO projected Dallas 30–22, so the winner and game shape missed.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            },
+            {
+              "provider": "Pro-Football-Reference",
+              "url": "https://www.pro-football-reference.com/years/2026/games.htm",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T11:10:40.513063+00:00",
+            "reason": "No source-explicit archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T11:10:40.513063+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "Final scores were verified, but these sources did not explicitly identify a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "provider": "Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "away": {
+              "team": "PHI",
+              "total_yards": 369,
+              "turnovers": 1
+            },
+            "home": {
+              "team": "DAL",
+              "total_yards": 416,
+              "turnovers": 1
+            },
+            "unavailable_fields": [
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards",
+              "third_down",
+              "red_zone",
+              "sacks_yards_lost"
+            ]
+          },
+          "postgame_evidence": {
+            "provider": "NFL and Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "metrics": {
+              "PHI_total_yards": 369,
+              "PHI_turnovers": 1,
+              "DAL_total_yards": 416,
+              "DAL_turnovers": 1,
+              "final_score": "DAL 38, PHI 39"
+            },
+            "comparison_to_prediction": "projected Dallas 30–22, so the winner and game shape missed."
+          }
         },
         {
           "game_id": "2026-W12-KC-BUF",
@@ -59637,9 +59916,9 @@
           "schedule_detail": "Thu, November 26th at 8:20 PM EST",
           "away": "KC",
           "home": "BUF",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 13,
           "market_favorite": "BUF",
           "market_spread": -3,
           "market_total": 45.5,
@@ -59650,10 +59929,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "BUF",
+          "ats_winner": "push",
+          "total_result": "under",
+          "combined_points": 23,
           "market_snapshots": [
             {
               "favorite": "BUF",
@@ -59818,7 +60097,100 @@
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_favorite": "BUF",
+          "grading_spread": -3,
+          "grading_total": 45.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-11-26T16:59:35.757711+00:00",
+          "grading_verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Partially Accurate",
+          "postgame_summary": "Buffalo held Kansas City to 10 points and won 13–10 despite two Bills turnovers and none by Kansas City. WTO correctly projected Buffalo by two, but its 26–24 score was far too high, making the call Partially Accurate.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            },
+            {
+              "provider": "Pro-Football-Reference",
+              "url": "https://www.pro-football-reference.com/years/2026/games.htm",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T11:10:40.513063+00:00",
+            "reason": "No source-explicit archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.espn.com/nfl/game/_/gameId/401873082/chiefs-bills"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T11:10:40.513063+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.espn.com/nfl/game/_/gameId/401873082/chiefs-bills"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "Final scores were verified, but these sources did not explicitly identify a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "provider": "Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "away": {
+              "team": "KC",
+              "total_yards": 241,
+              "turnovers": 0
+            },
+            "home": {
+              "team": "BUF",
+              "total_yards": 230,
+              "turnovers": 2
+            },
+            "unavailable_fields": [
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards",
+              "third_down",
+              "red_zone",
+              "sacks_yards_lost"
+            ]
+          },
+          "postgame_evidence": {
+            "provider": "NFL and Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "metrics": {
+              "KC_total_yards": 241,
+              "KC_turnovers": 0,
+              "BUF_total_yards": 230,
+              "BUF_turnovers": 2,
+              "final_score": "BUF 13, KC 10"
+            },
+            "comparison_to_prediction": "correctly projected Buffalo by two, but its 26–24 score was far too high, making the call Partially Accurate."
+          }
         },
         {
           "game_id": "2026-W12-DEN-PIT",
@@ -59827,9 +60199,9 @@
           "schedule_detail": "Fri, November 27th at 3:00 PM EST",
           "away": "DEN",
           "home": "PIT",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 5,
+          "home_score": 27,
           "market_favorite": "DEN",
           "market_spread": -4.5,
           "market_total": 36.5,
@@ -59840,10 +60212,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "PIT",
+          "ats_winner": "PIT",
+          "total_result": "under",
+          "combined_points": 32,
           "market_snapshots": [
             {
               "favorite": "DEN",
@@ -60008,7 +60380,100 @@
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_favorite": "DEN",
+          "grading_spread": -4.5,
+          "grading_total": 36.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-11-26T16:59:35.784149+00:00",
+          "grading_verified_at": "2026-11-29T11:10:40.513063+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Missed",
+          "postgame_summary": "Pittsburgh held Denver to 205 yards and benefited from a 3–1 turnover advantage in a 27–5 win. WTO projected Denver 21–20, so the winner, margin and scoring call missed.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            },
+            {
+              "provider": "Pro-Football-Reference",
+              "url": "https://www.pro-football-reference.com/years/2026/games.htm",
+              "verified_at": "2026-11-29T11:10:40.513063+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T11:10:40.513063+00:00",
+            "reason": "No source-explicit archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.espn.com/nfl/game/_/gameId/401873083/broncos-steelers"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T11:10:40.513063+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.espn.com/nfl/game/_/gameId/401873083/broncos-steelers"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "Final scores were verified, but these sources did not explicitly identify a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "provider": "Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "away": {
+              "team": "DEN",
+              "total_yards": 205,
+              "turnovers": 3
+            },
+            "home": {
+              "team": "PIT",
+              "total_yards": 247,
+              "turnovers": 1
+            },
+            "unavailable_fields": [
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards",
+              "third_down",
+              "red_zone",
+              "sacks_yards_lost"
+            ]
+          },
+          "postgame_evidence": {
+            "provider": "NFL and Pro-Football-Reference",
+            "source_url": "https://www.pro-football-reference.com/years/2026/games.htm",
+            "verified_at": "2026-11-29T11:10:40.513063+00:00",
+            "metrics": {
+              "DEN_total_yards": 205,
+              "DEN_turnovers": 3,
+              "PIT_total_yards": 247,
+              "PIT_turnovers": 1,
+              "final_score": "PIT 27, DEN 5"
+            },
+            "comparison_to_prediction": "projected Denver 21–20, so the winner, margin and scoring call missed."
+          }
         },
         {
           "game_id": "2026-W12-ATL-MIN",
@@ -60021,10 +60486,10 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "MIN",
-          "market_spread": -7,
+          "market_spread": -6.5,
           "market_total": 41.5,
-          "away_spread_price": -119,
-          "home_spread_price": -101,
+          "away_spread_price": -105,
+          "home_spread_price": -114,
           "over_price": -109,
           "under_price": -110,
           "closing_favorite": null,
@@ -60099,6 +60564,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "MIN",
+              "favorite_spread": -6.5,
+              "total": 41.5,
+              "away_spread": 6.5,
+              "home_spread": -6.5,
+              "away_spread_price": -105,
+              "home_spread_price": -114,
+              "over_price": -109,
+              "under_price": -110,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -60178,8 +60667,8 @@
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "market_verification_snapshots": [
             {
               "selected_quote": {
@@ -60218,6 +60707,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "MIN",
+                "favorite_spread": -6.5,
+                "total": 41.5,
+                "away_spread": 6.5,
+                "home_spread": -6.5,
+                "away_spread_price": -105,
+                "home_spread_price": -114,
+                "over_price": -109,
+                "under_price": -110,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ]
         },
@@ -60234,8 +60750,8 @@
           "market_favorite": "HOU",
           "market_spread": -6.5,
           "market_total": 47.5,
-          "away_spread_price": -107,
-          "home_spread_price": -112,
+          "away_spread_price": -105,
+          "home_spread_price": -114,
           "over_price": -106,
           "under_price": -113,
           "closing_favorite": null,
@@ -60310,6 +60826,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "HOU",
+              "favorite_spread": -6.5,
+              "total": 47.5,
+              "away_spread": 6.5,
+              "home_spread": -6.5,
+              "away_spread_price": -105,
+              "home_spread_price": -114,
+              "over_price": -106,
+              "under_price": -113,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -60389,8 +60929,8 @@
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "market_verification_snapshots": [
             {
               "selected_quote": {
@@ -60429,6 +60969,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "HOU",
+                "favorite_spread": -6.5,
+                "total": 47.5,
+                "away_spread": 6.5,
+                "home_spread": -6.5,
+                "away_spread_price": -105,
+                "home_spread_price": -114,
+                "over_price": -106,
+                "under_price": -113,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ]
         },
@@ -60443,12 +61010,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "CLE",
-          "market_spread": -4.5,
+          "market_spread": -6.0,
           "market_total": 38.5,
-          "away_spread_price": -114,
-          "home_spread_price": -105,
-          "over_price": -114,
-          "under_price": -106,
+          "away_spread_price": -110,
+          "home_spread_price": -109,
+          "over_price": -109,
+          "under_price": -110,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -60521,6 +61088,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "CLE",
+              "favorite_spread": -6.0,
+              "total": 38.5,
+              "away_spread": 6.0,
+              "home_spread": -6.0,
+              "away_spread_price": -110,
+              "home_spread_price": -109,
+              "over_price": -109,
+              "under_price": -110,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -60596,8 +61187,8 @@
             }
           ],
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "schedule_verification_snapshots": [
             {
               "previous_kickoff": "2026-11-29T13:00:00-05:00",
@@ -60645,6 +61236,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "CLE",
+                "favorite_spread": -6.0,
+                "total": 38.5,
+                "away_spread": 6.0,
+                "home_spread": -6.0,
+                "away_spread_price": -110,
+                "home_spread_price": -109,
+                "over_price": -109,
+                "under_price": -110,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ],
           "opening_favorite": "CLE",
@@ -60673,8 +61291,8 @@
           "market_favorite": "CIN",
           "market_spread": -9.5,
           "market_total": 48.5,
-          "away_spread_price": -105,
-          "home_spread_price": -115,
+          "away_spread_price": -109,
+          "home_spread_price": -110,
           "over_price": -109,
           "under_price": -110,
           "closing_favorite": null,
@@ -60749,6 +61367,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "CIN",
+              "favorite_spread": -9.5,
+              "total": 48.5,
+              "away_spread": 9.5,
+              "home_spread": -9.5,
+              "away_spread_price": -109,
+              "home_spread_price": -110,
+              "over_price": -109,
+              "under_price": -110,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -60828,8 +61470,8 @@
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "market_verification_snapshots": [
             {
               "selected_quote": {
@@ -60868,6 +61510,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "CIN",
+                "favorite_spread": -9.5,
+                "total": 48.5,
+                "away_spread": 9.5,
+                "home_spread": -9.5,
+                "away_spread_price": -109,
+                "home_spread_price": -110,
+                "over_price": -109,
+                "under_price": -110,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ]
         },
@@ -60960,6 +61629,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "NYG",
+              "favorite_spread": -5.5,
+              "total": 41.5,
+              "away_spread": -5.5,
+              "home_spread": 5.5,
+              "away_spread_price": -107,
+              "home_spread_price": -112,
+              "over_price": -111,
+              "under_price": -108,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -61039,8 +61732,8 @@
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "market_verification_snapshots": [
             {
               "selected_quote": {
@@ -61079,6 +61772,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "NYG",
+                "favorite_spread": -5.5,
+                "total": 41.5,
+                "away_spread": -5.5,
+                "home_spread": 5.5,
+                "away_spread_price": -107,
+                "home_spread_price": -112,
+                "over_price": -111,
+                "under_price": -108,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ]
         },
@@ -61095,8 +61815,8 @@
           "market_favorite": "NYJ",
           "market_spread": -5.5,
           "market_total": 39.5,
-          "away_spread_price": -106,
-          "home_spread_price": -113,
+          "away_spread_price": -110,
+          "home_spread_price": -109,
           "over_price": -117,
           "under_price": -103,
           "closing_favorite": null,
@@ -61171,6 +61891,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "NYJ",
+              "favorite_spread": -5.5,
+              "total": 39.5,
+              "away_spread": -5.5,
+              "home_spread": 5.5,
+              "away_spread_price": -110,
+              "home_spread_price": -109,
+              "over_price": -117,
+              "under_price": -103,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -61250,8 +61994,8 @@
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "market_verification_snapshots": [
             {
               "selected_quote": {
@@ -61290,6 +62034,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "NYJ",
+                "favorite_spread": -5.5,
+                "total": 39.5,
+                "away_spread": -5.5,
+                "home_spread": 5.5,
+                "away_spread_price": -110,
+                "home_spread_price": -109,
+                "over_price": -117,
+                "under_price": -103,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ]
         },
@@ -61304,10 +62075,10 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "JAX",
-          "market_spread": -14,
+          "market_spread": -14.0,
           "market_total": 48.5,
-          "away_spread_price": -112,
-          "home_spread_price": -107,
+          "away_spread_price": -115,
+          "home_spread_price": -105,
           "over_price": -105,
           "under_price": -115,
           "closing_favorite": null,
@@ -61382,6 +62153,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "JAX",
+              "favorite_spread": -14.0,
+              "total": 48.5,
+              "away_spread": 14.0,
+              "home_spread": -14.0,
+              "away_spread_price": -115,
+              "home_spread_price": -105,
+              "over_price": -105,
+              "under_price": -115,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -61457,8 +62252,8 @@
             }
           ],
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "schedule_verification_snapshots": [
             {
               "previous_kickoff": "2026-11-29T16:05:00-05:00",
@@ -61506,6 +62301,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "JAX",
+                "favorite_spread": -14.0,
+                "total": 48.5,
+                "away_spread": 14.0,
+                "home_spread": -14.0,
+                "away_spread_price": -115,
+                "home_spread_price": -105,
+                "over_price": -105,
+                "under_price": -115,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ],
           "opening_favorite": "JAX",
@@ -61533,11 +62355,11 @@
           "home_score": null,
           "market_favorite": "SEA",
           "market_spread": -1.5,
-          "market_total": 42.5,
+          "market_total": 41.5,
           "away_spread_price": -108,
           "home_spread_price": -111,
-          "over_price": -109,
-          "under_price": -110,
+          "over_price": -107,
+          "under_price": -113,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -61610,6 +62432,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "SEA",
+              "favorite_spread": -1.5,
+              "total": 41.5,
+              "away_spread": -1.5,
+              "home_spread": 1.5,
+              "away_spread_price": -108,
+              "home_spread_price": -111,
+              "over_price": -107,
+              "under_price": -113,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -61689,8 +62535,8 @@
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "market_verification_snapshots": [
             {
               "selected_quote": {
@@ -61729,6 +62575,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "SEA",
+                "favorite_spread": -1.5,
+                "total": 41.5,
+                "away_spread": -1.5,
+                "home_spread": 1.5,
+                "away_spread_price": -108,
+                "home_spread_price": -111,
+                "over_price": -107,
+                "under_price": -113,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ]
         },
@@ -61745,10 +62618,10 @@
           "market_favorite": "WAS",
           "market_spread": -6.5,
           "market_total": 41.5,
-          "away_spread_price": -118,
-          "home_spread_price": -102,
-          "over_price": -111,
-          "under_price": -108,
+          "away_spread_price": -113,
+          "home_spread_price": -106,
+          "over_price": -109,
+          "under_price": -110,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -61821,6 +62694,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "WAS",
+              "favorite_spread": -6.5,
+              "total": 41.5,
+              "away_spread": -6.5,
+              "home_spread": 6.5,
+              "away_spread_price": -113,
+              "home_spread_price": -106,
+              "over_price": -109,
+              "under_price": -110,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -61900,8 +62797,8 @@
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "market_verification_snapshots": [
             {
               "selected_quote": {
@@ -61940,6 +62837,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "WAS",
+                "favorite_spread": -6.5,
+                "total": 41.5,
+                "away_spread": -6.5,
+                "home_spread": 6.5,
+                "away_spread_price": -113,
+                "home_spread_price": -106,
+                "over_price": -109,
+                "under_price": -110,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ]
         },
@@ -61954,12 +62878,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "NE",
-          "market_spread": -3,
-          "market_total": 34.5,
-          "away_spread_price": -101,
-          "home_spread_price": -118,
-          "over_price": -116,
-          "under_price": -103,
+          "market_spread": -3.0,
+          "market_total": 35.5,
+          "away_spread_price": -118,
+          "home_spread_price": -101,
+          "over_price": -104,
+          "under_price": -116,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -62032,6 +62956,30 @@
               "market_scope": "full_game",
               "label": "Published sportsbook reference",
               "source_field_note": "Source page update timestamp; exact sportsbook quote timestamp unavailable."
+            },
+            {
+              "favorite": "NE",
+              "favorite_spread": -3.0,
+              "total": 35.5,
+              "away_spread": -3.0,
+              "home_spread": 3.0,
+              "away_spread_price": -118,
+              "home_spread_price": -101,
+              "over_price": -104,
+              "under_price": -116,
+              "provider": "DraftKings via BoydsBets",
+              "source_url": "https://www.boydsbets.com/nfl-odds/",
+              "captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+              "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+              "provider_timestamp": null,
+              "source_publication_at": "2026-11-28T22:42:00-05:00",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday checkpoint",
+              "unavailable_fields": [],
+              "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
             }
           ],
           "season_type": "REG",
@@ -62107,8 +63055,8 @@
             }
           ],
           "price_provider": "DraftKings via BoydsBets",
-          "market_as_of": "2026-11-28T02:39:00-05:00",
-          "price_timestamp": null,
+          "market_as_of": "2026-11-28T22:42:00-05:00",
+          "price_timestamp": "2026-11-29T11:10:40.513063+00:00",
           "schedule_verification_snapshots": [
             {
               "previous_kickoff": "2026-11-29T20:20:00-05:00",
@@ -62156,6 +63104,33 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            },
+            {
+              "selected_quote": {
+                "favorite": "NE",
+                "favorite_spread": -3.0,
+                "total": 35.5,
+                "away_spread": -3.0,
+                "home_spread": 3.0,
+                "away_spread_price": -118,
+                "home_spread_price": -101,
+                "over_price": -104,
+                "under_price": -116,
+                "provider": "DraftKings via BoydsBets",
+                "source_url": "https://www.boydsbets.com/nfl-odds/",
+                "captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "retrieved_at": "2026-11-29T11:10:40.513063+00:00",
+                "spread_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "total_captured_at": "2026-11-29T11:10:40.513063+00:00",
+                "provider_timestamp": null,
+                "source_publication_at": "2026-11-28T22:42:00-05:00",
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday checkpoint",
+                "unavailable_fields": [],
+                "source_field_note": "DraftKings column on the source board. Source page update timestamp is stored separately; native sportsbook quote timestamp unavailable."
+              },
+              "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
           ],
           "opening_favorite": "LAC",
