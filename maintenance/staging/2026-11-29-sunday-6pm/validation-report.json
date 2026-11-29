@@ -1,0 +1,32 @@
+{
+  "run_type": "sunday_6pm_final_conditional_recovery",
+  "base_commit": "7394bcf2deebfd6f86c5e2304d192a95a07fbd9a",
+  "candidate_sha256": "0b2b94fd27f36dfbceb4a607ad59a9f4adc7cd0c4509e7d3a4bf03dc175c12c1",
+  "proposed_live_files": [
+    "ff26-nfl-lines-2026.json"
+  ],
+  "staging_files": [
+    "maintenance/staging/2026-11-29-sunday-6pm/candidate-records.json",
+    "maintenance/staging/2026-11-29-sunday-6pm/validation-report.json"
+  ],
+  "checks": {
+    "json_parse": true,
+    "all_game_ids_preserved": true,
+    "change_scope_exact": true,
+    "six_finals_valid": true,
+    "nonfinal_games_untouched": true,
+    "immutable_market_histories_preserved": true,
+    "no_unverified_closes": true,
+    "grading_arithmetic_valid": true,
+    "my_picks_untouched": true,
+    "no_post_kickoff_market_or_prediction_created": true,
+    "preseason_excluded": true
+  },
+  "errors": [],
+  "unresolved_fields": [
+    "Explicit compatible closing spread/total/prices remain unavailable for the six new finals; Last Verified grading is separate.",
+    "Complete team box-score tables were not yet available from the checked shared sources; available verified metrics were captured.",
+    "The three late-window games and Sunday-night game were not final at the recovery cutoff and remain untouched for a later regular Sunday run."
+  ],
+  "publish_decision": "publish"
+}

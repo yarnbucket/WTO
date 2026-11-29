@@ -1,0 +1,28 @@
+{
+  "run_type": "sunday_6pm_final_conditional_recovery",
+  "generated_at": "2026-11-29T23:08:02.633186+00:00",
+  "base_commit": "7394bcf2deebfd6f86c5e2304d192a95a07fbd9a",
+  "base_file_sha256": "ae2ea2fd2ed77e7efce21cb8d34946b0004abf5f799256f3b38e4dbb1cd12314",
+  "result_repairs": [
+    "2026-W12-ATL-MIN",
+    "2026-W12-BAL-HOU",
+    "2026-W12-NO-CIN",
+    "2026-W12-NYG-IND",
+    "2026-W12-NYJ-MIA",
+    "2026-W12-TEN-JAX"
+  ],
+  "retry_scope": "Only newly available verified early-window finals; late-window and Sunday-night games were not treated as final.",
+  "sources": [
+    "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261129_BAL%40HOU/",
+    "https://www.footballdb.com/scores/index.html",
+    "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+    "https://www.sportsnet.ca/nfl/article/jets-get-first-win-in-miami-since-2014-over-reeling-dolphins/",
+    "https://www.sportsnet.ca/nfl/article/nfl-week-12-roundup-giants-rally-to-top-colts/",
+    "https://www.vikings.com/news/falcons-game-observations-takeaways-spark-flurry-in-4th-quarter-kirk-cousins-return"
+  ],
+  "prohibited_outputs": {
+    "post_kickoff_odds_created": false,
+    "post_kickoff_predictions_created": false,
+    "my_picks_changed": false
+  }
+}

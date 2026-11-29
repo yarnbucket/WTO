@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-29T11:10:40.513063+00:00",
+  "updated_at": "2026-11-29T23:08:02.633186+00:00",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -60482,9 +60482,9 @@
           "schedule_detail": "Sun, November 29th at 1:00 PM EST",
           "away": "ATL",
           "home": "MIN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 14,
+          "home_score": 28,
           "market_favorite": "MIN",
           "market_spread": -6.5,
           "market_total": 41.5,
@@ -60495,10 +60495,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "MIN",
+          "ats_winner": "MIN",
+          "total_result": "over",
+          "combined_points": 42,
           "market_snapshots": [
             {
               "favorite": "MIN",
@@ -60735,7 +60735,117 @@
               },
               "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_favorite": "MIN",
+          "grading_spread": -6.5,
+          "grading_total": 41.5,
+          "grading_provider": "DraftKings via BoydsBets",
+          "grading_market_as_of": "2026-11-29T11:10:40.513063+00:00",
+          "grading_verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Partially Accurate",
+          "postgame_summary": "Minnesota broke a 14–14 tie by forcing four Atlanta turnovers, including two that set up short fourth-quarter scoring drives. WTO correctly projected Minnesota to win and cover, but its Under lean missed when the teams combined for 42 points, making the call Partially Accurate.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            },
+            {
+              "provider": "independent recap/box score",
+              "url": "https://www.vikings.com/news/falcons-game-observations-takeaways-spark-flurry-in-4th-quarter-kirk-cousins-return",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T23:08:02.633186+00:00",
+            "reason": "No source-explicit compatible archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.boydsbets.com/nfl-odds/"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T23:08:02.633186+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.boydsbets.com/nfl-odds/"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "The final was verified, but no checked source explicitly labeled a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.vikings.com/news/falcons-game-observations-takeaways-spark-flurry-in-4th-quarter-kirk-cousins-return"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "available_metrics": {
+              "ATL_turnovers": 4,
+              "ATL_rushing_yards": 197,
+              "Bijan_Robinson_rushing": "27 carries, 151 yards"
+            },
+            "unavailable_fields": [
+              "complete_team_box_score",
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards_by_team",
+              "turnovers_by_team",
+              "third_down_by_team",
+              "red_zone_by_team",
+              "sacks_yards_lost_by_team"
+            ]
+          },
+          "postgame_evidence": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.vikings.com/news/falcons-game-observations-takeaways-spark-flurry-in-4th-quarter-kirk-cousins-return"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "scope": "this_game_only",
+            "metrics": {
+              "ATL_turnovers": 4,
+              "ATL_rushing_yards": 197,
+              "Bijan_Robinson_rushing": "27 carries, 151 yards",
+              "final_score": "ATL 14, MIN 28"
+            },
+            "grading_market": {
+              "favorite": "MIN",
+              "spread": -6.5,
+              "total": 41.5,
+              "provider": "DraftKings via BoydsBets",
+              "market_as_of": "2026-11-29T11:10:40.513063+00:00",
+              "line_type": "latest_verified_pregame_snapshot"
+            },
+            "grade": "Partially Accurate"
+          }
         },
         {
           "game_id": "2026-W12-BAL-HOU",
@@ -60744,9 +60854,9 @@
           "schedule_detail": "Sun, November 29th at 1:00 PM EST",
           "away": "BAL",
           "home": "HOU",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 23,
+          "home_score": 26,
           "market_favorite": "HOU",
           "market_spread": -6.5,
           "market_total": 47.5,
@@ -60757,10 +60867,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "HOU",
+          "ats_winner": "BAL",
+          "total_result": "over",
+          "combined_points": 49,
           "market_snapshots": [
             {
               "favorite": "HOU",
@@ -60997,7 +61107,119 @@
               },
               "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_favorite": "HOU",
+          "grading_spread": -6.5,
+          "grading_total": 47.5,
+          "grading_provider": "DraftKings via BoydsBets",
+          "grading_market_as_of": "2026-11-29T11:10:40.513063+00:00",
+          "grading_verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Partially Accurate",
+          "postgame_summary": "Houston erased a 10-point deficit and won in overtime on Ka'imi Fairbairn's 57-yard field goal after C.J. Stroud threw for 346 yards and two touchdowns. WTO got Houston's winner and the Over right, but Houston did not cover the stored 6.5-point grading spread, so the call was Partially Accurate.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            },
+            {
+              "provider": "independent recap/box score",
+              "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261129_BAL%40HOU/",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T23:08:02.633186+00:00",
+            "reason": "No source-explicit compatible archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.boydsbets.com/nfl-odds/"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T23:08:02.633186+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.boydsbets.com/nfl-odds/"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "The final was verified, but no checked source explicitly labeled a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261129_BAL%40HOU/"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "available_metrics": {
+              "C.J._Stroud_passing_yards": 346,
+              "C.J._Stroud_passing_touchdowns": 2,
+              "winning_field_goal_yards": 57,
+              "overtime": true
+            },
+            "unavailable_fields": [
+              "complete_team_box_score",
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards_by_team",
+              "turnovers_by_team",
+              "third_down_by_team",
+              "red_zone_by_team",
+              "sacks_yards_lost_by_team"
+            ]
+          },
+          "postgame_evidence": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261129_BAL%40HOU/"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "scope": "this_game_only",
+            "metrics": {
+              "C.J._Stroud_passing_yards": 346,
+              "C.J._Stroud_passing_touchdowns": 2,
+              "winning_field_goal_yards": 57,
+              "overtime": true,
+              "final_score": "BAL 23, HOU 26"
+            },
+            "grading_market": {
+              "favorite": "HOU",
+              "spread": -6.5,
+              "total": 47.5,
+              "provider": "DraftKings via BoydsBets",
+              "market_as_of": "2026-11-29T11:10:40.513063+00:00",
+              "line_type": "latest_verified_pregame_snapshot"
+            },
+            "grade": "Partially Accurate"
+          }
         },
         {
           "game_id": "2026-W12-LV-CLE",
@@ -61285,9 +61507,9 @@
           "schedule_detail": "Sun, November 29th at 1:00 PM EST",
           "away": "NO",
           "home": "CIN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 9,
+          "home_score": 19,
           "market_favorite": "CIN",
           "market_spread": -9.5,
           "market_total": 48.5,
@@ -61298,10 +61520,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "CIN",
+          "ats_winner": "CIN",
+          "total_result": "under",
+          "combined_points": 28,
           "market_snapshots": [
             {
               "favorite": "CIN",
@@ -61538,7 +61760,121 @@
               },
               "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_favorite": "CIN",
+          "grading_spread": -9.5,
+          "grading_total": 48.5,
+          "grading_provider": "DraftKings via BoydsBets",
+          "grading_market_as_of": "2026-11-29T11:10:40.513063+00:00",
+          "grading_verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Partially Accurate",
+          "postgame_summary": "Cincinnati controlled the rain-soaked game with 34 rushes for 126 yards, while New Orleans repeatedly failed in short yardage and went 0-for-4 on fourth down. WTO correctly called Cincinnati to win and cover, but its Over lean missed badly, making the call Partially Accurate.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            },
+            {
+              "provider": "independent recap/box score",
+              "url": "https://www.footballdb.com/scores/index.html",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T23:08:02.633186+00:00",
+            "reason": "No source-explicit compatible archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.boydsbets.com/nfl-odds/"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T23:08:02.633186+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.boydsbets.com/nfl-odds/"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "The final was verified, but no checked source explicitly labeled a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.footballdb.com/scores/index.html"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "available_metrics": {
+              "CIN_rushes": 34,
+              "CIN_rushing_yards": 126,
+              "NO_third_down_before_final_drive": "4/13",
+              "NO_fourth_down": "0/4",
+              "NO_red_zone_before_final_drive": "0/3"
+            },
+            "unavailable_fields": [
+              "complete_team_box_score",
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards_by_team",
+              "turnovers_by_team",
+              "third_down_by_team",
+              "red_zone_by_team",
+              "sacks_yards_lost_by_team"
+            ]
+          },
+          "postgame_evidence": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.footballdb.com/scores/index.html"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "scope": "this_game_only",
+            "metrics": {
+              "CIN_rushes": 34,
+              "CIN_rushing_yards": 126,
+              "NO_third_down_before_final_drive": "4/13",
+              "NO_fourth_down": "0/4",
+              "NO_red_zone_before_final_drive": "0/3",
+              "final_score": "NO 9, CIN 19"
+            },
+            "grading_market": {
+              "favorite": "CIN",
+              "spread": -9.5,
+              "total": 48.5,
+              "provider": "DraftKings via BoydsBets",
+              "market_as_of": "2026-11-29T11:10:40.513063+00:00",
+              "line_type": "latest_verified_pregame_snapshot"
+            },
+            "grade": "Partially Accurate"
+          }
         },
         {
           "game_id": "2026-W12-NYG-IND",
@@ -61547,9 +61883,9 @@
           "schedule_detail": "Sun, November 29th at 1:00 PM EST",
           "away": "NYG",
           "home": "IND",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 34,
+          "home_score": 30,
           "market_favorite": "NYG",
           "market_spread": -5.5,
           "market_total": 41.5,
@@ -61560,10 +61896,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "NYG",
+          "ats_winner": "IND",
+          "total_result": "over",
+          "combined_points": 64,
           "market_snapshots": [
             {
               "favorite": "NYG",
@@ -61800,7 +62136,117 @@
               },
               "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_favorite": "NYG",
+          "grading_spread": -5.5,
+          "grading_total": 41.5,
+          "grading_provider": "DraftKings via BoydsBets",
+          "grading_market_as_of": "2026-11-29T11:10:40.513063+00:00",
+          "grading_verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Partially Accurate",
+          "postgame_summary": "The Giants erased a 10-point fourth-quarter deficit with two touchdowns in 184 seconds, including Xavier Gipson's decisive punt-return score. WTO got the Giants winner and the Over right; its stored ATS call was NO EDGE and the Giants did not cover 5.5, so the call was Partially Accurate.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            },
+            {
+              "provider": "independent recap/box score",
+              "url": "https://www.sportsnet.ca/nfl/article/nfl-week-12-roundup-giants-rally-to-top-colts/",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T23:08:02.633186+00:00",
+            "reason": "No source-explicit compatible archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.boydsbets.com/nfl-odds/"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T23:08:02.633186+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.boydsbets.com/nfl-odds/"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "The final was verified, but no checked source explicitly labeled a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.sportsnet.ca/nfl/article/nfl-week-12-roundup-giants-rally-to-top-colts/"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "available_metrics": {
+              "J.J._McCarthy_passing_yards": 268,
+              "Jonathan_Taylor_rushing_yards": 133,
+              "Xavier_Gipson_touchdowns": "one rushing, one punt return"
+            },
+            "unavailable_fields": [
+              "complete_team_box_score",
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards_by_team",
+              "turnovers_by_team",
+              "third_down_by_team",
+              "red_zone_by_team",
+              "sacks_yards_lost_by_team"
+            ]
+          },
+          "postgame_evidence": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.sportsnet.ca/nfl/article/nfl-week-12-roundup-giants-rally-to-top-colts/"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "scope": "this_game_only",
+            "metrics": {
+              "J.J._McCarthy_passing_yards": 268,
+              "Jonathan_Taylor_rushing_yards": 133,
+              "Xavier_Gipson_touchdowns": "one rushing, one punt return",
+              "final_score": "NYG 34, IND 30"
+            },
+            "grading_market": {
+              "favorite": "NYG",
+              "spread": -5.5,
+              "total": 41.5,
+              "provider": "DraftKings via BoydsBets",
+              "market_as_of": "2026-11-29T11:10:40.513063+00:00",
+              "line_type": "latest_verified_pregame_snapshot"
+            },
+            "grade": "Partially Accurate"
+          }
         },
         {
           "game_id": "2026-W12-NYJ-MIA",
@@ -61809,9 +62255,9 @@
           "schedule_detail": "Sun, November 29th at 1:00 PM EST",
           "away": "NYJ",
           "home": "MIA",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 23,
+          "home_score": 12,
           "market_favorite": "NYJ",
           "market_spread": -5.5,
           "market_total": 39.5,
@@ -61822,10 +62268,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "NYJ",
+          "ats_winner": "NYJ",
+          "total_result": "under",
+          "combined_points": 35,
           "market_snapshots": [
             {
               "favorite": "NYJ",
@@ -62062,7 +62508,117 @@
               },
               "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_favorite": "NYJ",
+          "grading_spread": -5.5,
+          "grading_total": 39.5,
+          "grading_provider": "DraftKings via BoydsBets",
+          "grading_market_as_of": "2026-11-29T11:10:40.513063+00:00",
+          "grading_verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Missed",
+          "postgame_summary": "Geno Smith threw for 243 yards and a touchdown, and Isaiah Davis' 93-yard kickoff return set up another Jets score in a 23–12 win. WTO's Under lean hit, but its straight-up projection was NO EDGE and its Miami ATS lean missed, so the overall call was Missed.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            },
+            {
+              "provider": "independent recap/box score",
+              "url": "https://www.sportsnet.ca/nfl/article/jets-get-first-win-in-miami-since-2014-over-reeling-dolphins/",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T23:08:02.633186+00:00",
+            "reason": "No source-explicit compatible archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.boydsbets.com/nfl-odds/"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T23:08:02.633186+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.boydsbets.com/nfl-odds/"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "The final was verified, but no checked source explicitly labeled a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.sportsnet.ca/nfl/article/jets-get-first-win-in-miami-since-2014-over-reeling-dolphins/"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "available_metrics": {
+              "Geno_Smith_passing_yards": 243,
+              "Geno_Smith_passing_touchdowns": 1,
+              "Isaiah_Davis_kick_return_yards": 93
+            },
+            "unavailable_fields": [
+              "complete_team_box_score",
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards_by_team",
+              "turnovers_by_team",
+              "third_down_by_team",
+              "red_zone_by_team",
+              "sacks_yards_lost_by_team"
+            ]
+          },
+          "postgame_evidence": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.sportsnet.ca/nfl/article/jets-get-first-win-in-miami-since-2014-over-reeling-dolphins/"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "scope": "this_game_only",
+            "metrics": {
+              "Geno_Smith_passing_yards": 243,
+              "Geno_Smith_passing_touchdowns": 1,
+              "Isaiah_Davis_kick_return_yards": 93,
+              "final_score": "NYJ 23, MIA 12"
+            },
+            "grading_market": {
+              "favorite": "NYJ",
+              "spread": -5.5,
+              "total": 39.5,
+              "provider": "DraftKings via BoydsBets",
+              "market_as_of": "2026-11-29T11:10:40.513063+00:00",
+              "line_type": "latest_verified_pregame_snapshot"
+            },
+            "grade": "Missed"
+          }
         },
         {
           "game_id": "2026-W12-TEN-JAX",
@@ -62071,9 +62627,9 @@
           "schedule_detail": "Official flexed kickoff 2026-11-29T13:00:00-05:00",
           "away": "TEN",
           "home": "JAX",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 20,
+          "home_score": 37,
           "market_favorite": "JAX",
           "market_spread": -14.0,
           "market_total": 48.5,
@@ -62084,10 +62640,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "JAX",
+          "ats_winner": "JAX",
+          "total_result": "over",
+          "combined_points": 57,
           "market_snapshots": [
             {
               "favorite": "JAX",
@@ -62341,7 +62897,119 @@
           "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090",
           "opening_verified_at": "2026-11-26T16:59:40.553679+00:00",
           "opening_line_type": "explicit_sportsbook_open",
-          "opening_market_as_of": null
+          "opening_market_as_of": null,
+          "verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_favorite": "JAX",
+          "grading_spread": -14.0,
+          "grading_total": 48.5,
+          "grading_provider": "DraftKings via BoydsBets",
+          "grading_market_as_of": "2026-11-29T11:10:40.513063+00:00",
+          "grading_verified_at": "2026-11-29T23:08:02.633186+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_provider": null,
+          "closing_timestamp": null,
+          "prediction_grade": "Partially Accurate",
+          "postgame_summary": "Jacksonville scored touchdowns on its first four possessions, with Chris Rodriguez Jr. rushing for three first-half scores, and built a lead Tennessee could not erase. WTO correctly called Jacksonville to win and cover, but its Under lean missed the 57-point total, making the call Partially Accurate.",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            },
+            {
+              "provider": "independent recap/box score",
+              "url": "https://www.footballdb.com/scores/index.html",
+              "verified_at": "2026-11-29T23:08:02.633186+00:00"
+            }
+          ],
+          "closing_unavailable": {
+            "checked_at": "2026-11-29T23:08:02.633186+00:00",
+            "reason": "No source-explicit compatible archived closing spread, total and prices were verified. The latest stored verified pregame snapshot is used only for grading and remains labeled Last Verified.",
+            "attempted_sources": [
+              "https://www.nfl.com/schedules/2026/by-week/week-12",
+              "https://www.pro-football-reference.com/years/2026/games.htm",
+              "https://www.boydsbets.com/nfl-odds/"
+            ]
+          },
+          "closing_followups": [
+            {
+              "checked_at": "2026-11-29T23:08:02.633186+00:00",
+              "attempted_sources": [
+                "https://www.nfl.com/schedules/2026/by-week/week-12",
+                "https://www.pro-football-reference.com/years/2026/games.htm",
+                "https://www.boydsbets.com/nfl-odds/"
+              ],
+              "unavailable_fields": [
+                "closing_favorite",
+                "closing_spread",
+                "closing_total",
+                "closing_away_spread_price",
+                "closing_home_spread_price",
+                "closing_over_price",
+                "closing_under_price"
+              ],
+              "reason": "The final was verified, but no checked source explicitly labeled a compatible archived closing market. Last Verified grading remains separate."
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.footballdb.com/scores/index.html"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "available_metrics": {
+              "Trevor_Lawrence_passing": "25/31, 258 yards",
+              "Chris_Rodriguez_rushing_touchdowns_first_half": 3,
+              "Cam_Ward_passing_yards": 253,
+              "Carnell_Tate_receiving": "8 receptions, 141 yards"
+            },
+            "unavailable_fields": [
+              "complete_team_box_score",
+              "first_downs",
+              "net_passing_yards",
+              "rushing_yards_by_team",
+              "turnovers_by_team",
+              "third_down_by_team",
+              "red_zone_by_team",
+              "sacks_yards_lost_by_team"
+            ]
+          },
+          "postgame_evidence": {
+            "providers": [
+              "NFL",
+              "independent recap/box score"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+              "https://www.footballdb.com/scores/index.html"
+            ],
+            "verified_at": "2026-11-29T23:08:02.633186+00:00",
+            "scope": "this_game_only",
+            "metrics": {
+              "Trevor_Lawrence_passing": "25/31, 258 yards",
+              "Chris_Rodriguez_rushing_touchdowns_first_half": 3,
+              "Cam_Ward_passing_yards": 253,
+              "Carnell_Tate_receiving": "8 receptions, 141 yards",
+              "final_score": "TEN 20, JAX 37"
+            },
+            "grading_market": {
+              "favorite": "JAX",
+              "spread": -14.0,
+              "total": 48.5,
+              "provider": "DraftKings via BoydsBets",
+              "market_as_of": "2026-11-29T11:10:40.513063+00:00",
+              "line_type": "latest_verified_pregame_snapshot"
+            },
+            "grade": "Partially Accurate"
+          }
         },
         {
           "game_id": "2026-W12-SEA-SF",
