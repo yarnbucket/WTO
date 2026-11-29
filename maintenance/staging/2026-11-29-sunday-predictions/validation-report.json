@@ -1,0 +1,23 @@
+{
+  "base_commit": "76fc34f63d5bfa30f75fab269ee850ef31dca80e",
+  "generated_at": "2026-11-29T11:14:08.015372+00:00",
+  "changed_file": "wto-game-insights-2026.json",
+  "changed_games": [
+    "2026-W12-NE-LAC",
+    "2026-W12-SEA-SF"
+  ],
+  "checks": {
+    "append_only": true,
+    "earlier_revisions_preserved": true,
+    "scores_unchanged": true,
+    "model_version_unchanged": true,
+    "generated_before_kickoff": true,
+    "official_status_source_present": true,
+    "my_picks_untouched": true
+  },
+  "publish_decision": "publish",
+  "unavailable_fields": [
+    "Official 90-minute inactive lists pending",
+    "No approved injury point adjustment"
+  ]
+}
