@@ -1,0 +1,27 @@
+{
+  "base_commit": "b124a3dd7b881d53345828d3d9efefba79efc290",
+  "base_blob": "f8a9108c274096812e366bf14c5036173fe89d6f",
+  "published_ledger_blob": "2c9a6066d479aa903b8f1fd90c586062bb816e99",
+  "checked_at": "2026-12-01T14:02:56.418Z",
+  "game_ids": [
+    "2026-W12-LV-CLE",
+    "2026-W12-SEA-SF",
+    "2026-W12-WAS-ARI",
+    "2026-W12-NE-LAC",
+    "2026-W12-CAR-TB"
+  ],
+  "coverage": "16/16 final scores",
+  "source_urls": [
+    "https://www.nfl.com/schedules?cardtapp_external_id=6574706e-b2e5-4464-8a24-e1cccecee124.vz9zne",
+    "https://gidstats.com/nfl/scores/"
+  ],
+  "unresolved": [
+    "closing markets and fallback grading provenance",
+    "box scores for five new finals",
+    "team aggregates",
+    "spread tracker",
+    "highlights",
+    "deployment"
+  ],
+  "validation": "base and candidate blob SHA matched; all 16 score pairs checked; existing final records unchanged"
+}

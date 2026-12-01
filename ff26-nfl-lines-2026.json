@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-11-29T23:08:02.633186+00:00",
+  "updated_at": "2026-12-01T14:02:56.418Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -61228,11 +61228,11 @@
           "schedule_detail": "Official flexed kickoff 2026-11-29T20:20:00-05:00",
           "away": "LV",
           "home": "CLE",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 16,
+          "home_score": 13,
           "market_favorite": "CLE",
-          "market_spread": -6.0,
+          "market_spread": -6,
           "market_total": 38.5,
           "away_spread_price": -110,
           "home_spread_price": -109,
@@ -61241,10 +61241,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "LV",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 29,
           "market_snapshots": [
             {
               "favorite": "CLE",
@@ -61313,10 +61313,10 @@
             },
             {
               "favorite": "CLE",
-              "favorite_spread": -6.0,
+              "favorite_spread": -6,
               "total": 38.5,
-              "away_spread": 6.0,
-              "home_spread": -6.0,
+              "away_spread": 6,
+              "home_spread": -6,
               "away_spread_price": -110,
               "home_spread_price": -109,
               "over_price": -109,
@@ -61462,10 +61462,10 @@
             {
               "selected_quote": {
                 "favorite": "CLE",
-                "favorite_spread": -6.0,
+                "favorite_spread": -6,
                 "total": 38.5,
-                "away_spread": 6.0,
-                "home_spread": -6.0,
+                "away_spread": 6,
+                "home_spread": -6,
                 "away_spread_price": -110,
                 "home_spread_price": -109,
                 "over_price": -109,
@@ -61498,7 +61498,20 @@
           "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873086",
           "opening_verified_at": "2026-11-26T16:59:35.799683+00:00",
           "opening_line_type": "explicit_sportsbook_open",
-          "opening_market_as_of": null
+          "opening_market_as_of": null,
+          "verified_at": "2026-12-01T14:02:56.418Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules?cardtapp_external_id=6574706e-b2e5-4464-8a24-e1cccecee124.vz9zne",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            },
+            {
+              "provider": "GidStats",
+              "url": "https://gidstats.com/nfl/scores/",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W12-NO-CIN",
@@ -62631,7 +62644,7 @@
           "away_score": 20,
           "home_score": 37,
           "market_favorite": "JAX",
-          "market_spread": -14.0,
+          "market_spread": -14,
           "market_total": 48.5,
           "away_spread_price": -115,
           "home_spread_price": -105,
@@ -62712,10 +62725,10 @@
             },
             {
               "favorite": "JAX",
-              "favorite_spread": -14.0,
+              "favorite_spread": -14,
               "total": 48.5,
-              "away_spread": 14.0,
-              "home_spread": -14.0,
+              "away_spread": 14,
+              "home_spread": -14,
               "away_spread_price": -115,
               "home_spread_price": -105,
               "over_price": -105,
@@ -62861,10 +62874,10 @@
             {
               "selected_quote": {
                 "favorite": "JAX",
-                "favorite_spread": -14.0,
+                "favorite_spread": -14,
                 "total": 48.5,
-                "away_spread": 14.0,
-                "home_spread": -14.0,
+                "away_spread": 14,
+                "home_spread": -14,
                 "away_spread_price": -115,
                 "home_spread_price": -105,
                 "over_price": -105,
@@ -62900,7 +62913,7 @@
           "opening_market_as_of": null,
           "verified_at": "2026-11-29T23:08:02.633186+00:00",
           "grading_favorite": "JAX",
-          "grading_spread": -14.0,
+          "grading_spread": -14,
           "grading_total": 48.5,
           "grading_provider": "DraftKings via BoydsBets",
           "grading_market_as_of": "2026-11-29T11:10:40.513063+00:00",
@@ -63002,7 +63015,7 @@
             },
             "grading_market": {
               "favorite": "JAX",
-              "spread": -14.0,
+              "spread": -14,
               "total": 48.5,
               "provider": "DraftKings via BoydsBets",
               "market_as_of": "2026-11-29T11:10:40.513063+00:00",
@@ -63018,9 +63031,9 @@
           "schedule_detail": "Sun, November 29th at 4:25 PM EST",
           "away": "SEA",
           "home": "SF",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 17,
+          "home_score": 20,
           "market_favorite": "SEA",
           "market_spread": -1.5,
           "market_total": 41.5,
@@ -63031,10 +63044,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "SF",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 37,
           "market_snapshots": [
             {
               "favorite": "SF",
@@ -63271,6 +63284,19 @@
               },
               "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
+          ],
+          "verified_at": "2026-12-01T14:02:56.418Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules?cardtapp_external_id=6574706e-b2e5-4464-8a24-e1cccecee124.vz9zne",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            },
+            {
+              "provider": "GidStats",
+              "url": "https://gidstats.com/nfl/scores/",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            }
           ]
         },
         {
@@ -63280,9 +63306,9 @@
           "schedule_detail": "Sun, November 29th at 4:25 PM EST",
           "away": "WAS",
           "home": "ARI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 27,
+          "home_score": 17,
           "market_favorite": "WAS",
           "market_spread": -6.5,
           "market_total": 41.5,
@@ -63293,10 +63319,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "WAS",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 44,
           "market_snapshots": [
             {
               "favorite": "WAS",
@@ -63533,6 +63559,19 @@
               },
               "selection_reason": "Latest validated single-provider full-game Sunday observation selected; earlier immutable observations preserved."
             }
+          ],
+          "verified_at": "2026-12-01T14:02:56.418Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules?cardtapp_external_id=6574706e-b2e5-4464-8a24-e1cccecee124.vz9zne",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            },
+            {
+              "provider": "GidStats",
+              "url": "https://gidstats.com/nfl/scores/",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            }
           ]
         },
         {
@@ -63542,11 +63581,11 @@
           "schedule_detail": "Official flexed kickoff 2026-11-29T16:05:00-05:00",
           "away": "NE",
           "home": "LAC",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 35,
+          "home_score": 10,
           "market_favorite": "NE",
-          "market_spread": -3.0,
+          "market_spread": -3,
           "market_total": 35.5,
           "away_spread_price": -118,
           "home_spread_price": -101,
@@ -63555,10 +63594,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "NE",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 45,
           "market_snapshots": [
             {
               "favorite": "LAC",
@@ -63627,10 +63666,10 @@
             },
             {
               "favorite": "NE",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 35.5,
-              "away_spread": -3.0,
-              "home_spread": 3.0,
+              "away_spread": -3,
+              "home_spread": 3,
               "away_spread_price": -118,
               "home_spread_price": -101,
               "over_price": -104,
@@ -63776,10 +63815,10 @@
             {
               "selected_quote": {
                 "favorite": "NE",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 35.5,
-                "away_spread": -3.0,
-                "home_spread": 3.0,
+                "away_spread": -3,
+                "home_spread": 3,
                 "away_spread_price": -118,
                 "home_spread_price": -101,
                 "over_price": -104,
@@ -63812,7 +63851,20 @@
           "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093",
           "opening_verified_at": "2026-11-26T16:59:40.620395+00:00",
           "opening_line_type": "explicit_sportsbook_open",
-          "opening_market_as_of": null
+          "opening_market_as_of": null,
+          "verified_at": "2026-12-01T14:02:56.418Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules?cardtapp_external_id=6574706e-b2e5-4464-8a24-e1cccecee124.vz9zne",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            },
+            {
+              "provider": "GidStats",
+              "url": "https://gidstats.com/nfl/scores/",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W12-CAR-TB",
@@ -63821,9 +63873,9 @@
           "schedule_detail": "Mon, November 30th at 8:15 PM EST",
           "away": "CAR",
           "home": "TB",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 38,
+          "home_score": 20,
           "market_favorite": "TB",
           "market_spread": -3,
           "market_total": 43.5,
@@ -63834,10 +63886,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "CAR",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 58,
           "market_snapshots": [
             {
               "favorite": "TB",
@@ -64022,6 +64074,19 @@
               },
               "earlier_board_retrieved_at": "2026-11-26T16:59:30.957347+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation selected. Prior published reference was a different sportsbook and report date; not treated as same-book line movement."
+            }
+          ],
+          "verified_at": "2026-12-01T14:02:56.418Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules?cardtapp_external_id=6574706e-b2e5-4464-8a24-e1cccecee124.vz9zne",
+              "verified_at": "2026-12-01T14:02:56.418Z"
+            },
+            {
+              "provider": "GidStats",
+              "url": "https://gidstats.com/nfl/scores/",
+              "verified_at": "2026-12-01T14:02:56.418Z"
             }
           ]
         }
