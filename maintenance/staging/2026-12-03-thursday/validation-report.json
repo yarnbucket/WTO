@@ -1,0 +1,331 @@
+{
+  "base_commit": "a34c9ac14ceadbaf439e0b8c0aa33ab03730b626",
+  "generated_at": "2026-12-03T16:59:06.582301+00:00",
+  "provider": "DraftKings via ESPN",
+  "market_changes": [
+    {
+      "game_id": "2026-W13-KC-LAR",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "KC",
+        "market_spread": -1.5,
+        "market_total": 43.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:03.047371+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-SF-NYG",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "SF",
+        "market_spread": -6.5,
+        "market_total": 46.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:03.057028+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-CIN-CLE",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "CIN",
+        "market_spread": -7,
+        "market_total": 41.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:02.928173+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-DET-ATL",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "DET",
+        "market_spread": -4.5,
+        "market_total": 54.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:03.043102+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-GB-NO",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "GB",
+        "market_spread": -5.5,
+        "market_total": 43.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:02.967810+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-JAX-CHI",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "CHI",
+        "market_spread": -3,
+        "market_total": 45.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:03.038205+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-LAC-TB",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "TB",
+        "market_spread": -6.5,
+        "market_total": 40.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:03.009242+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-WAS-TEN",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "WAS",
+        "market_spread": -3.5,
+        "market_total": 44.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:03.087957+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-MIA-DEN",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "DEN",
+        "market_spread": -16.5,
+        "market_total": 36.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:06.368637+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-PHI-ARI",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "PHI",
+        "market_spread": -4.5,
+        "market_total": 38.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:06.410904+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-BUF-NE",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "BUF",
+        "market_spread": -9.5,
+        "market_total": 43.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:06.481301+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-CAR-MIN",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "MIN",
+        "market_spread": -7,
+        "market_total": 44.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:06.454860+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-HOU-PIT",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "HOU",
+        "market_spread": -2.5,
+        "market_total": 38.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:06.406547+00:00"
+      },
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W13-DAL-SEA",
+      "before": {
+        "market_favorite": null,
+        "market_spread": null,
+        "market_total": null,
+        "price_provider": null,
+        "market_as_of": null
+      },
+      "after": {
+        "market_favorite": "SEA",
+        "market_spread": -6.5,
+        "market_total": 51.5,
+        "price_provider": "DraftKings via ESPN",
+        "market_as_of": "2026-12-03T16:59:06.477360+00:00"
+      },
+      "unavailable_fields": []
+    }
+  ],
+  "market_holds": [],
+  "excluded": [],
+  "opening_counts": {
+    "complete": 193,
+    "partial": 0,
+    "missing": 79
+  },
+  "weather": "Skipped all retrieval and changes; stored weather/roof untouched",
+  "decision": "Publish independently validated market/opening records; dependent projections require separate validation",
+  "checks": [
+    "14 Week 13 IDs, teams, kickoff instants and pregame status",
+    "One provider; latest timestamped full-game observation selected",
+    "Historical snapshots are immutable prefixes",
+    "Results, closing, weather, roof and kickoff fields untouched",
+    "Verified saved openers not fetched again for opening purposes",
+    "14 saved scoring checkpoints reproduced against 179 prior-week finals within 1e-6",
+    "Approved model hash and frozen 63 residuals unchanged",
+    "Held EX W/L/push probabilities sum to 1; no production model/prediction/UI changes",
+    "Official Week 13 QB table checked; practice and game status kept distinct"
+  ],
+  "predictions": {
+    "scoring_baselines_reverified": 14,
+    "EX_candidates_staged": 14,
+    "production_published": 0,
+    "model_sha256": "b28576f6249ba6a2eacd39542e2f84b4661dca84260ad2eaff5a81b4fa65e7c6",
+    "residuals": 63,
+    "unchanged": true
+  },
+  "unresolved_required": [
+    {
+      "field": "original_production_win_probability_and_revision",
+      "games": [
+        "2026-W13-KC-LAR",
+        "2026-W13-SF-NYG",
+        "2026-W13-CIN-CLE",
+        "2026-W13-DET-ATL",
+        "2026-W13-GB-NO",
+        "2026-W13-JAX-CHI",
+        "2026-W13-LAC-TB",
+        "2026-W13-WAS-TEN",
+        "2026-W13-MIA-DEN",
+        "2026-W13-PHI-ARI",
+        "2026-W13-BUF-NE",
+        "2026-W13-CAR-MIN",
+        "2026-W13-HOU-PIT",
+        "2026-W13-DAL-SEA"
+      ],
+      "reason": "Existing verified recovery checkpoint explicitly records no original probability. Point function returns scores only; Phase 2E publisher requires a finite original probability. No formula/model change or synthetic publisher ID approved.",
+      "effect": "Hold only production insights and dependent WTO EX pointer; verified market updates can publish."
+    }
+  ],
+  "optional_unavailable": [
+    {
+      "field": "provider_timestamp",
+      "value": null,
+      "reason": "Native quote creation time unavailable; exact retrieval times retained."
+    },
+    {
+      "field": "injury_report_date",
+      "value": null,
+      "reason": "Official aggregate lacks per-row report date."
+    },
+    {
+      "field": "injury_role",
+      "reason": "No current official depth-chart or snap evidence verified; role omitted."
+    }
+  ],
+  "proposed_changed_files": [
+    "ff26-nfl-lines-2026.json",
+    "maintenance/staging/2026-12-03-thursday/candidate-records.json",
+    "maintenance/staging/2026-12-03-thursday/validation-report.json"
+  ]
+}
