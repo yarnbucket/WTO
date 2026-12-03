@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 13,
+  "record_type": "scoring_only_recovery_checkpoint",
+  "checked_at": "2026-12-03T11:17:46-05:00",
+  "base_commit": "0d2e97e7a9c9c8183ea9a23f7ba5d4fea14e7ca3",
+  "inputs": {
+    "ledger_blob": "2c9a6066d479aa903b8f1fd90c586062bb816e99",
+    "ledger_bytes": 3608057,
+    "model_blob": "426eb12c12b36806e56deccddb124ddba3e947fb",
+    "model_bytes": 1197,
+    "insights_blob": "0c82f159b3b6e2310448f3ff27925c249664f2c0",
+    "insights_bytes": 4436953,
+    "verified_git_blob_sha1": true,
+    "final_games": 179,
+    "unique_final_game_ids": 179,
+    "invalid_final_scores": 0
+  },
+  "model_reexecution": "Exact projectMatchup function reproduced without coefficient changes; all 14 outputs match existing tracker candidate at six decimal places.",
+  "schedule_source": "https://www.nfl.com/schedules/2026/by-week/week-13",
+  "coverage": {
+    "independent_scoring_candidates": 14,
+    "scheduled_games": 14,
+    "production_insights_published": 0
+  },
+  "games": [
+    {
+      "game_id": "2026-W13-KC-LAR",
+      "away": "KC",
+      "home": "LAR",
+      "kickoff_et": "2026-12-03T20:15:00-05:00",
+      "away_points": 20.006660936828535,
+      "home_points": 19.605728535896134,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-SF-NYG",
+      "away": "SF",
+      "home": "NYG",
+      "kickoff_et": "2026-12-06T13:00:00-05:00",
+      "away_points": 28.27495572397807,
+      "home_points": 21.70298602700837,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-CIN-CLE",
+      "away": "CIN",
+      "home": "CLE",
+      "kickoff_et": "2026-12-06T13:00:00-05:00",
+      "away_points": 25.908281895013733,
+      "home_points": 17.484039470771314,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-DET-ATL",
+      "away": "DET",
+      "home": "ATL",
+      "kickoff_et": "2026-12-06T13:00:00-05:00",
+      "away_points": 29.957462463049055,
+      "home_points": 22.31789369848029,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-GB-NO",
+      "away": "GB",
+      "home": "NO",
+      "kickoff_et": "2026-12-06T13:00:00-05:00",
+      "away_points": 22.949657186389025,
+      "home_points": 20.600589587321426,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-JAX-CHI",
+      "away": "JAX",
+      "home": "CHI",
+      "kickoff_et": "2026-12-06T13:00:00-05:00",
+      "away_points": 26.015737521324112,
+      "home_points": 22.834210714797305,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-LAC-TB",
+      "away": "LAC",
+      "home": "TB",
+      "kickoff_et": "2026-12-06T13:00:00-05:00",
+      "away_points": 15.244882212759308,
+      "home_points": 26.73293582581292,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-WAS-TEN",
+      "away": "WAS",
+      "home": "TEN",
+      "kickoff_et": "2026-12-06T13:00:00-05:00",
+      "away_points": 26.793082848250442,
+      "home_points": 21.150600330767926,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-MIA-DEN",
+      "away": "MIA",
+      "home": "DEN",
+      "kickoff_et": "2026-12-06T16:05:00-05:00",
+      "away_points": 14.152578101600447,
+      "home_points": 24.37285782188017,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-PHI-ARI",
+      "away": "PHI",
+      "home": "ARI",
+      "kickoff_et": "2026-12-06T16:05:00-05:00",
+      "away_points": 23.05974991799014,
+      "home_points": 20.057505634495854,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-BUF-NE",
+      "away": "BUF",
+      "home": "NE",
+      "kickoff_et": "2026-12-06T16:25:00-05:00",
+      "away_points": 28.002457970335062,
+      "home_points": 21.774311117188212,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-CAR-MIN",
+      "away": "CAR",
+      "home": "MIN",
+      "kickoff_et": "2026-12-06T16:25:00-05:00",
+      "away_points": 18.718764243205587,
+      "home_points": 23.807633707075045,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-HOU-PIT",
+      "away": "HOU",
+      "home": "PIT",
+      "kickoff_et": "2026-12-06T20:20:00-05:00",
+      "away_points": 20.916210884087977,
+      "home_points": 21.839579182456276,
+      "win_probability": null,
+      "production_locked": false
+    },
+    {
+      "game_id": "2026-W13-DAL-SEA",
+      "away": "DAL",
+      "home": "SEA",
+      "kickoff_et": "2026-12-07T20:15:00-05:00",
+      "away_points": 24.077671319989758,
+      "home_points": 28.544426786745223,
+      "win_probability": null,
+      "production_locked": false
+    }
+  ],
+  "priority_game_evidence": {
+    "game_id": "2026-W13-KC-LAR",
+    "reported_market": {
+      "provider": "DraftKings via FOX Sports",
+      "published_at": "2026-12-03T09:45:00-05:00",
+      "source_quote_timestamp": null,
+      "favorite": "KC",
+      "spread": -1.5,
+      "total": 43.5,
+      "away_moneyline": -115,
+      "home_moneyline": -103,
+      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-chiefs-rams-south-carolina-duke-more-dec-3",
+      "status": "reported publication time; not direct timestamped sportsbook quote"
+    },
+    "personnel": {
+      "source": "https://www.chiefs.com/news/five-things-to-watch-on-thursday-chiefs-vs-rams",
+      "reported": "December 2 team preview; KC Trey Smith, Jaylon Moore out; Ken Walker expected back; LAR Coleman Shelton, Puka Nacua, Davante Adams out; final game-day inactive list pending"
+    },
+    "weather": "link only in production; not independently verified",
+    "adjustment": "none calculated; original scores preserved"
+  },
+  "unresolved": [
+    "All 14: model returns no original win probability; Phase 2E validator requires finite probability and timestamped market evidence.",
+    "Current PWA renders null win probability as 0%; publishing incomplete production insight would misrepresent model.",
+    "All 14: production insight absent; 13 other games have no current verified market in this run.",
+    "KC-LAR final inactive list, direct sportsbook quote timestamp, venue/weather and final lock pending.",
+    "Live PWA verification unavailable."
+  ],
+  "status": "validated_raw_baseline_only; not an original publisher archive, not production release"
+}
