@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v142-christmas-arcs-gusts';
+const CACHE = 'wto-shell-v143-christmas-continuous';
 
 const SHELL = [
   './',
