@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-03T16:59:06.485121+00:00",
+  "updated_at": "2026-12-04T19:49:07Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -64328,9 +64328,9 @@
           "schedule_detail": "Thu, December 3rd at 8:15 PM EST",
           "away": "KC",
           "home": "LAR",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 17,
+          "home_score": 10,
           "market_favorite": "KC",
           "market_spread": -1.5,
           "market_total": 43.5,
@@ -64341,10 +64341,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "KC",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 27,
           "market_snapshots": [
             {
               "favorite": "KC",
@@ -64504,7 +64504,43 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-03T16:59:03.047371+00:00",
-          "price_timestamp": "2026-12-03T16:59:03.047371+00:00"
+          "price_timestamp": "2026-12-03T16:59:03.047371+00:00",
+          "verified_at": "2026-12-04T19:49:07Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-04T19:49:07Z"
+            },
+            {
+              "provider": "Kansas City Chiefs",
+              "url": "https://www.chiefs.com/game-day/2026/reg-week13/chiefs-at-rams/",
+              "verified_at": "2026-12-04T19:49:07Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "Kansas City Chiefs"
+            ],
+            "source_urls": [
+              "https://www.chiefs.com/game-day/2026/reg-week13/chiefs-at-rams/"
+            ],
+            "verified_at": "2026-12-04T19:49:07Z",
+            "available_metrics": {
+              "KC_net_yards": 399,
+              "LAR_net_yards": 238,
+              "KC_penalties": 7,
+              "LAR_penalties": 5,
+              "KC_penalty_yards": 83,
+              "LAR_penalty_yards": 35,
+              "KC_time_of_possession": "32:04",
+              "LAR_time_of_possession": "27:56"
+            },
+            "unavailable_fields": [
+              "complete_team_box_score",
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W13-SF-NYG",
