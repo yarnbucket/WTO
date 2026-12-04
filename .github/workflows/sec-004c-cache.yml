@@ -1,0 +1,13 @@
+name: WTO Cache Isolation
+on:
+  pull_request:
+  push:
+    branches: [main, 'security/sec-004c-cache-isolation']
+permissions:
+  contents: read
+jobs:
+  cache-isolation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: node --test tests/sec-004c-cache.test.cjs
