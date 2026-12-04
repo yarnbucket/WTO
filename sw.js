@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v144-christmas-gift-wrap';
+const CACHE = 'wto-shell-v144-christmas-gift-wrap-cache-isolation1';
 
 const SHELL = [
   './',
@@ -37,60 +37,35 @@ const SHELL = [
   './wto-slip.css?v=58'
 ];
 
-self.addEventListener('install', event => {
-  event.waitUntil(
-    caches.open(CACHE)
-      .then(cache => cache.addAll(SHELL))
-      .then(() => self.skipWaiting())
-  );
-});
-
-self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys()
-      .then(keys => Promise.all(
-        keys.filter(key => key.startsWith('wto-shell-') && key !== CACHE).map(key => caches.delete(key))
-      ))
-      .then(() => self.clients.claim())
-  );
-});
-
-self.addEventListener('fetch', event => {
-  if (event.request.method !== 'GET') return;
-
-  const url = new URL(event.request.url);
-  if (url.origin !== location.origin) return;
-
-  const useNetworkFirst =
-    event.request.mode === 'navigate' ||
-    /\.json($|\?)/.test(url.pathname) ||
-    url.pathname.endsWith('/manifest.webmanifest');
-
-  if (useNetworkFirst) {
-    event.respondWith(
-      fetch(event.request, {cache: 'reload'})
-        .then(response => {
-          const copy = response.clone();
-          caches.open(CACHE).then(cache => cache.put(event.request, copy));
-          return response;
-        })
-        .catch(() =>
-          caches.match(event.request)
-            .then(cached => cached || caches.match('./index.html'))
-        )
-    );
-    return;
+const SCOPE = new URL(self.registration.scope);
+const INDEX = new URL('./index.html', SCOPE).href;
+const ownMatch = request => caches.open(CACHE).then(cache => cache.match(request));
+async function fetchAndStore(request, options) {
+  const response = await fetch(request, options);
+  if (response.ok) {
+    try { await (await caches.open(CACHE)).put(request, response.clone()); } catch (_) {}
   }
-
-  event.respondWith(
-    caches.match(event.request)
-      .then(cached =>
-        cached ||
-        fetch(event.request).then(response => {
-          const copy = response.clone();
-          caches.open(CACHE).then(cache => cache.put(event.request, copy));
-          return response;
-        })
-      )
-  );
+  return response;
+}
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(
+    keys.filter(key => key.startsWith('wto-shell-') && key !== CACHE).map(key => caches.delete(key))
+  )).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== SCOPE.origin || !url.pathname.startsWith(SCOPE.pathname)) return;
+  const networkFirst = request.mode === 'navigate' || url.pathname.endsWith('.json') || url.pathname.endsWith('/manifest.webmanifest');
+  if (networkFirst) {
+    event.respondWith(fetchAndStore(request, {cache: 'reload'}).catch(async () =>
+      (await ownMatch(request)) || (request.mode === 'navigate' ? (await ownMatch(INDEX)) : undefined) || Response.error()
+    ));
+  } else {
+    event.respondWith(ownMatch(request).then(cached => cached || fetchAndStore(request)));
+  }
 });
