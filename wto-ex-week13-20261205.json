@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 13,
+  "label": "WTO EX Week 13 pregame baseline recovery",
+  "model_version": "wto-points-recovered-baseline-v1",
+  "generated_at": "2026-12-05T19:45:44.941Z",
+  "through_week": 12,
+  "method": "Unchanged WTO points model and recovered Week 12 baseline probability, using 179 completed games through Week 12. Markets are reference observations only.",
+  "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json",
+  "provenance": {
+    "ledger_commit": "e5a3347b3f6bee27f8f2e1c6e71e4933110fbc04",
+    "ledger_blob": "d1ccce3734d18b99b703503ce2bff9e5ce1bbec0",
+    "generator_commit": "6fa866bd64df3c97e2058c41c73f4f440e7dc289",
+    "generator_blob": "e6d1e938e3f16c0cf9f4555db799a7be60996710",
+    "probability_blob": "810afc2c540d0eca7a6d18da955ed5c6fd3a5103",
+    "points_model_blob": "426eb12c12b36806e56deccddb124ddba3e947fb",
+    "schedule": "https://www.nfl.com/schedules/2026/by-week/week-13"
+  },
+  "limitations": [
+    "Pregame baseline only; no unverified injury, availability or weather adjustment.",
+    "Reference lines reflect API retrieval, not a native quote or closing time.",
+    "Market-side probabilities are not supplied in this baseline file."
+  ],
+  "games": [
+    {
+      "game_id": "2026-W13-SF-NYG",
+      "away": "SF",
+      "home": "NYG",
+      "kickoff": "2026-12-06T13:00:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-SF-NYG-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 28,
+        "home_score": 22,
+        "projected_total": 50,
+        "projected_margin": 6,
+        "winner": "SF",
+        "winner_side": "AWAY",
+        "win_probability": 0.702,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 28.27495572397807,
+        "home": 21.70298602700837
+      },
+      "market": {
+        "favorite": "SF",
+        "spread": -6.5,
+        "total": 46.5,
+        "away_spread": -6.5,
+        "home_spread": 6.5,
+        "away_moneyline": -307,
+        "home_moneyline": 249
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-CIN-CLE",
+      "away": "CIN",
+      "home": "CLE",
+      "kickoff": "2026-12-06T13:00:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-CIN-CLE-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 26,
+        "home_score": 17,
+        "projected_total": 43,
+        "projected_margin": 9,
+        "winner": "CIN",
+        "winner_side": "AWAY",
+        "win_probability": 0.75,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 25.908281895013733,
+        "home": 17.484039470771314
+      },
+      "market": {
+        "favorite": "CIN",
+        "spread": -7,
+        "total": 40.5,
+        "away_spread": -7,
+        "home_spread": 7,
+        "away_moneyline": -325,
+        "home_moneyline": 262
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-DET-ATL",
+      "away": "DET",
+      "home": "ATL",
+      "kickoff": "2026-12-06T13:00:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-DET-ATL-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 30,
+        "home_score": 22,
+        "projected_total": 52,
+        "projected_margin": 8,
+        "winner": "DET",
+        "winner_side": "AWAY",
+        "win_probability": 0.75,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 29.957462463049055,
+        "home": 22.31789369848029
+      },
+      "market": {
+        "favorite": "DET",
+        "spread": -6.5,
+        "total": 53.5,
+        "away_spread": -6.5,
+        "home_spread": 6.5,
+        "away_moneyline": -317,
+        "home_moneyline": 254
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-GB-NO",
+      "away": "GB",
+      "home": "NO",
+      "kickoff": "2026-12-06T13:00:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-GB-NO-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 23,
+        "home_score": 21,
+        "projected_total": 44,
+        "projected_margin": 2,
+        "winner": "GB",
+        "winner_side": "AWAY",
+        "win_probability": 0.571,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 22.949657186389025,
+        "home": 20.600589587321426
+      },
+      "market": {
+        "favorite": "GB",
+        "spread": -5.5,
+        "total": 43.5,
+        "away_spread": -5.5,
+        "home_spread": 5.5,
+        "away_moneyline": -273,
+        "home_moneyline": 224
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-JAX-CHI",
+      "away": "JAX",
+      "home": "CHI",
+      "kickoff": "2026-12-06T13:00:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-JAX-CHI-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 26,
+        "home_score": 23,
+        "projected_total": 49,
+        "projected_margin": 3,
+        "winner": "JAX",
+        "winner_side": "AWAY",
+        "win_probability": 0.606,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 26.015737521324112,
+        "home": 22.834210714797305
+      },
+      "market": {
+        "favorite": "CHI",
+        "spread": -3,
+        "total": 43.5,
+        "away_spread": 3,
+        "home_spread": -3,
+        "away_moneyline": 139,
+        "home_moneyline": -165
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-LAC-TB",
+      "away": "LAC",
+      "home": "TB",
+      "kickoff": "2026-12-06T13:00:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-LAC-TB-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 15,
+        "home_score": 27,
+        "projected_total": 42,
+        "projected_margin": 12,
+        "winner": "TB",
+        "winner_side": "HOME",
+        "win_probability": 0.75,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 15.244882212759308,
+        "home": 26.73293582581292
+      },
+      "market": {
+        "favorite": "TB",
+        "spread": -6,
+        "total": 41.5,
+        "away_spread": 6,
+        "home_spread": -6,
+        "away_moneyline": 240,
+        "home_moneyline": -294
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-WAS-TEN",
+      "away": "WAS",
+      "home": "TEN",
+      "kickoff": "2026-12-06T13:00:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-WAS-TEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 27,
+        "home_score": 21,
+        "projected_total": 48,
+        "projected_margin": 6,
+        "winner": "WAS",
+        "winner_side": "AWAY",
+        "win_probability": 0.702,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 26.793082848250442,
+        "home": 21.150600330767926
+      },
+      "market": {
+        "favorite": "WAS",
+        "spread": -3.5,
+        "total": 42.5,
+        "away_spread": -3.5,
+        "home_spread": 3.5,
+        "away_moneyline": -201,
+        "home_moneyline": 168
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-MIA-DEN",
+      "away": "MIA",
+      "home": "DEN",
+      "kickoff": "2026-12-06T16:05:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-MIA-DEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 14,
+        "home_score": 24,
+        "projected_total": 38,
+        "projected_margin": 10,
+        "winner": "DEN",
+        "winner_side": "HOME",
+        "win_probability": 0.75,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 14.152578101600447,
+        "home": 24.37285782188017
+      },
+      "market": {
+        "favorite": "DEN",
+        "spread": -16.5,
+        "total": 36.5,
+        "away_spread": 16.5,
+        "home_spread": -16.5,
+        "away_moneyline": 880,
+        "home_moneyline": -1520
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-PHI-ARI",
+      "away": "PHI",
+      "home": "ARI",
+      "kickoff": "2026-12-06T16:05:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-PHI-ARI-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 23,
+        "home_score": 20,
+        "projected_total": 43,
+        "projected_margin": 3,
+        "winner": "PHI",
+        "winner_side": "AWAY",
+        "win_probability": 0.606,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 23.05974991799014,
+        "home": 20.057505634495854
+      },
+      "market": {
+        "favorite": "PHI",
+        "spread": -3.5,
+        "total": 37.5,
+        "away_spread": -3.5,
+        "home_spread": 3.5,
+        "away_moneyline": -197,
+        "home_moneyline": 165
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-BUF-NE",
+      "away": "BUF",
+      "home": "NE",
+      "kickoff": "2026-12-06T16:25:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-BUF-NE-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 28,
+        "home_score": 22,
+        "projected_total": 50,
+        "projected_margin": 6,
+        "winner": "BUF",
+        "winner_side": "AWAY",
+        "win_probability": 0.702,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 28.002457970335062,
+        "home": 21.774311117188212
+      },
+      "market": {
+        "favorite": "BUF",
+        "spread": -8.5,
+        "total": 44.5,
+        "away_spread": -8.5,
+        "home_spread": 8.5,
+        "away_moneyline": -509,
+        "home_moneyline": 389
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-CAR-MIN",
+      "away": "CAR",
+      "home": "MIN",
+      "kickoff": "2026-12-06T16:25:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-CAR-MIN-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 19,
+        "home_score": 24,
+        "projected_total": 43,
+        "projected_margin": 5,
+        "winner": "MIN",
+        "winner_side": "HOME",
+        "win_probability": 0.671,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 18.718764243205587,
+        "home": 23.807633707075045
+      },
+      "market": {
+        "favorite": "MIN",
+        "spread": -7,
+        "total": 44.5,
+        "away_spread": 7,
+        "home_spread": -7,
+        "away_moneyline": 266,
+        "home_moneyline": -329
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-HOU-PIT",
+      "away": "HOU",
+      "home": "PIT",
+      "kickoff": "2026-12-06T20:20:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-HOU-PIT-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 21,
+        "home_score": 22,
+        "projected_total": 43,
+        "projected_margin": 1,
+        "winner": "PIT",
+        "winner_side": "HOME",
+        "win_probability": 0.536,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 20.916210884087977,
+        "home": 21.839579182456276
+      },
+      "market": {
+        "favorite": "HOU",
+        "spread": -1.5,
+        "total": 36.5,
+        "away_spread": -1.5,
+        "home_spread": 1.5,
+        "away_moneyline": -131,
+        "home_moneyline": 112
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W13-DAL-SEA",
+      "away": "DAL",
+      "home": "SEA",
+      "kickoff": "2026-12-07T20:15:00-05:00",
+      "projection_generated_at": "2026-12-05T19:45:44.941Z",
+      "projection_revision_id": "2026-W13-DAL-SEA-baseline-recovery-2026-12-05T19:45:44.941Z",
+      "projection": {
+        "away_score": 24,
+        "home_score": 29,
+        "projected_total": 53,
+        "projected_margin": 5,
+        "winner": "SEA",
+        "winner_side": "HOME",
+        "win_probability": 0.671,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 24.077671319989758,
+        "home": 28.544426786745223
+      },
+      "market": {
+        "favorite": "SEA",
+        "spread": -7,
+        "total": 51.5,
+        "away_spread": 7,
+        "home_spread": -7,
+        "away_moneyline": 267,
+        "home_moneyline": -331
+      },
+      "market_as_of": "2026-12-05T19:45:19Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    }
+  ]
+}
