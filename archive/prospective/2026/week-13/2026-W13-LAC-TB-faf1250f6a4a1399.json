@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "faf1250f6a4a1399469c384cbda6eb272557349e1d5582001a80019ad22171aa",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "7d0f6650c3664f59db6a79a63c7212c726569fc8d15682d4a68db10adca648bb",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-05T19:46:02.137Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-LAC-TB",
+          "away": "LAC",
+          "home": "TB",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-LAC-TB-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-05T19:45:19Z",
+          "projection": {
+            "winner": "TB",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "TB",
+            "spread": -6,
+            "total": 41.5
+          }
+        }
+      ]
+    }
+  }
+}

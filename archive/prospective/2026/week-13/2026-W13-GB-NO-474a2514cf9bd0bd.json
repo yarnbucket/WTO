@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "474a2514cf9bd0bdc6c03dbd2877f613d483175fd07f01d88a0fa7515879090a",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "8ccd8149ee3bafb52a91464b93aa9d9ea202f1f3d63144a1d7a8d6dc36ab488a",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-05T19:46:02.137Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-GB-NO",
+          "away": "GB",
+          "home": "NO",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-GB-NO-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-05T19:45:19Z",
+          "projection": {
+            "winner": "GB",
+            "win_probability": 0.571,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "GB",
+            "spread": -5.5,
+            "total": 43.5
+          }
+        }
+      ]
+    }
+  }
+}
