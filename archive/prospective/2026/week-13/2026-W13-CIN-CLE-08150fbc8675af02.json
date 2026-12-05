@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "08150fbc8675af028273601c70a6dfa2050d9b6cbfd0659f5bd1126d317ac712",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "e719786b6083bc8cf7f25e4f874a2cf8e023308e46f906144d5d13d611244eb8",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-05T19:46:02.137Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-CIN-CLE",
+          "away": "CIN",
+          "home": "CLE",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-CIN-CLE-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-05T19:45:19Z",
+          "projection": {
+            "winner": "CIN",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "CIN",
+            "spread": -7,
+            "total": 40.5
+          }
+        }
+      ]
+    }
+  }
+}
