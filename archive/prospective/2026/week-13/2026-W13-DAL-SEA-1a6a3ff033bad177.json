@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "1a6a3ff033bad17785379ef78f06ee3ffbfe003aaa6dc688bfe35529f059551f",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "51dec89e08e39337b68dd594b3ae9612c30167d387144d05dd0829c3faf7edcc",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-06T11:10:57.386Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-DAL-SEA",
+          "away": "DAL",
+          "home": "SEA",
+          "kickoff": "2026-12-07T20:15:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-DAL-SEA-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-05T19:45:19Z",
+          "projection": {
+            "winner": "SEA",
+            "win_probability": 0.671,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "SEA",
+            "spread": -7,
+            "total": 51.5
+          }
+        }
+      ]
+    }
+  }
+}
