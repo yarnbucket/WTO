@@ -7,12 +7,12 @@
   "through_week": 12,
   "method": "Add prior actual-minus-projected margin/total errors to this game's saved projected scores. Count winning, losing and push outcomes against the displayed line. Add one prior observation to each possible outcome (two for half-point lines, three for integer lines). Uncalibrated experimental estimates; no Week 6 outcomes used.",
   "limitations": [
-    "Weeks 2–4 residuals come from a retrospective simulation whose parameters were selected after outcomes.",
+    "Weeks 2\u20134 residuals come from a retrospective simulation whose parameters were selected after outcomes.",
     "Week 5 uses archived pregame projections; small sample and changing personnel limit accuracy.",
     "Market is used only as an evaluation threshold. No odds-derived win probabilities.",
     "No automatic model tuning; versioned changes require supporting Tuesday review evidence.",
     "Week 13 independent scores come from the recovered approved baseline; current markets are evaluation thresholds only.",
-    "The 63-game Weeks 2–5 residual set is unchanged; no retraining or promotion occurred."
+    "The 63-game Weeks 2\u20135 residual set is unchanged; no retraining or promotion occurred."
   ],
   "training_residuals": [
     {
@@ -1272,7 +1272,7 @@
       },
       "model_version": "empirical-errors-v1",
       "market": {
-        "favorite": "WSH",
+        "favorite": "WAS",
         "spread": -3.5,
         "total": 42.5
       },

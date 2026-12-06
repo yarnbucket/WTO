@@ -15,6 +15,7 @@ def load(p): return json.loads((ROOT/p).read_text())
 def dump(p,d): (ROOT/p).write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
 def intval(s): return int(str(s).replace('+',''))
 def lineval(s): return float(re.sub(r'^[ou]','',str(s)))
+def teamcode(s): return 'WAS' if s=='WSH' else s
 
 with urllib.request.urlopen(ESPN,timeout=30) as r: board=json.load(r)
 (STAGE/'espn-week13-response.json').write_text(json.dumps(board,indent=2)+'\n')
@@ -68,7 +69,7 @@ for event in board['events']:
     comp=event['competitions'][0]
     if not comp.get('odds'): continue
     odds=comp['odds'][0]
-    away=comp['competitors'][1]['team']['abbreviation']; home=comp['competitors'][0]['team']['abbreviation']
+    away=teamcode(comp['competitors'][1]['team']['abbreviation']); home=teamcode(comp['competitors'][0]['team']['abbreviation'])
     ps=odds['pointSpread']; tot=odds['total']; ml=odds['moneyline']
     al=float(ps['away']['close']['line']); hl=float(ps['home']['close']['line'])
     fav=away if al<0 else home; spread=al if al<0 else hl
@@ -178,6 +179,7 @@ checks={
  'kc_final_grade_repaired':kc['ats_winner']=='KC' and kc['total_result']=='Under' and kc['grading_line_type']=='latest_verified_pregame_snapshot',
  'kc_closing_remains_null':all(kc.get(k) is None for k in ['closing_favorite','closing_spread','closing_total']),
  'all_current_prices_present':all(all(m.get(k) is not None for k in ['away_spread_price','home_spread_price','over_price','under_price']) for m in current.values()),
+ 'all_market_favorites_are_game_teams':all(m['favorite'] in [games[gid]['away'],games[gid]['home']] for gid,m in current.items()),
  'opening_history_preserved':all(old_ledger['weeks'][12]['games'][i].get('opening_verification_snapshots')==ledger['weeks'][12]['games'][i].get('opening_verification_snapshots') for i in range(len(week['games']))),
  'weather_objects_unchanged':all(old_ledger['weeks'][12]['games'][i].get('kickoff_weather')==ledger['weeks'][12]['games'][i].get('kickoff_weather') and old_ledger['weeks'][12]['games'][i].get('kickoff_weather_snapshots')==ledger['weeks'][12]['games'][i].get('kickoff_weather_snapshots') for i in range(len(week['games']))),
  'model_scores_preserved':all(next(x for x in iw['games'] if x['game_id']==gid)['revisions'][0]['independent_projection']==b['projection'] for gid,b in basegames.items() if gid in current),

@@ -23,7 +23,8 @@
     "opening_history_preserved": true,
     "weather_objects_unchanged": true,
     "model_scores_preserved": true,
-    "pages_exception_needed": false
+    "pages_exception_needed": false,
+    "all_market_favorites_are_game_teams": true
   },
   "unresolved_optional_fields": [
     "official 90-minute inactive lists pending",
@@ -35,7 +36,8 @@
   "notes": [
     "All 12 Sunday forecasts locked before kickoff and before the target window; no Pages exception entry required.",
     "KC-LAR explicit closing market remains unavailable; Last Verified grading fields used.",
-    "MY PICKS and prior immutable market/prediction histories preserved."
+    "MY PICKS and prior immutable market/prediction histories preserved.",
+    "Normalized ESPN WSH to WTO canonical WAS before republishing; publisher validation rerun required."
   ],
   "test_summary": {
     "targeted": "21 passed, 0 failed",
