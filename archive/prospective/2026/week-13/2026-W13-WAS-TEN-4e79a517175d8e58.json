@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "4e79a517175d8e58ac56c5f52d939db02b01077308b54f679c8068c4a2d663eb",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "280523116d5d78994357f2112c1b639b077bebfb3fe05d97f47cdafe33b82e71",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-06T11:09:04.802Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-WAS-TEN",
+          "away": "WAS",
+          "home": "TEN",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-WAS-TEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-05T19:45:19Z",
+          "projection": {
+            "winner": "WAS",
+            "win_probability": 0.702,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "WAS",
+            "spread": -3.5,
+            "total": 42.5
+          }
+        }
+      ]
+    }
+  }
+}
