@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-04T19:49:07Z",
+  "updated_at": "2026-12-06T11:05:40.938412+00:00",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -64342,8 +64342,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "KC",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "KC",
+          "total_result": "Under",
           "combined_points": 27,
           "market_snapshots": [
             {
@@ -64505,17 +64505,22 @@
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-03T16:59:03.047371+00:00",
           "price_timestamp": "2026-12-03T16:59:03.047371+00:00",
-          "verified_at": "2026-12-04T19:49:07Z",
+          "verified_at": "2026-12-06T11:05:40.938412+00:00",
           "result_sources": [
             {
               "provider": "NFL",
               "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
-              "verified_at": "2026-12-04T19:49:07Z"
+              "verified_at": "2026-12-06T11:05:40.938412+00:00"
             },
             {
               "provider": "Kansas City Chiefs",
               "url": "https://www.chiefs.com/game-day/2026/reg-week13/chiefs-at-rams/",
-              "verified_at": "2026-12-04T19:49:07Z"
+              "verified_at": "2026-12-06T11:05:40.938412+00:00"
+            },
+            {
+              "provider": "Los Angeles Rams",
+              "url": "https://www.therams.com/news/game-recap-los-angeles-rams-fall-to-kansas-city-chiefs-17-10-week-13-2026",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00"
             }
           ],
           "box_score": {
@@ -64540,6 +64545,49 @@
               "complete_team_box_score",
               "player_stats"
             ]
+          },
+          "grading_favorite": "KC",
+          "grading_spread": -1.5,
+          "grading_total": 43.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-03T16:59:03.047371+00:00",
+          "grading_verified_at": "2026-12-06T11:05:40.938412+00:00",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "postgame_summary": "Kansas City used 399 net yards and a fourth-quarter touchdown plus two-point conversion to overcome two Patrick Mahomes interceptions; Chris Jones' fourth-down sack ended the Rams' last threat. WTO had no saved pregame projection, so the forecast comparison remains unavailable.",
+          "prediction_grade": "Unavailable",
+          "postgame_evidence": {
+            "verified_at": "2026-12-06T11:05:40.938412+00:00",
+            "metrics": {
+              "KC_net_yards": 399,
+              "LAR_net_yards": 238,
+              "combined_points": 27,
+              "grading_spread": -1.5,
+              "grading_total": 43.5
+            },
+            "providers": [
+              "NFL",
+              "Kansas City Chiefs",
+              "Los Angeles Rams"
+            ],
+            "source_urls": [
+              "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "https://www.chiefs.com/game-day/2026/reg-week13/chiefs-at-rams/",
+              "https://www.therams.com/news/game-recap-los-angeles-rams-fall-to-kansas-city-chiefs-17-10-week-13-2026"
+            ]
+          },
+          "closing_unavailable": {
+            "checked_at": "2026-12-06T11:05:40.938412+00:00",
+            "unavailable_fields": [
+              "closing_favorite",
+              "closing_spread",
+              "closing_total",
+              "closing_prices"
+            ],
+            "attempted_source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/"
+            ],
+            "reason": "No source-explicit archived closing market verified; graded from latest stored verified pregame snapshot."
           }
         },
         {
@@ -64553,12 +64601,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "SF",
-          "market_spread": -6.5,
-          "market_total": 46.5,
-          "away_spread_price": -107,
-          "home_spread_price": -112,
-          "over_price": -104,
-          "under_price": -115,
+          "market_spread": -7.5,
+          "market_total": 47.5,
+          "away_spread_price": -104,
+          "home_spread_price": -115,
+          "over_price": -107,
+          "under_price": -112,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -64589,6 +64637,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "SF",
+              "favorite_spread": -7.5,
+              "total": 47.5,
+              "away_spread": -7.5,
+              "home_spread": 7.5,
+              "away_spread_price": -104,
+              "home_spread_price": -115,
+              "over_price": -107,
+              "under_price": -112,
+              "away_moneyline": -371,
+              "home_moneyline": 296,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -64721,11 +64796,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "SF",
+                "favorite_spread": -7.5,
+                "total": 47.5,
+                "away_spread": -7.5,
+                "home_spread": 7.5,
+                "away_spread_price": -104,
+                "home_spread_price": -115,
+                "over_price": -107,
+                "under_price": -112,
+                "away_moneyline": -371,
+                "home_moneyline": 296,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:03.057028+00:00",
-          "price_timestamp": "2026-12-03T16:59:03.057028+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-CIN-CLE",
@@ -64739,11 +64846,11 @@
           "home_score": null,
           "market_favorite": "CIN",
           "market_spread": -7.0,
-          "market_total": 41.5,
-          "away_spread_price": -113,
-          "home_spread_price": -107,
-          "over_price": -110,
-          "under_price": -110,
+          "market_total": 39.5,
+          "away_spread_price": -115,
+          "home_spread_price": -105,
+          "over_price": -116,
+          "under_price": -103,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -64774,6 +64881,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "CIN",
+              "favorite_spread": -7.0,
+              "total": 39.5,
+              "away_spread": -7.0,
+              "home_spread": 7.0,
+              "away_spread_price": -115,
+              "home_spread_price": -105,
+              "over_price": -116,
+              "under_price": -103,
+              "away_moneyline": -362,
+              "home_moneyline": 289,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -64906,11 +65040,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "CIN",
+                "favorite_spread": -7.0,
+                "total": 39.5,
+                "away_spread": -7.0,
+                "home_spread": 7.0,
+                "away_spread_price": -115,
+                "home_spread_price": -105,
+                "over_price": -116,
+                "under_price": -103,
+                "away_moneyline": -362,
+                "home_moneyline": 289,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:02.928173+00:00",
-          "price_timestamp": "2026-12-03T16:59:02.928173+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-DET-ATL",
@@ -64923,12 +65089,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "DET",
-          "market_spread": -4.5,
-          "market_total": 54.5,
-          "away_spread_price": -120,
-          "home_spread_price": 100,
+          "market_spread": -6.5,
+          "market_total": 53.5,
+          "away_spread_price": -118,
+          "home_spread_price": -101,
           "over_price": -114,
-          "under_price": -105,
+          "under_price": -106,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -64959,6 +65125,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "DET",
+              "favorite_spread": -6.5,
+              "total": 53.5,
+              "away_spread": -6.5,
+              "home_spread": 6.5,
+              "away_spread_price": -118,
+              "home_spread_price": -101,
+              "over_price": -114,
+              "under_price": -106,
+              "away_moneyline": -314,
+              "home_moneyline": 255,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -65091,11 +65284,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "DET",
+                "favorite_spread": -6.5,
+                "total": 53.5,
+                "away_spread": -6.5,
+                "home_spread": 6.5,
+                "away_spread_price": -118,
+                "home_spread_price": -101,
+                "over_price": -114,
+                "under_price": -106,
+                "away_moneyline": -314,
+                "home_moneyline": 255,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:03.043102+00:00",
-          "price_timestamp": "2026-12-03T16:59:03.043102+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-GB-NO",
@@ -65108,12 +65333,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "GB",
-          "market_spread": -5.5,
+          "market_spread": -6.0,
           "market_total": 43.5,
-          "away_spread_price": -122,
-          "home_spread_price": 102,
-          "over_price": -109,
-          "under_price": -110,
+          "away_spread_price": -110,
+          "home_spread_price": -109,
+          "over_price": -118,
+          "under_price": -102,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -65144,6 +65369,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "GB",
+              "favorite_spread": -6.0,
+              "total": 43.5,
+              "away_spread": -6.0,
+              "home_spread": 6.0,
+              "away_spread_price": -110,
+              "home_spread_price": -109,
+              "over_price": -118,
+              "under_price": -102,
+              "away_moneyline": -286,
+              "home_moneyline": 234,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -65276,11 +65528,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "GB",
+                "favorite_spread": -6.0,
+                "total": 43.5,
+                "away_spread": -6.0,
+                "home_spread": 6.0,
+                "away_spread_price": -110,
+                "home_spread_price": -109,
+                "over_price": -118,
+                "under_price": -102,
+                "away_moneyline": -286,
+                "home_moneyline": 234,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:02.967810+00:00",
-          "price_timestamp": "2026-12-03T16:59:02.967810+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-JAX-CHI",
@@ -65294,11 +65578,11 @@
           "home_score": null,
           "market_favorite": "CHI",
           "market_spread": -3.0,
-          "market_total": 45.5,
-          "away_spread_price": -109,
-          "home_spread_price": -110,
-          "over_price": -104,
-          "under_price": -115,
+          "market_total": 42.5,
+          "away_spread_price": -102,
+          "home_spread_price": -118,
+          "over_price": -119,
+          "under_price": -101,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -65329,6 +65613,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "CHI",
+              "favorite_spread": -3.0,
+              "total": 42.5,
+              "away_spread": 3.0,
+              "home_spread": -3.0,
+              "away_spread_price": -102,
+              "home_spread_price": -118,
+              "over_price": -119,
+              "under_price": -101,
+              "away_moneyline": 143,
+              "home_moneyline": -169,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -65461,11 +65772,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "CHI",
+                "favorite_spread": -3.0,
+                "total": 42.5,
+                "away_spread": 3.0,
+                "home_spread": -3.0,
+                "away_spread_price": -102,
+                "home_spread_price": -118,
+                "over_price": -119,
+                "under_price": -101,
+                "away_moneyline": 143,
+                "home_moneyline": -169,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:03.038205+00:00",
-          "price_timestamp": "2026-12-03T16:59:03.038205+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-LAC-TB",
@@ -65478,10 +65821,10 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "TB",
-          "market_spread": -6.5,
-          "market_total": 40.5,
-          "away_spread_price": -105,
-          "home_spread_price": -114,
+          "market_spread": -6.0,
+          "market_total": 41.5,
+          "away_spread_price": -112,
+          "home_spread_price": -107,
           "over_price": -110,
           "under_price": -109,
           "closing_favorite": null,
@@ -65514,6 +65857,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "TB",
+              "favorite_spread": -6.0,
+              "total": 41.5,
+              "away_spread": 6.0,
+              "home_spread": -6.0,
+              "away_spread_price": -112,
+              "home_spread_price": -107,
+              "over_price": -110,
+              "under_price": -109,
+              "away_moneyline": 234,
+              "home_moneyline": -286,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -65646,11 +66016,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "TB",
+                "favorite_spread": -6.0,
+                "total": 41.5,
+                "away_spread": 6.0,
+                "home_spread": -6.0,
+                "away_spread_price": -112,
+                "home_spread_price": -107,
+                "over_price": -110,
+                "under_price": -109,
+                "away_moneyline": 234,
+                "home_moneyline": -286,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:03.009242+00:00",
-          "price_timestamp": "2026-12-03T16:59:03.009242+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-WAS-TEN",
@@ -65662,13 +66064,13 @@
           "status": "scheduled",
           "away_score": null,
           "home_score": null,
-          "market_favorite": "WAS",
+          "market_favorite": "WSH",
           "market_spread": -3.5,
-          "market_total": 44.5,
-          "away_spread_price": -112,
-          "home_spread_price": -107,
-          "over_price": -113,
-          "under_price": -106,
+          "market_total": 42.5,
+          "away_spread_price": -114,
+          "home_spread_price": -105,
+          "over_price": -107,
+          "under_price": -112,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -65699,6 +66101,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "WSH",
+              "favorite_spread": -3.5,
+              "total": 42.5,
+              "away_spread": -3.5,
+              "home_spread": 3.5,
+              "away_spread_price": -114,
+              "home_spread_price": -105,
+              "over_price": -107,
+              "under_price": -112,
+              "away_moneyline": -212,
+              "home_moneyline": 176,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -65831,11 +66260,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "WSH",
+                "favorite_spread": -3.5,
+                "total": 42.5,
+                "away_spread": -3.5,
+                "home_spread": 3.5,
+                "away_spread_price": -114,
+                "home_spread_price": -105,
+                "over_price": -107,
+                "under_price": -112,
+                "away_moneyline": -212,
+                "home_moneyline": 176,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:03.087957+00:00",
-          "price_timestamp": "2026-12-03T16:59:03.087957+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-MIA-DEN",
@@ -65848,12 +66309,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "DEN",
-          "market_spread": -16.5,
+          "market_spread": -17.5,
           "market_total": 36.5,
-          "away_spread_price": -107,
-          "home_spread_price": -112,
-          "over_price": -106,
-          "under_price": -113,
+          "away_spread_price": -119,
+          "home_spread_price": -101,
+          "over_price": -109,
+          "under_price": -110,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -65884,6 +66345,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "DEN",
+              "favorite_spread": -17.5,
+              "total": 36.5,
+              "away_spread": 17.5,
+              "home_spread": -17.5,
+              "away_spread_price": -119,
+              "home_spread_price": -101,
+              "over_price": -109,
+              "under_price": -110,
+              "away_moneyline": 1060,
+              "home_moneyline": -2100,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -66016,11 +66504,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "DEN",
+                "favorite_spread": -17.5,
+                "total": 36.5,
+                "away_spread": 17.5,
+                "home_spread": -17.5,
+                "away_spread_price": -119,
+                "home_spread_price": -101,
+                "over_price": -109,
+                "under_price": -110,
+                "away_moneyline": 1060,
+                "home_moneyline": -2100,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:06.368637+00:00",
-          "price_timestamp": "2026-12-03T16:59:06.368637+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-PHI-ARI",
@@ -66033,12 +66553,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "PHI",
-          "market_spread": -4.5,
+          "market_spread": -3.5,
           "market_total": 38.5,
-          "away_spread_price": -110,
-          "home_spread_price": -110,
-          "over_price": -104,
-          "under_price": -115,
+          "away_spread_price": -118,
+          "home_spread_price": -101,
+          "over_price": -106,
+          "under_price": -113,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -66069,6 +66589,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "PHI",
+              "favorite_spread": -3.5,
+              "total": 38.5,
+              "away_spread": -3.5,
+              "home_spread": 3.5,
+              "away_spread_price": -118,
+              "home_spread_price": -101,
+              "over_price": -106,
+              "under_price": -113,
+              "away_moneyline": -208,
+              "home_moneyline": 174,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -66201,11 +66748,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "PHI",
+                "favorite_spread": -3.5,
+                "total": 38.5,
+                "away_spread": -3.5,
+                "home_spread": 3.5,
+                "away_spread_price": -118,
+                "home_spread_price": -101,
+                "over_price": -106,
+                "under_price": -113,
+                "away_moneyline": -208,
+                "home_moneyline": 174,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:06.410904+00:00",
-          "price_timestamp": "2026-12-03T16:59:06.410904+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-BUF-NE",
@@ -66218,12 +66797,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "BUF",
-          "market_spread": -9.5,
-          "market_total": 43.5,
-          "away_spread_price": -110,
+          "market_spread": -8.5,
+          "market_total": 44.5,
+          "away_spread_price": -109,
           "home_spread_price": -110,
           "over_price": -102,
-          "under_price": -118,
+          "under_price": -117,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -66254,6 +66833,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "BUF",
+              "favorite_spread": -8.5,
+              "total": 44.5,
+              "away_spread": -8.5,
+              "home_spread": 8.5,
+              "away_spread_price": -109,
+              "home_spread_price": -110,
+              "over_price": -102,
+              "under_price": -117,
+              "away_moneyline": -452,
+              "home_moneyline": 351,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -66386,11 +66992,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "BUF",
+                "favorite_spread": -8.5,
+                "total": 44.5,
+                "away_spread": -8.5,
+                "home_spread": 8.5,
+                "away_spread_price": -109,
+                "home_spread_price": -110,
+                "over_price": -102,
+                "under_price": -117,
+                "away_moneyline": -452,
+                "home_moneyline": 351,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:06.481301+00:00",
-          "price_timestamp": "2026-12-03T16:59:06.481301+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-CAR-MIN",
@@ -66405,10 +67043,10 @@
           "market_favorite": "MIN",
           "market_spread": -7.0,
           "market_total": 44.5,
-          "away_spread_price": -109,
-          "home_spread_price": -110,
-          "over_price": -103,
-          "under_price": -116,
+          "away_spread_price": -110,
+          "home_spread_price": -109,
+          "over_price": -107,
+          "under_price": -112,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -66439,6 +67077,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "MIN",
+              "favorite_spread": -7.0,
+              "total": 44.5,
+              "away_spread": 7.0,
+              "home_spread": -7.0,
+              "away_spread_price": -110,
+              "home_spread_price": -109,
+              "over_price": -107,
+              "under_price": -112,
+              "away_moneyline": 266,
+              "home_moneyline": -330,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -66571,11 +67236,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "MIN",
+                "favorite_spread": -7.0,
+                "total": 44.5,
+                "away_spread": 7.0,
+                "home_spread": -7.0,
+                "away_spread_price": -110,
+                "home_spread_price": -109,
+                "over_price": -107,
+                "under_price": -112,
+                "away_moneyline": 266,
+                "home_moneyline": -330,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:06.454860+00:00",
-          "price_timestamp": "2026-12-03T16:59:06.454860+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-HOU-PIT",
@@ -66589,11 +67286,11 @@
           "home_score": null,
           "market_favorite": "HOU",
           "market_spread": -2.5,
-          "market_total": 38.5,
-          "away_spread_price": -114,
-          "home_spread_price": -105,
-          "over_price": -106,
-          "under_price": -113,
+          "market_total": 36.5,
+          "away_spread_price": -113,
+          "home_spread_price": -106,
+          "over_price": -113,
+          "under_price": -106,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -66624,6 +67321,33 @@
               "label": "Thursday checkpoint",
               "unavailable_fields": [],
               "source_field_note": "ESPN pregame close fields are current observations, not true closing lines. Native creation timestamp not exposed."
+            },
+            {
+              "favorite": "HOU",
+              "favorite_spread": -2.5,
+              "total": 36.5,
+              "away_spread": -2.5,
+              "home_spread": 2.5,
+              "away_spread_price": -113,
+              "home_spread_price": -106,
+              "over_price": -113,
+              "under_price": -106,
+              "away_moneyline": -134,
+              "home_moneyline": 114,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+              "captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+              "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday 6 AM checkpoint",
+              "unavailable_fields": [
+                "provider_native_quote_timestamp"
+              ],
+              "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
             }
           ],
           "season_type": "REG",
@@ -66756,11 +67480,43 @@
               },
               "earlier_board_retrieved_at": "2026-12-03T16:58:58.499145+00:00",
               "selection_reason": "Latest validated DraftKings full-game pregame observation; source identity, kickoff, side conventions and market type verified. Earlier observations retained."
+            },
+            {
+              "checked_at": "2026-12-06T11:05:40.938412+00:00",
+              "selected_quote": {
+                "favorite": "HOU",
+                "favorite_spread": -2.5,
+                "total": 36.5,
+                "away_spread": -2.5,
+                "home_spread": 2.5,
+                "away_spread_price": -113,
+                "home_spread_price": -106,
+                "over_price": -113,
+                "under_price": -106,
+                "away_moneyline": -134,
+                "home_moneyline": 114,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "comparison_source_url": "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/",
+              "selection_reason": "Latest verified DraftKings full-game pregame quote; favorite sign, teams, kickoff and prices validated. Earlier observations preserved."
             }
           ],
           "price_provider": "DraftKings via ESPN",
-          "market_as_of": "2026-12-03T16:59:06.406547+00:00",
-          "price_timestamp": "2026-12-03T16:59:06.406547+00:00"
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
         },
         {
           "game_id": "2026-W13-DAL-SEA",

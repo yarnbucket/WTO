@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "season": 2026,
   "model_version": "week4-trial-v1",
-  "updated_at": "2026-11-29T11:14:08.015372+00:00",
+  "updated_at": "2026-12-06T11:05:40.938412+00:00",
   "methodology": {
     "projection": "Opponent-adjusted independent offensive/defensive scoring rates with two-game shrinkage; market is only compared afterward. Unresolved material personnel uncertainty holds betting calls.",
     "market_use": "Market is comparison only, never a projection input.",
@@ -88036,6 +88036,3165 @@
               "why_changed": "Scheduled verification; current sportsbook quote used only for comparison."
             }
           ]
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "games": [
+        {
+          "game_id": "2026-W13-SF-NYG",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-SF-NYG-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 28,
+                "home_score": 22,
+                "projected_total": 50,
+                "projected_margin": 6,
+                "winner": "SF",
+                "winner_side": "AWAY",
+                "win_probability": 0.702,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "SF",
+                "spread": -6.5,
+                "total": 46.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 28.27495572397807,
+                  "home": 21.70298602700837
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "SF": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "NYG": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-SF-NYG-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "SF",
+                  "player": "Deebo Samuel",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "SF",
+                  "player": "Mac Jones",
+                  "position": "QB",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "SF",
+                  "player": "Mike Evans",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "Achilles",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "SF",
+                  "player": "Dominick Puni",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "SF",
+                  "player": "DeForest Buckner",
+                  "position": "DT",
+                  "reported_status": "Questionable",
+                  "injury": "stinger",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NYG",
+                  "player": "Cam Skattebo",
+                  "position": "RB",
+                  "reported_status": "Out",
+                  "injury": "calf",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NYG",
+                  "player": "Tavierre Thomas",
+                  "position": "DB",
+                  "reported_status": "Out",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NYG",
+                  "player": "Tyrone Tracy Jr.",
+                  "position": "RB",
+                  "reported_status": "Doubtful",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NYG",
+                  "player": "Malik Nabers",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "heel",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NYG",
+                  "player": "Francis Mauigoa",
+                  "position": "OL",
+                  "reported_status": "Questionable",
+                  "injury": "neck), OLB",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NYG",
+                  "player": "Deonte Banks",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NYG",
+                  "player": "Korie Black",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "groin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "SF",
+                "favorite_spread": -7.5,
+                "total": 47.5,
+                "away_spread": -7.5,
+                "home_spread": 7.5,
+                "away_spread_price": -104,
+                "home_spread_price": -115,
+                "over_price": -107,
+                "under_price": -112,
+                "away_moneyline": -371,
+                "home_moneyline": 296,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T13:00:00-05:00",
+            "revision_id": "2026-W13-SF-NYG-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-CIN-CLE",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-CIN-CLE-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 26,
+                "home_score": 17,
+                "projected_total": 43,
+                "projected_margin": 9,
+                "winner": "CIN",
+                "winner_side": "AWAY",
+                "win_probability": 0.75,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "CIN",
+                "spread": -7,
+                "total": 40.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 25.908281895013733,
+                  "home": 17.484039470771314
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "CIN": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "CLE": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-CIN-CLE-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "CIN",
+                  "player": "Demetrius Knight Jr.",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CIN",
+                  "player": "Joe Burrow",
+                  "position": "QB",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CIN",
+                  "player": "Tee Higgins",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CLE",
+                  "player": "Malachi Corley",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "quad",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CLE",
+                  "player": "Derek Barnett",
+                  "position": "DE",
+                  "reported_status": "Out",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CLE",
+                  "player": "Denzel Boston",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "quad",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "CIN",
+                "favorite_spread": -7.0,
+                "total": 39.5,
+                "away_spread": -7.0,
+                "home_spread": 7.0,
+                "away_spread_price": -115,
+                "home_spread_price": -105,
+                "over_price": -116,
+                "under_price": -103,
+                "away_moneyline": -362,
+                "home_moneyline": 289,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T13:00:00-05:00",
+            "revision_id": "2026-W13-CIN-CLE-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-DET-ATL",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-DET-ATL-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 30,
+                "home_score": 22,
+                "projected_total": 52,
+                "projected_margin": 8,
+                "winner": "DET",
+                "winner_side": "AWAY",
+                "win_probability": 0.75,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "DET",
+                "spread": -6.5,
+                "total": 53.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 29.957462463049055,
+                  "home": 22.31789369848029
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "DET": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "ATL": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-DET-ATL-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "DET",
+                  "player": "Isiah Pacheco",
+                  "position": "RB",
+                  "reported_status": "Out",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DET",
+                  "player": "Malcolm Rodriguez",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DET",
+                  "player": "Ennis Rakestraw Jr.",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DET",
+                  "player": "Tate Ratledge",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DET",
+                  "player": "Derrick Moore",
+                  "position": "DE",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DET",
+                  "player": "D.J. Wonnum",
+                  "position": "EDGE",
+                  "reported_status": "Questionable",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DET",
+                  "player": "Brian Branch",
+                  "position": "S",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ATL",
+                  "player": "Jahan Dotson",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ATL",
+                  "player": "Billy Bowman Jr.",
+                  "position": "DB",
+                  "reported_status": "Out",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ATL",
+                  "player": "Divine Deablo",
+                  "position": "LB",
+                  "reported_status": "Doubtful",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ATL",
+                  "player": "Michael Penix Jr.",
+                  "position": "QB",
+                  "reported_status": "Questionable",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ATL",
+                  "player": "Zachariah Branch",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ATL",
+                  "player": "Matthew Bergeron",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ATL",
+                  "player": "DeMarcco Hellams",
+                  "position": "S",
+                  "reported_status": "Questionable",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "DET",
+                "favorite_spread": -6.5,
+                "total": 53.5,
+                "away_spread": -6.5,
+                "home_spread": 6.5,
+                "away_spread_price": -118,
+                "home_spread_price": -101,
+                "over_price": -114,
+                "under_price": -106,
+                "away_moneyline": -314,
+                "home_moneyline": 255,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T13:00:00-05:00",
+            "revision_id": "2026-W13-DET-ATL-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-GB-NO",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-GB-NO-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 23,
+                "home_score": 21,
+                "projected_total": 44,
+                "projected_margin": 2,
+                "winner": "GB",
+                "winner_side": "AWAY",
+                "win_probability": 0.571,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "GB",
+                "spread": -5.5,
+                "total": 43.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 22.949657186389025,
+                  "home": 20.600589587321426
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "GB": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "NO": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-GB-NO-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "GB",
+                  "player": "Josh Jacobs",
+                  "position": "RB",
+                  "reported_status": "Questionable",
+                  "injury": "finger",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Matthew Golden",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Christian Watson",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "concussion/rib",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Jonnu Smith",
+                  "position": "TE",
+                  "reported_status": "Questionable",
+                  "injury": "glute",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Kevin Zeitler",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "back/ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Jonathan Ford",
+                  "position": "DT",
+                  "reported_status": "Questionable",
+                  "injury": "calf",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Lukas Van Ness",
+                  "position": "EDGE",
+                  "reported_status": "Questionable",
+                  "injury": "toe",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Zaire Franklin",
+                  "position": "LB",
+                  "reported_status": "Questionable",
+                  "injury": "shin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Keisean Nixon",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "GB",
+                  "player": "Javon Bullard",
+                  "position": "S",
+                  "reported_status": "Questionable",
+                  "injury": "neck",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NO",
+                  "player": "Tyler Shough",
+                  "position": "QB",
+                  "reported_status": "Out",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NO",
+                  "player": "Martin Emerson",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "shin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NO",
+                  "player": "Quincy Riley",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "GB",
+                "favorite_spread": -6.0,
+                "total": 43.5,
+                "away_spread": -6.0,
+                "home_spread": 6.0,
+                "away_spread_price": -110,
+                "home_spread_price": -109,
+                "over_price": -118,
+                "under_price": -102,
+                "away_moneyline": -286,
+                "home_moneyline": 234,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T13:00:00-05:00",
+            "revision_id": "2026-W13-GB-NO-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-JAX-CHI",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-JAX-CHI-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 26,
+                "home_score": 23,
+                "projected_total": 49,
+                "projected_margin": 3,
+                "winner": "JAX",
+                "winner_side": "AWAY",
+                "win_probability": 0.606,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "CHI",
+                "spread": -3,
+                "total": 43.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 26.015737521324112,
+                  "home": 22.834210714797305
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "JAX": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "CHI": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-JAX-CHI-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "JAX",
+                  "player": "Bhayshul Tuten",
+                  "position": "RB",
+                  "reported_status": "Out",
+                  "injury": "ankle, foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "JAX",
+                  "player": "Parker Washington",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "JAX",
+                  "player": "Brenton Strange",
+                  "position": "TE",
+                  "reported_status": "Out",
+                  "injury": "concussion",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "JAX",
+                  "player": "Wyatt Milum",
+                  "position": "G",
+                  "reported_status": "Out",
+                  "injury": "concussion",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "JAX",
+                  "player": "Patrick Mekari",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "JAX",
+                  "player": "Kaevon Merriweather",
+                  "position": "S",
+                  "reported_status": "Questionable",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "JAX",
+                  "player": "Caleb Ransaw",
+                  "position": "S",
+                  "reported_status": "Questionable",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CHI",
+                  "player": "Colston Loveland",
+                  "position": "TE",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CHI",
+                  "player": "Hayden Large",
+                  "position": "TE",
+                  "reported_status": "Questionable",
+                  "injury": "abdomen",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CHI",
+                  "player": "Darnell Wright",
+                  "position": "OL",
+                  "reported_status": "Questionable",
+                  "injury": "calf",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CHI",
+                  "player": "Kyler Gordon",
+                  "position": "DB",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "CHI",
+                "favorite_spread": -3.0,
+                "total": 42.5,
+                "away_spread": 3.0,
+                "home_spread": -3.0,
+                "away_spread_price": -102,
+                "home_spread_price": -118,
+                "over_price": -119,
+                "under_price": -101,
+                "away_moneyline": 143,
+                "home_moneyline": -169,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T13:00:00-05:00",
+            "revision_id": "2026-W13-JAX-CHI-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-LAC-TB",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-LAC-TB-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 15,
+                "home_score": 27,
+                "projected_total": 42,
+                "projected_margin": 12,
+                "winner": "TB",
+                "winner_side": "HOME",
+                "win_probability": 0.75,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "TB",
+                "spread": -6,
+                "total": 41.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 15.244882212759308,
+                  "home": 26.73293582581292
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "LAC": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "TB": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-LAC-TB-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "LAC",
+                  "player": "Kimani Vidal",
+                  "position": "RB",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Derius Davis",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "concussion",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Brenen Thompson",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Logan Taylor",
+                  "position": "G",
+                  "reported_status": "Out",
+                  "injury": "concussion",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Daiyan Henley",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Justin Herbert",
+                  "position": "QB",
+                  "reported_status": "Questionable",
+                  "injury": "concussion",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Tre Harris",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "David Njoku",
+                  "position": "TE",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Travis Burke",
+                  "position": "OT",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder), OLB",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "LAC",
+                  "player": "Tarheeb Still",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TB",
+                  "player": "Josh Hayes",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TB",
+                  "player": "Antoine Winfield Jr.",
+                  "position": "S",
+                  "reported_status": "Out",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TB",
+                  "player": "Jalen McMillan",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "knee/calf",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "TB",
+                "favorite_spread": -6.0,
+                "total": 41.5,
+                "away_spread": 6.0,
+                "home_spread": -6.0,
+                "away_spread_price": -112,
+                "home_spread_price": -107,
+                "over_price": -110,
+                "under_price": -109,
+                "away_moneyline": 234,
+                "home_moneyline": -286,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T13:00:00-05:00",
+            "revision_id": "2026-W13-LAC-TB-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-WAS-TEN",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-WAS-TEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 27,
+                "home_score": 21,
+                "projected_total": 48,
+                "projected_margin": 6,
+                "winner": "WAS",
+                "winner_side": "AWAY",
+                "win_probability": 0.702,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "WAS",
+                "spread": -3.5,
+                "total": 42.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 26.793082848250442,
+                  "home": 21.150600330767926
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "WAS": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "TEN": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-WAS-TEN-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "WAS",
+                  "player": "Luke McCaffrey",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "neck",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "WAS",
+                  "player": "Antonio Williams",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "WAS",
+                  "player": "Ale Kaho",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "WAS",
+                  "player": "Amik Robertson",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "WAS",
+                  "player": "Lucas Patrick",
+                  "position": "C",
+                  "reported_status": "Questionable",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TEN",
+                  "player": "Chimere Dike",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TEN",
+                  "player": "Dan Moore Jr.",
+                  "position": "OT",
+                  "reported_status": "Out",
+                  "injury": "biceps), G Jackson Slater (foot), G",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TEN",
+                  "player": "Carnell Tate",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder, neck",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TEN",
+                  "player": "Fernando Carmona",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TEN",
+                  "player": "John Franklin-Myers",
+                  "position": "DE",
+                  "reported_status": "Questionable",
+                  "injury": "back, foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TEN",
+                  "player": "Alontae Taylor",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "neck",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "TEN",
+                  "player": "Terrell Burgess",
+                  "position": "S",
+                  "reported_status": "Questionable",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "WSH",
+                "favorite_spread": -3.5,
+                "total": 42.5,
+                "away_spread": -3.5,
+                "home_spread": 3.5,
+                "away_spread_price": -114,
+                "home_spread_price": -105,
+                "over_price": -107,
+                "under_price": -112,
+                "away_moneyline": -212,
+                "home_moneyline": 176,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T13:00:00-05:00",
+            "revision_id": "2026-W13-WAS-TEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-MIA-DEN",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-MIA-DEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 14,
+                "home_score": 24,
+                "projected_total": 38,
+                "projected_margin": 10,
+                "winner": "DEN",
+                "winner_side": "HOME",
+                "win_probability": 0.75,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "DEN",
+                "spread": -16.5,
+                "total": 36.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 14.152578101600447,
+                  "home": 24.37285782188017
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "MIA": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "DEN": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-MIA-DEN-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "MIA",
+                  "player": "Jared Wayne",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "quad",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIA",
+                  "player": "Austin Jackson",
+                  "position": "OT",
+                  "reported_status": "Out",
+                  "injury": "elbow/knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIA",
+                  "player": "Bradley Pinion",
+                  "position": "P",
+                  "reported_status": "Out",
+                  "injury": "right groin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIA",
+                  "player": "Aaron Brewer",
+                  "position": "C",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIA",
+                  "player": "Willie Gay Jr.",
+                  "position": "LB",
+                  "reported_status": "Questionable",
+                  "injury": "neck",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIA",
+                  "player": "Julius Brents",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "neck/shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIA",
+                  "player": "Zayne Anderson",
+                  "position": "S",
+                  "reported_status": "Questionable",
+                  "injury": "neck",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DEN",
+                  "player": "Caleb Lohner",
+                  "position": "TE",
+                  "reported_status": "Out",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "DEN",
+                  "player": "RJ Harvey",
+                  "position": "RB",
+                  "reported_status": "Questionable",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "DEN",
+                "favorite_spread": -17.5,
+                "total": 36.5,
+                "away_spread": 17.5,
+                "home_spread": -17.5,
+                "away_spread_price": -119,
+                "home_spread_price": -101,
+                "over_price": -109,
+                "under_price": -110,
+                "away_moneyline": 1060,
+                "home_moneyline": -2100,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T16:05:00-05:00",
+            "revision_id": "2026-W13-MIA-DEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-PHI-ARI",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-PHI-ARI-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 23,
+                "home_score": 20,
+                "projected_total": 43,
+                "projected_margin": 3,
+                "winner": "PHI",
+                "winner_side": "AWAY",
+                "win_probability": 0.606,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "PHI",
+                "spread": -3.5,
+                "total": 37.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 23.05974991799014,
+                  "home": 20.057505634495854
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "PHI": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "ARI": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-PHI-ARI-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "PHI",
+                  "player": "Tank Bigsby",
+                  "position": "RB",
+                  "reported_status": "Out",
+                  "injury": "abdomen",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PHI",
+                  "player": "Dallas Goedert",
+                  "position": "TE",
+                  "reported_status": "Out",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PHI",
+                  "player": "Jonathan Jones",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PHI",
+                  "player": "Marcus Epps",
+                  "position": "S",
+                  "reported_status": "Out",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PHI",
+                  "player": "DeVonta Smith",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "abdomen",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ARI",
+                  "player": "Carson Beck",
+                  "position": "QB",
+                  "reported_status": "Out",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ARI",
+                  "player": "Bam Knight",
+                  "position": "RB",
+                  "reported_status": "Out",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ARI",
+                  "player": "Jeremiyah Love",
+                  "position": "RB",
+                  "reported_status": "Out",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ARI",
+                  "player": "Cody Simon",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ARI",
+                  "player": "Jon Gaines II",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "ankle), OLB",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "ARI",
+                  "player": "Max Melton",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "PHI",
+                "favorite_spread": -3.5,
+                "total": 38.5,
+                "away_spread": -3.5,
+                "home_spread": 3.5,
+                "away_spread_price": -118,
+                "home_spread_price": -101,
+                "over_price": -106,
+                "under_price": -113,
+                "away_moneyline": -208,
+                "home_moneyline": 174,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T16:05:00-05:00",
+            "revision_id": "2026-W13-PHI-ARI-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-BUF-NE",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-BUF-NE-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 28,
+                "home_score": 22,
+                "projected_total": 50,
+                "projected_margin": 6,
+                "winner": "BUF",
+                "winner_side": "AWAY",
+                "win_probability": 0.702,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "BUF",
+                "spread": -8.5,
+                "total": 44.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 28.002457970335062,
+                  "home": 21.774311117188212
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "BUF": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "NE": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-BUF-NE-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "BUF",
+                  "player": "T.J. Sanders",
+                  "position": "DL",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "BUF",
+                  "player": "Christian Benford",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "groin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Drake Maye",
+                  "position": "QB",
+                  "reported_status": "Out",
+                  "injury": "fibula",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Christian Barmore",
+                  "position": "DT",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Carlton Davis",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Romeo Doubs",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Will Campbell",
+                  "position": "OT",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Alijah Vera-Tucker",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Jared Wilson",
+                  "position": "C",
+                  "reported_status": "Questionable",
+                  "injury": "elbow",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Christian Elliss",
+                  "position": "LB",
+                  "reported_status": "Questionable",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "NE",
+                  "player": "Charles Woods",
+                  "position": "CB",
+                  "reported_status": "Questionable",
+                  "injury": "ankle",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "BUF",
+                "favorite_spread": -8.5,
+                "total": 44.5,
+                "away_spread": -8.5,
+                "home_spread": 8.5,
+                "away_spread_price": -109,
+                "home_spread_price": -110,
+                "over_price": -102,
+                "under_price": -117,
+                "away_moneyline": -452,
+                "home_moneyline": 351,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T16:25:00-05:00",
+            "revision_id": "2026-W13-BUF-NE-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-CAR-MIN",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-CAR-MIN-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 19,
+                "home_score": 24,
+                "projected_total": 43,
+                "projected_margin": 5,
+                "winner": "MIN",
+                "winner_side": "HOME",
+                "win_probability": 0.671,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "MIN",
+                "spread": -7,
+                "total": 44.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 18.718764243205587,
+                  "home": 23.807633707075045
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "CAR": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "MIN": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-CAR-MIN-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "CAR",
+                  "player": "Feleipe Franks",
+                  "position": "TE",
+                  "reported_status": "Questionable",
+                  "injury": "wrist",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CAR",
+                  "player": "Monroe Freeling",
+                  "position": "OT",
+                  "reported_status": "Questionable",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CAR",
+                  "player": "Rasheed Walker",
+                  "position": "OT",
+                  "reported_status": "Questionable",
+                  "injury": "groin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "CAR",
+                  "player": "Bobby Okereke",
+                  "position": "LB",
+                  "reported_status": "Questionable",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIN",
+                  "player": "Blake Cashman",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIN",
+                  "player": "Isaiah Rodgers",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "injury": "thigh",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIN",
+                  "player": "Jordan Addison",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "thumb",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIN",
+                  "player": "Myles Price",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "groin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "MIN",
+                  "player": "Christian Darrisaw",
+                  "position": "OT",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "MIN",
+                "favorite_spread": -7.0,
+                "total": 44.5,
+                "away_spread": 7.0,
+                "home_spread": -7.0,
+                "away_spread_price": -110,
+                "home_spread_price": -109,
+                "over_price": -107,
+                "under_price": -112,
+                "away_moneyline": 266,
+                "home_moneyline": -330,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T16:25:00-05:00",
+            "revision_id": "2026-W13-CAR-MIN-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W13-HOU-PIT",
+          "revisions": [
+            {
+              "revision_id": "2026-W13-HOU-PIT-baseline-recovery-2026-12-05T19:45:44.941Z",
+              "revision_type": "recovered_baseline",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-05T19:45:44.941Z",
+              "verified_at": "2026-12-05T19:45:44.941Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 21,
+                "home_score": 22,
+                "projected_total": 43,
+                "projected_margin": 1,
+                "winner": "PIT",
+                "winner_side": "HOME",
+                "win_probability": 0.536,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "factor_summary": {
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "Official Friday/Saturday game designations verified; final 90-minute inactive list pending. No unapproved player-specific point adjustment."
+                }
+              },
+              "injuries": [],
+              "unavailable_fields": [
+                {
+                  "field": "final_inactives",
+                  "reason": "Official 90-minute inactive list not yet published at the 6 AM check."
+                },
+                {
+                  "field": "weather",
+                  "reason": "Production weather remains link-only and optional; no embedded weather snapshot changed."
+                }
+              ],
+              "market_comparison": {
+                "favorite": "HOU",
+                "spread": -1.5,
+                "total": 36.5,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-05T19:45:19Z",
+                "ats_lean": null,
+                "total_lean": null,
+                "call_type": "conditional_best_available_baseline"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 12,
+                "input_cutoff": "2026-12-05T19:45:44.941Z",
+                "raw_scores": {
+                  "away": 20.916210884087977,
+                  "home": 21.839579182456276
+                },
+                "source_snapshot": "maintenance/checkpoints/2026-12-03-week13-scoring-recovery.json"
+              },
+              "team_reads": {
+                "HOU": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                },
+                "PIT": {
+                  "player_upside": "Player upside remains unverified without a supported player-level model input.",
+                  "keys_to_compete": "Protect the ball and convert scoring chances.",
+                  "watch_out": "Final inactive status remains pending."
+                }
+              },
+              "verification_confirmation": {
+                "status": "conditional_best_available",
+                "source_urls": [
+                  "https://www.nfl.com/schedules/2026/by-week/week-13",
+                  "https://www.nfl.com/schedules/2026/by-week/week-13"
+                ],
+                "verified_at": "2026-12-05T19:45:44.941Z",
+                "note": "Independent baseline preserved exactly; market lines were not used to derive projected points."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [
+            {
+              "evidence_id": "2026-W13-HOU-PIT-sunday-2026-12-06T11:05:40.938412+00:00",
+              "evidence_type": "sunday_final_designations_and_market_check",
+              "verified_at": "2026-12-06T11:05:40.938412+00:00",
+              "injuries": [
+                {
+                  "team": "HOU",
+                  "player": "Kayshon Boutte",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "hip",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "HOU",
+                  "player": "Nikko Remigio",
+                  "position": "WR",
+                  "reported_status": "Out",
+                  "injury": "concussion",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "HOU",
+                  "player": "Danielle Hunter",
+                  "position": "DE",
+                  "reported_status": "Out",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "HOU",
+                  "player": "Jake Hansen",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "back",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "HOU",
+                  "player": "Jake Hummel",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "abdomen/groin",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "HOU",
+                  "player": "Tank Dell",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "shoulder",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "HOU",
+                  "player": "Marvin Harrison Jr.",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "hamstring",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PIT",
+                  "player": "Jack Sawyer",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PIT",
+                  "player": "Brandin Echols",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "injury": "quad",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PIT",
+                  "player": "Michael Pittman",
+                  "position": "WR",
+                  "reported_status": "Questionable",
+                  "injury": "foot",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PIT",
+                  "player": "Pat Freiermuth",
+                  "position": "TE",
+                  "reported_status": "Questionable",
+                  "injury": "illness",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                },
+                {
+                  "team": "PIT",
+                  "player": "Gennings Dunker",
+                  "position": "G",
+                  "reported_status": "Questionable",
+                  "injury": "knee",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "verified_at": "2026-12-06T11:05:40.938412+00:00"
+                }
+              ],
+              "market": {
+                "favorite": "HOU",
+                "favorite_spread": -2.5,
+                "total": 36.5,
+                "away_spread": -2.5,
+                "home_spread": 2.5,
+                "away_spread_price": -113,
+                "home_spread_price": -106,
+                "over_price": -113,
+                "under_price": -106,
+                "away_moneyline": -134,
+                "home_moneyline": 114,
+                "provider": "DraftKings via ESPN",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                "captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "retrieved_at": "2026-12-06T11:05:40.938412+00:00",
+                "spread_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "total_captured_at": "2026-12-06T11:05:40.938412+00:00",
+                "provider_timestamp": null,
+                "line_type": "market_snapshot",
+                "market_scope": "full_game",
+                "label": "Sunday 6 AM checkpoint",
+                "unavailable_fields": [
+                  "provider_native_quote_timestamp"
+                ],
+                "source_field_note": "Pregame ESPN nested close fields are current observations only; no sportsbook-native quote timestamp exposed."
+              },
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "official game designations"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "independent role and usage interpretation only"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000",
+                  "checked_at": "2026-12-06T11:05:40.938412+00:00",
+                  "scope": "current full-game market"
+                }
+              ],
+              "unavailable_fields": [
+                "official_90_minute_inactives",
+                "sportsbook_native_quote_timestamp",
+                "embedded_weather_snapshot"
+              ],
+              "assessment": "Current evidence was checked but did not authorize a point-model adjustment; original independent score remains operative."
+            }
+          ],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-06T11:05:40.938412+00:00",
+            "official_kickoff": "2026-12-06T20:20:00-05:00",
+            "revision_id": "2026-W13-HOU-PIT-baseline-recovery-2026-12-05T19:45:44.941Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
         }
       ]
     }

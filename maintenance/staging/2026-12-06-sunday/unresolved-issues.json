@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-12-06T11:05:40.938412+00:00",
+  "required": [],
+  "optional": [
+    "official 90-minute inactive lists pending",
+    "sportsbook-native quote timestamps unavailable",
+    "production weather remains link-only and unchanged"
+  ],
+  "next_actions": [
+    "Check final inactives only within authorized conditional recovery if an otherwise required capture fails; never revise after kickoff."
+  ]
+}

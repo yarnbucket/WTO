@@ -1,0 +1,50 @@
+{
+  "run": "Sunday 2026-12-06 6 AM ET",
+  "base_commit": "fc5e6be6c995d71baa0c68da7672828d3e717654",
+  "generated_at": "2026-12-06T11:05:40.938412+00:00",
+  "changed_files": [
+    "ff26-nfl-lines-2026.json",
+    "wto-game-insights-2026.json",
+    "wto-ex-week13-20261206.json",
+    "wto-slip.js",
+    "sw.js",
+    "index.html"
+  ],
+  "checks": {
+    "json_parse": true,
+    "sunday_game_count": true,
+    "insight_lock_count": true,
+    "all_locks_before_kickoff": true,
+    "residual_set_unchanged": true,
+    "residual_sample_size": true,
+    "kc_final_grade_repaired": true,
+    "kc_closing_remains_null": true,
+    "all_current_prices_present": true,
+    "opening_history_preserved": true,
+    "weather_objects_unchanged": true,
+    "model_scores_preserved": true,
+    "pages_exception_needed": false
+  },
+  "unresolved_optional_fields": [
+    "official 90-minute inactive lists pending",
+    "sportsbook-native quote timestamps unavailable",
+    "production weather remains link-only and unchanged"
+  ],
+  "unresolved_required_fields": [],
+  "publish_decision": "publish",
+  "notes": [
+    "All 12 Sunday forecasts locked before kickoff and before the target window; no Pages exception entry required.",
+    "KC-LAR explicit closing market remains unavailable; Last Verified grading fields used.",
+    "MY PICKS and prior immutable market/prediction histories preserved."
+  ],
+  "test_summary": {
+    "targeted": "21 passed, 0 failed",
+    "full_suite": "178 passed, 5 failed",
+    "known_preexisting_failures": [
+      "stale service-worker version assertions (2)",
+      "historical team-read fixture assertion",
+      "Week 4 retrospective prose fixture assertion",
+      "stale manifest version assertion"
+    ]
+  }
+}
