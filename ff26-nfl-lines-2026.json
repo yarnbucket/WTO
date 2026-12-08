@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-06T11:05:40.938412+00:00",
+  "updated_at": "2026-12-08T19:43:58.075Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -64597,9 +64597,9 @@
           "schedule_detail": "Sun, December 6th at 1:00 PM EST",
           "away": "SF",
           "home": "NYG",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 33,
+          "home_score": 23,
           "market_favorite": "SF",
           "market_spread": -7.5,
           "market_total": 47.5,
@@ -64610,10 +64610,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "SF",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 56,
           "market_snapshots": [
             {
               "favorite": "SF",
@@ -64832,7 +64832,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-CIN-CLE",
@@ -64841,9 +64849,9 @@
           "schedule_detail": "Sun, December 6th at 1:00 PM EST",
           "away": "CIN",
           "home": "CLE",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 27,
           "market_favorite": "CIN",
           "market_spread": -7.0,
           "market_total": 39.5,
@@ -64854,10 +64862,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "CLE",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 37,
           "market_snapshots": [
             {
               "favorite": "CIN",
@@ -65076,7 +65084,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-DET-ATL",
@@ -65085,9 +65101,9 @@
           "schedule_detail": "Sun, December 6th at 1:00 PM EST",
           "away": "DET",
           "home": "ATL",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 20,
+          "home_score": 12,
           "market_favorite": "DET",
           "market_spread": -6.5,
           "market_total": 53.5,
@@ -65098,10 +65114,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "DET",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 32,
           "market_snapshots": [
             {
               "favorite": "DET",
@@ -65320,7 +65336,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-GB-NO",
@@ -65329,9 +65353,9 @@
           "schedule_detail": "Sun, December 6th at 1:00 PM EST",
           "away": "GB",
           "home": "NO",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 33,
+          "home_score": 20,
           "market_favorite": "GB",
           "market_spread": -6.0,
           "market_total": 43.5,
@@ -65342,10 +65366,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "GB",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 53,
           "market_snapshots": [
             {
               "favorite": "GB",
@@ -65564,7 +65588,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-JAX-CHI",
@@ -65573,9 +65605,9 @@
           "schedule_detail": "Sun, December 6th at 1:00 PM EST",
           "away": "JAX",
           "home": "CHI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 9,
+          "home_score": 27,
           "market_favorite": "CHI",
           "market_spread": -3.0,
           "market_total": 42.5,
@@ -65586,10 +65618,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "CHI",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 36,
           "market_snapshots": [
             {
               "favorite": "CHI",
@@ -65808,7 +65840,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-LAC-TB",
@@ -65817,9 +65857,9 @@
           "schedule_detail": "Sun, December 6th at 1:00 PM EST",
           "away": "LAC",
           "home": "TB",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 12,
+          "home_score": 20,
           "market_favorite": "TB",
           "market_spread": -6.0,
           "market_total": 41.5,
@@ -65830,10 +65870,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "TB",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 32,
           "market_snapshots": [
             {
               "favorite": "TB",
@@ -66052,7 +66092,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-WAS-TEN",
@@ -66061,9 +66109,9 @@
           "schedule_detail": "Sun, December 6th at 1:00 PM EST",
           "away": "WAS",
           "home": "TEN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 20,
+          "home_score": 27,
           "market_favorite": "WAS",
           "market_spread": -3.5,
           "market_total": 42.5,
@@ -66074,10 +66122,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "TEN",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 47,
           "market_snapshots": [
             {
               "favorite": "WAS",
@@ -66296,7 +66344,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-MIA-DEN",
@@ -66305,9 +66361,9 @@
           "schedule_detail": "Sun, December 6th at 4:05 PM EST",
           "away": "MIA",
           "home": "DEN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 41,
           "market_favorite": "DEN",
           "market_spread": -17.5,
           "market_total": 36.5,
@@ -66318,10 +66374,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "DEN",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 51,
           "market_snapshots": [
             {
               "favorite": "DEN",
@@ -66540,7 +66596,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-PHI-ARI",
@@ -66549,9 +66613,9 @@
           "schedule_detail": "Sun, December 6th at 4:05 PM EST",
           "away": "PHI",
           "home": "ARI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 38,
+          "home_score": 39,
           "market_favorite": "PHI",
           "market_spread": -3.5,
           "market_total": 38.5,
@@ -66562,10 +66626,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "ARI",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 77,
           "market_snapshots": [
             {
               "favorite": "PHI",
@@ -66784,7 +66848,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-BUF-NE",
@@ -66793,9 +66865,9 @@
           "schedule_detail": "Sun, December 6th at 4:25 PM EST",
           "away": "BUF",
           "home": "NE",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 24,
+          "home_score": 26,
           "market_favorite": "BUF",
           "market_spread": -8.5,
           "market_total": 44.5,
@@ -66806,10 +66878,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "NE",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 50,
           "market_snapshots": [
             {
               "favorite": "BUF",
@@ -67028,7 +67100,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-CAR-MIN",
@@ -67037,9 +67117,9 @@
           "schedule_detail": "Sun, December 6th at 4:25 PM EST",
           "away": "CAR",
           "home": "MIN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 17,
+          "home_score": 30,
           "market_favorite": "MIN",
           "market_spread": -7.0,
           "market_total": 44.5,
@@ -67050,10 +67130,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "MIN",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 47,
           "market_snapshots": [
             {
               "favorite": "MIN",
@@ -67272,7 +67352,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-HOU-PIT",
@@ -67281,9 +67369,9 @@
           "schedule_detail": "Sun, December 6th at 8:20 PM EST",
           "away": "HOU",
           "home": "PIT",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 13,
           "market_favorite": "HOU",
           "market_spread": -2.5,
           "market_total": 36.5,
@@ -67294,10 +67382,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "PIT",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 23,
           "market_snapshots": [
             {
               "favorite": "HOU",
@@ -67516,7 +67604,15 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-06T11:05:40.938412+00:00",
-          "price_timestamp": "2026-12-06T11:05:40.938412+00:00"
+          "price_timestamp": "2026-12-06T11:05:40.938412+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ]
         },
         {
           "game_id": "2026-W13-DAL-SEA",
@@ -67525,9 +67621,9 @@
           "schedule_detail": "Mon, December 7th at 8:15 PM EST",
           "away": "DAL",
           "home": "SEA",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 36,
           "market_favorite": "SEA",
           "market_spread": -6.5,
           "market_total": 51.5,
@@ -67538,10 +67634,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "SEA",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 46,
           "market_snapshots": [
             {
               "favorite": "SEA",
@@ -67701,7 +67797,42 @@
           ],
           "price_provider": "DraftKings via ESPN",
           "market_as_of": "2026-12-03T16:59:06.477360+00:00",
-          "price_timestamp": "2026-12-03T16:59:06.477360+00:00"
+          "price_timestamp": "2026-12-03T16:59:06.477360+00:00",
+          "verified_at": "2026-12-08T19:43:58.075Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            },
+            {
+              "provider": "NFL gamebook",
+              "url": "https://static.www.nfl.com/image/upload/v1796719731/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf#page=4",
+              "verified_at": "2026-12-08T19:43:58.075Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL gamebook"
+            ],
+            "source_urls": [
+              "https://static.www.nfl.com/image/upload/v1796719731/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf#page=4"
+            ],
+            "verified_at": "2026-12-08T19:43:58.075Z",
+            "available_metrics": {
+              "DAL_first_downs": 15,
+              "SEA_first_downs": 22,
+              "DAL_net_yards": 276,
+              "SEA_net_yards": 336,
+              "DAL_net_rushing_yards": 76,
+              "SEA_net_rushing_yards": 208,
+              "DAL_time_of_possession": "28:36",
+              "SEA_time_of_possession": "31:24"
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         }
       ]
     },
