@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v146-magic-title-cache-isolation1';
+const CACHE = 'wto-shell-v147-grinch-cycle-cache-isolation1';
 
 const SHELL = [
   './',
