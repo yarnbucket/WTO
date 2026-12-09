@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v145-winter-stadium-cache-isolation1';
+const CACHE = 'wto-shell-v146-magic-title-cache-isolation1';
 
 const SHELL = [
   './',
