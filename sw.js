@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v148-grinch-leftward-cache-isolation1';
+const CACHE = 'wto-shell-v149-christmas-stability-cache-isolation1';
 
 const SHELL = [
   './',
