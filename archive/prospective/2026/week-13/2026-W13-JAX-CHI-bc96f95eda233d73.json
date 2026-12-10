@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "bc96f95eda233d73441a9ca086fd0f0a5a87981006440a01a05fd06ba1015252",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "121006c40c085dd1cd04c2c4f2ecbcac0a496ddf601197ef2ac87565964308c8",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-06T11:09:04.802Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-JAX-CHI",
+          "away": "JAX",
+          "home": "CHI",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-JAX-CHI-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "projection": {
+            "winner": "JAX",
+            "win_probability": 0.606,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "CHI",
+            "spread": -3,
+            "total": 42.5
+          }
+        }
+      ]
+    }
+  }
+}

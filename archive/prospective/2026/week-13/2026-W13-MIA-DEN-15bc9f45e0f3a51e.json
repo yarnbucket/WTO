@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "15bc9f45e0f3a51e165f4c0362c9f4f3c085514d34bd6601b244981e862980c5",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "cc28d3c67e9d5a62e95acb8b28e9d3472af32770dc4ff0ddc91f7d0c8270c789",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-06T11:09:04.802Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-MIA-DEN",
+          "away": "MIA",
+          "home": "DEN",
+          "kickoff": "2026-12-06T16:05:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-MIA-DEN-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "projection": {
+            "winner": "DEN",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "DEN",
+            "spread": -17.5,
+            "total": 36.5
+          }
+        }
+      ]
+    }
+  }
+}

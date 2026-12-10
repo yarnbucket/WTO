@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "9747df3ad781ac058b12f6de4262647664b608a5d7457e0972d84aab0b2a299d",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "02aaa7b4c5c8d835f8096cb2ec03dcfc86d7e0c147e69bd8ef009e728b6fcdb2",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-06T11:09:04.802Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-PHI-ARI",
+          "away": "PHI",
+          "home": "ARI",
+          "kickoff": "2026-12-06T16:05:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-PHI-ARI-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "projection": {
+            "winner": "PHI",
+            "win_probability": 0.606,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "PHI",
+            "spread": -3.5,
+            "total": 38.5
+          }
+        }
+      ]
+    }
+  }
+}

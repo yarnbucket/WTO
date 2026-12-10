@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "ac43d14d131c4ade105ebb024537a55163b899d6d6b9e6072c7f5ec56f038e67",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "794f36137e4f09922f3002ffe085a299f6833734a47b9dd5dacd7825b7125cf8",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-06T11:09:04.802Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-HOU-PIT",
+          "away": "HOU",
+          "home": "PIT",
+          "kickoff": "2026-12-06T20:20:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-HOU-PIT-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "projection": {
+            "winner": "PIT",
+            "win_probability": 0.536,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "HOU",
+            "spread": -2.5,
+            "total": 36.5
+          }
+        }
+      ]
+    }
+  }
+}
