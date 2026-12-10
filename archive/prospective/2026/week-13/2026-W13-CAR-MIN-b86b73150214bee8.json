@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "b86b73150214bee8bf2079c703e42fb03333020a4ec588bade5d261fcca52905",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "50b431a4c822c1d342f3ab3cef319f6869657aa148ba9c946f183a7854c5099f",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-05T19:46:02.137Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-CAR-MIN",
+          "away": "CAR",
+          "home": "MIN",
+          "kickoff": "2026-12-06T16:25:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-CAR-MIN-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-05T19:45:19Z",
+          "projection": {
+            "winner": "MIN",
+            "win_probability": 0.671,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "MIN",
+            "spread": -7,
+            "total": 44.5
+          }
+        }
+      ]
+    }
+  }
+}

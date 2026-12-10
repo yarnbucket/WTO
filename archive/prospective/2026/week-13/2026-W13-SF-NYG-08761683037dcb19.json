@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "08761683037dcb1906f44c7c8746746ae27b066da4da996a32c396cd82937920",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "cbd926913c0a90c94467e1bed9d163f88ceeddacd7354dafda71760556a6562e",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-05T19:46:02.137Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-SF-NYG",
+          "away": "SF",
+          "home": "NYG",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-SF-NYG-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-05T19:45:19Z",
+          "projection": {
+            "winner": "SF",
+            "win_probability": 0.702,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "SF",
+            "spread": -6.5,
+            "total": 46.5
+          }
+        }
+      ]
+    }
+  }
+}
