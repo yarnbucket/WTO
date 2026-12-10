@@ -31,3 +31,33 @@ Try Classic, Vintage, Halloween, or Christmas in **Settings**. Choose a home bac
 ## Stay Updated
 
 At the bottom of **Settings**, tap **Update Now**. Turn off **Show update alerts** to hide popups; update checks continue. Your saved picks stay with you.
+
+## Learn More — Understanding WTO Statistics
+
+### Team trends and ATS
+
+ATS means against the spread. Overall ATS includes all eligible games; Home ATS and Away ATS include only games at the respective venue. Cover percentage = covers ÷ (covers + failures to cover) × 100. Pushes are excluded. Over % = overs ÷ (overs + unders) × 100. Each point is cumulative through a completed week; future weeks are blank. Home games, byes and pushes can leave away ATS unchanged. A 50% rate means equal covers and misses, not a 50% chance of winning the next game. Always consider sample size: 1–0 and 6–0 both equal 100%.
+
+### Reading the chart and filters
+
+The horizontal axis is NFL week; the vertical axis is percentage. Each line represents a team. Favorites selects your favorite teams, All 32 selects the league, and + My Picks overlays your graded personal ATS or total selections. The overlay measures pick accuracy, not team cover frequency. A flat line during completed weeks may simply mean no qualifying result.
+
+### Line accuracy — historical scatter plot
+
+The horizontal axis represents combined points; the vertical axis represents home-team scoring margin. Hollow points represent historical closing market projections; filled points represent actual outcomes. Connecting segments show the difference for a game. Green actual points mean over, gray under, and gold push. The displayed game count is the number of unique eligible archived games in the selected teams, not necessarily every NFL game. The historical archive is labeled 2021–2025; coverage and closing-line accuracy require verification. These are market lines, not independent WTO forecasts.
+
+### Worked example
+
+Suppose the home team is favored by 3 and the total is 45. If the home team wins 34–20, actual margin is +14 and total is 54. The total error is +9 and home-margin error is +11. The home team covers and the game goes over. A home favorite listed at −3 corresponds to an expected home margin of +3; an underdog at +3 corresponds to −3. The historical chart's spread-sign mapping must be audited before interpreting directional bias.
+
+### What can we learn?
+
+Explore whether markets systematically underestimate scoring or particular teams, whether large favorites have larger errors, whether projected-total ranges have different over/under frequencies, and which teams have more variable outcomes. These are research questions, not conclusions established by the scatter plot. Historical patterns do not guarantee future results.
+
+### Additional accuracy measures — proposed
+
+Signed average error measures directional bias (actual minus projected). Mean absolute error measures typical miss size in points. Spread within 3 and total within 7 measure the fraction of eligible games with absolute errors at or below those thresholds. Standard deviation measures variability of errors. Report sample size and missing data with every measure. Separate spread accuracy and total accuracy scatter plots can use an equality diagonal; team bias and mean absolute error can use bar charts. These additional metrics and views are proposed, not currently implemented.
+
+### WTO versus the market — proposed evaluation
+
+Compare timestamped independent WTO predictions and closing market lines against the same verified final scores. Preserve original forecasts, use consistent sign conventions and samples, and avoid hindsight changes. Audit dates, duplicate games, missing lines, pushes and final scores before drawing conclusions. The 1,359 games seen in the December 9 screenshot are an observed chart count, not a verified complete historical dataset.
