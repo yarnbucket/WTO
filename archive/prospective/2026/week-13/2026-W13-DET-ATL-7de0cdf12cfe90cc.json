@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "7de0cdf12cfe90ccbb70774b83ded9b6ce8a30f92fb49c3e4c29aa787b132969",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "ee4656e35d273d606e8be210a39f1e702c16dea93d94c5639ddf80d28a4239fd",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-06T11:10:57.386Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W13-DET-ATL",
+          "away": "DET",
+          "home": "ATL",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "projection_generated_at": "2026-12-05T19:45:44.941Z",
+          "projection_revision_id": "2026-W13-DET-ATL-baseline-recovery-2026-12-05T19:45:44.941Z",
+          "market_as_of": "2026-12-06T11:05:40.938412+00:00",
+          "projection": {
+            "winner": "DET",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "DET",
+            "spread": -6.5,
+            "total": 53.5
+          }
+        }
+      ]
+    }
+  }
+}
