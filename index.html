@@ -901,17 +901,18 @@ function rankTeamTrends(games,teams,week,mode,atsFor,totalFor){
    if(validAts){const result=ats==='PUSH'?'p':ats===team?'w':'l';r.ats[result]++;if(validRole&&team!==g.favorite)r.dog[result]++;}
   }
  }
- const rankings={};
+ const rankings={},allRankings={};
  for(const key of ['over','under','ats','dog']){
-  rankings[key]=[...records.values()].map(r=>({team:r.team,...r[key],n:r[key].w+r[key].l})).filter(r=>r.n>0).sort((a,b)=>b.w*a.n-a.w*b.n||b.n-a.n||a.team.localeCompare(b.team)).slice(0,5).map(r=>({...r,pct:100*r.w/r.n}));
+  allRankings[key]=[...records.values()].map(r=>({team:r.team,...r[key],n:r[key].w+r[key].l})).filter(r=>r.n>0).sort((a,b)=>b.w*a.n-a.w*b.n||b.n-a.n||a.team.localeCompare(b.team)).map(r=>({...r,pct:100*r.w/r.n}));
+  rankings[key]=allRankings[key].slice(0,5);
  }
- return {rankings,finals,latestWeek,missingAts,missingTotal,missingRole};
+ return {rankings,allRankings,records,finals,latestWeek,missingAts,missingTotal,missingRole};
 }
 function scopeTeamTrendTables(scope,mode){
  const week=Number(current),r=rankTeamTrends(Object.values(data).flat(),summaryScopeTeams(scope),week,mode,resolvedAts,resolvedTotalResult);
  const period=mode==='week'?'Week '+week+' only':mode==='through'?'Through Week '+week:'Season'+(r.latestWeek?' · through Week '+r.latestWeek:'');
  const categories=[['over','OVERS'],['under','UNDERS'],['ats','ATS COVER'],['dog','UNDERDOGS ATS']];
- return '<p class="conference-player-through">'+esc(period)+' · '+r.finals+' completed matchups in scope</p>'+categories.map(([key,label])=>'<div class="conference-player-group"><h3>'+label+' · TOP 5</h3>'+(r.rankings[key].length?'<table class="conference-player-table wto-trend-table"><thead><tr><th scope="col">#</th><th scope="col">Team</th><th scope="col">W–L–P</th><th scope="col">%</th></tr></thead><tbody>'+r.rankings[key].map((row,i)=>'<tr><td>'+(i+1)+'</td><th scope="row"><span class="wto-trend-team"><img src="'+esc(logo(row.team))+'" alt="" width="22" height="22" loading="lazy">'+esc(row.team)+'</span></th><td>'+row.w+'–'+row.l+'–'+row.p+'</td><td><strong>'+row.pct.toFixed(1)+'%</strong></td></tr>').join('')+'</tbody></table>':'<p class="top-player-pending">No eligible graded games yet.</p>')+'</div>').join('')+'<details class="conference-player-sources"><summary>How team trends are calculated</summary><p>W–L–P is hits, misses and pushes for each category. Percentages exclude pushes and use only completed games with valid grades. ATS includes all eligible spread results; underdogs ATS includes only games played as a non-pick’em underdog. Both teams receive the game’s total result. Exact percentages sort first, then larger sample sizes, then team abbreviation. Five rows maximum.</p><p>Source: WTO season data; existing closing or last-verified grading. Missing ATS: '+r.missingAts+' · missing total: '+r.missingTotal+' · missing favorite/spread role: '+r.missingRole+'. Small samples can be misleading. Results do not predict future performance.</p></details>';
+ return '<p class="conference-player-through">'+esc(period)+' · '+r.finals+' completed matchups in scope</p><p class="conference-player-through">WTO recorded market grades · historical closing-source audit in progress.</p>'+categories.map(([key,label])=>'<div class="conference-player-group"><h3>'+label+' · TOP 5</h3>'+(r.rankings[key].length?'<table class="conference-player-table wto-trend-table"><thead><tr><th scope="col">#</th><th scope="col">Team</th><th scope="col">W–L–P</th><th scope="col">%</th></tr></thead><tbody>'+r.rankings[key].map((row,i)=>'<tr><td>'+(i+1)+'</td><th scope="row"><span class="wto-trend-team"><img src="'+esc(logo(row.team))+'" alt="" width="22" height="22" loading="lazy">'+esc(row.team)+'</span></th><td>'+row.w+'–'+row.l+'–'+row.p+'</td><td><strong>'+row.pct.toFixed(1)+'%</strong></td></tr>').join('')+'</tbody></table>':'<p class="top-player-pending">No eligible graded games yet.</p>')+'</div>').join('')+'<details class="conference-player-sources"><summary>How team trends are calculated</summary><p>W–L–P is hits, misses and pushes for each category. Percentages exclude pushes and use only completed games with valid grades. ATS includes all eligible spread results; underdogs ATS includes only games played as a non-pick’em underdog. Both teams receive the game’s total result. Exact percentages sort first, then larger sample sizes, then team abbreviation. Five rows maximum.</p><p>Source: WTO season data; existing closing or last-verified grading. Missing ATS: '+r.missingAts+' · missing total: '+r.missingTotal+' · missing favorite/spread role: '+r.missingRole+'. Small samples can be misleading. Results do not predict future performance.</p></details>';
 }
 function scopeTeamTrendsHtml(scope){
  const mode=summarySeasonMode?'season':'through',week=Number(current);
@@ -986,7 +987,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=158',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=159',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1509,7 +1510,7 @@ function renderTeamWeek(team,week){
   slot.innerHTML=`${teamTrendHtml(team,week)}${teamOutcomeSummary(g,team)}${g?.status==='final'?`<div class="detail-section" hidden><h2>Top Performers · Week ${week}</h2><div class="team-week-performers"></div></div>`:''}`;
   loadTeamWeekPerformers(team,week,g?.id);
 }
-function changeTeamWeek(team,value){renderTeamWeek(team,Number(value))}
+function changeTeamWeek(team,value){renderTeamWeek(team,Number(value));refreshTeamTrendBreakdown(Number(value))}
 function teamScheduleRows(team,selectedWeek=current){
   return WEEKS.map(w=>{
     const g=(data[w.id]||[]).find(x=>x.away===team||x.home===team);
@@ -1548,10 +1549,36 @@ function teamDivisionStandingsHtml(team,selectedWeek){
  return '<a class="team-division-standings team-standings-link" href="https://www.espn.com/nfl/standings" target="_blank" rel="noopener noreferrer" aria-label="'+name+' standings on ESPN">'+name+' · '+overall+' <span aria-hidden="true">↗</span></a>';
 }
 
+function teamTrendBreakdown(games,teams,team,week,mode,atsFor,totalFor){
+ const result=rankTeamTrends(games,teams,week,mode,atsFor,totalFor);
+ const own=result.records.get(team);
+ const rows=['over','under','ats','dog'].map(key=>{
+  const record=own?.[key]??{w:0,l:0,p:0},n=record.w+record.l;
+  const list=result.allRankings[key],position=list.findIndex(r=>r.team===team);
+  return {key,...record,n,pct:n?100*record.w/n:null,position:position<0?null:position+1,eligible:list.length};
+ });
+ return {rows,latestWeek:result.latestWeek};
+}
+function teamTrendBreakdownHtml(team,week,mode){
+ const r=teamTrendBreakdown(Object.values(data).flat(),Object.keys(TEAM),team,week,mode,resolvedAts,resolvedTotalResult);
+ const labels={over:'OVERS',under:'UNDERS',ats:'ATS COVER',dog:'UNDERDOGS ATS'};
+ const period=mode==='week'?'Week '+week+' only':mode==='through'?'Through Week '+week:'Season'+(r.latestWeek?' · through Week '+r.latestWeek:'');
+ return '<p class="conference-player-through">'+esc(period)+' · WTO recorded market grades</p><div class="team-record-grid">'+r.rows.map(row=>'<div class="team-record-tile"><span>'+labels[row.key]+'</span><b>'+(row.pct===null?'—':row.pct.toFixed(1)+'%')+'</b><small>'+row.w+'–'+row.l+'–'+row.p+(row.position===null?' · No decisive games':' · NFL #'+row.position+' of '+row.eligible)+'</small></div>').join('')+'</div><small>Records show hits–misses–pushes. Pushes are excluded from percentages. NFL position uses the same tie-breaks as INFO leaders. No eligible results show —. Historical closing-source audit remains in progress.</small>';
+}
+function teamTrendSectionHtml(team,week){
+ return '<div class="detail-section"><h2>Team Betting Trends</h2><label for="teamTrendPeriod" class="conference-player-through">Ranking period</label><select class="wto-trend-period" id="teamTrendPeriod" onchange="refreshTeamTrendBreakdown()"><option value="season">Season totals</option><option value="through">Through selected week</option><option value="week">Selected week only</option></select><div id="teamTrendBreakdown" data-team="'+esc(team)+'" data-week="'+Number(week)+'">'+teamTrendBreakdownHtml(team,Number(week),'season')+'</div></div>';
+}
+function refreshTeamTrendBreakdown(week){
+ const el=document.getElementById('teamTrendBreakdown'),select=document.getElementById('teamTrendPeriod');
+ if(!el||!select)return;
+ if(Number.isInteger(week)&&week>=1&&week<=18)el.dataset.week=String(week);
+ if(!['season','through','week'].includes(select.value))return;
+ el.innerHTML=teamTrendBreakdownHtml(el.dataset.team,Number(el.dataset.week),select.value);
+}
 function openTeamInfo(team,week=current){
   const meta=TEAM[team]||[team,'#24352A',team.toLowerCase()],r=teamSeasonRecord(team),available=WEEKS.map(w=>`<option value="${w.id}" ${String(w.id)===String(week)?'selected':''}>${w.title}</option>`).join('');
   returnScroll=scrollY;listView.classList.add('hidden');detailView.classList.add('active');delete detailView.dataset.gameId;detailView.dataset.team=team;history.pushState({team},'',`#team-${team}`);scrollTo(0,0);
-  detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO WEEK ${current}</button></div><div class="detail-body"><div class="team-info-hero"><img src="${logo(team)}" alt="${meta[0]} logo"><div class="team-info-copy"><span class="team-info-kicker">Team Info</span><div class="team-name-line"><h1><a class="team-roster-link" href="https://www.espn.com/nfl/team/roster/_/name/${({WAS:'wsh',LAR:'lar',LAC:'lac',LV:'lv'}[team]||team.toLowerCase())}" target="_blank" rel="noopener noreferrer" aria-label="${safeText(meta[0])} roster on ESPN">${meta[0]} <span aria-hidden="true">↗</span></a></h1></div></div><div class="team-info-meta">${teamDivisionStandingsHtml(team,week)}<div class="team-info-links">${teamEstablishedHtml(team)}<div class="team-mascot-name"><span>MASCOT</span>${teamMascotHtml(team,meta[0])}</div></div></div></div><div class="detail-section"><h2>Season Snapshot</h2><div class="team-record-grid"><div class="team-record-tile"><span>Straight Up</span><b>${r.su.w}–${r.su.l}–${r.su.t}</b></div><div class="team-record-tile"><span>ATS</span><b>${recordText(r.ats)}</b></div><div class="team-record-tile"><span>Favorite ATS</span><b>${recordText(r.fav)}</b></div><div class="team-record-tile"><span>Underdog ATS</span><b>${recordText(r.dog)}</b></div><div class="team-record-tile"><span>Totals</span><b>${r.totals.o}O–${r.totals.u}U–${r.totals.p}P</b></div><div class="team-record-tile"><span>Avg. Score</span><b>${r.finals?(r.pf/r.finals).toFixed(1):'—'}</b></div></div><select class="team-week-select" aria-label="Select team week" onchange="changeTeamWeek('${team}',this.value)">${available}</select></div>${teamScheduleHtml(team,Number(week))}${teamTriviaHtml(team)}<div class="team-week-content"></div></div>`;
+  detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO WEEK ${current}</button></div><div class="detail-body"><div class="team-info-hero"><img src="${logo(team)}" alt="${meta[0]} logo"><div class="team-info-copy"><span class="team-info-kicker">Team Info</span><div class="team-name-line"><h1><a class="team-roster-link" href="https://www.espn.com/nfl/team/roster/_/name/${({WAS:'wsh',LAR:'lar',LAC:'lac',LV:'lv'}[team]||team.toLowerCase())}" target="_blank" rel="noopener noreferrer" aria-label="${safeText(meta[0])} roster on ESPN">${meta[0]} <span aria-hidden="true">↗</span></a></h1></div></div><div class="team-info-meta">${teamDivisionStandingsHtml(team,week)}<div class="team-info-links">${teamEstablishedHtml(team)}<div class="team-mascot-name"><span>MASCOT</span>${teamMascotHtml(team,meta[0])}</div></div></div></div><div class="detail-section"><h2>Season Snapshot</h2><div class="team-record-grid"><div class="team-record-tile"><span>Straight Up</span><b>${r.su.w}–${r.su.l}–${r.su.t}</b></div><div class="team-record-tile"><span>ATS</span><b>${recordText(r.ats)}</b></div><div class="team-record-tile"><span>Favorite ATS</span><b>${recordText(r.fav)}</b></div><div class="team-record-tile"><span>Underdog ATS</span><b>${recordText(r.dog)}</b></div><div class="team-record-tile"><span>Totals</span><b>${r.totals.o}O–${r.totals.u}U–${r.totals.p}P</b></div><div class="team-record-tile"><span>Avg. Score</span><b>${r.finals?(r.pf/r.finals).toFixed(1):'—'}</b></div></div><select class="team-week-select" aria-label="Select team week" onchange="changeTeamWeek('${team}',this.value)">${available}</select></div>${teamTrendSectionHtml(team,Number(week))}${teamScheduleHtml(team,Number(week))}${teamTriviaHtml(team)}<div class="team-week-content"></div></div>`;
   renderTeamWeek(team,Number(week));
 }
 function closeTeamInfo(fromPop=false){const returnSummary=detailView.dataset.returnSummary==='true';delete detailView.dataset.team;delete detailView.dataset.scope;delete detailView.dataset.returnSummary;detailView.classList.remove('active');listView.classList.remove('hidden');if(!fromPop&&location.hash.startsWith('#team-'))history.back();if(returnSummary){trackerScreen.classList.add('app-hidden');summaryScreen.classList.remove('app-hidden');renderExecutive();scheduleStadiumGlow();resumeWtoChristmasFlights()}requestAnimationFrame(()=>scrollTo(0,returnScroll))}
