@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-10T02:26:42.903Z",
+  "updated_at": "2026-12-10T02:36:20.039Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -13,7 +13,20 @@
     "excludes": [
       "preseason",
       "postseason"
-    ]
+    ],
+    "closing_source_precedence": {
+      "version": "1.0",
+      "effective_date": "2026-12-09",
+      "scope": "historical team and league ATS and O/U benchmark, not the original forecast or personal wager line",
+      "priority": [
+        "Explicit timestamped multi-book consensus close with documented methodology",
+        "Explicit timestamped DraftKings full-game close",
+        "Other identified sportsbook explicit full-game close, or explicitly labeled archival close with provider limitations recorded",
+        "Latest verified pre-kickoff snapshot, labeled Last Verified, not Closing"
+      ],
+      "conflict_rule": "Preserve all alternative values and original records; select the highest-quality matched source before grading. Do not mix spread, total, or price fields from incompatible market snapshots. Re-audit legacy mixed-provider rows separately before claiming uniform season-wide source coverage.",
+      "push_denominator": "Exclude pushes from cover and over/under percentages; report their counts separately."
+    }
   },
   "odds_source": {
     "provider": "CBS Sports",
@@ -58297,10 +58310,10 @@
           "over_price": -114,
           "under_price": -105,
           "closing_favorite": "BUF",
-          "closing_spread": -17,
-          "closing_total": 44.5,
+          "closing_spread": -16.5,
+          "closing_total": 45.5,
           "straight_up_winner": "BUF",
-          "ats_winner": "PUSH",
+          "ats_winner": "BUF",
           "total_result": "under",
           "combined_points": 35,
           "market_snapshots": [
@@ -58529,16 +58542,16 @@
           "kickoff_weather_unavailable": null,
           "verified_at": "2026-11-24T20:40:50.921Z",
           "grading_favorite": "BUF",
-          "grading_spread": -17,
-          "grading_total": 44.5,
-          "grading_provider": "LineSmart closing archive",
-          "grading_market_as_of": null,
-          "grading_verified_at": "2026-11-24T20:40:50.921Z",
+          "grading_spread": -16.5,
+          "grading_total": 45.5,
+          "grading_provider": "DraftKings via LineSmart",
+          "grading_market_as_of": "2026-11-22T12:45:00-05:00",
+          "grading_verified_at": "2026-12-10T02:36:20.039Z",
           "grading_line_type": "verified_closing",
-          "closing_provider": "LineSmart",
-          "closing_source_url": "https://linesmart.app/nfl/results/2026-11/",
-          "closing_verified_at": "2026-11-24T20:40:50.921Z",
-          "closing_market_as_of": null,
+          "closing_provider": "DraftKings via LineSmart",
+          "closing_source_url": "https://linesmart.app/nfl/games/miami-dolphins-at-buffalo-bills-2026-11-22/",
+          "closing_verified_at": "2026-12-10T02:36:20.039Z",
+          "closing_market_as_of": "2026-11-22T12:45:00-05:00",
           "result_sources": [
             {
               "provider": "LineSmart",
@@ -58547,7 +58560,7 @@
             }
           ],
           "closing_source_conflict": {
-            "status": "unresolved_provider_variance",
+            "status": "resolved_for_wto_historical_benchmark",
             "checked_date": "2026-12-09",
             "stored": {
               "provider": "LineSmart",
@@ -58565,8 +58578,64 @@
               "ats": "BUF",
               "source_url": "https://nfllines.com/results/2026/11/"
             },
-            "resolution": "Retain existing source-specific close and grade until consistent closing-market policy establishes precedence."
-          }
+            "resolution": "Use the documented DraftKings full-game closing quote, corroborated for spread and total by NFL Lines, and for spread by FanDuel. Retain Hard Rock Bet's valid alternate push; do not mix market fields from different books.",
+            "resolved_at": "2026-12-10T02:36:20.039Z",
+            "prior_fields": {
+              "closing_favorite": "BUF",
+              "closing_spread": -17,
+              "closing_total": 44.5,
+              "ats_winner": "PUSH",
+              "total_result": "under",
+              "grading_favorite": "BUF",
+              "grading_spread": -17,
+              "grading_total": 44.5,
+              "grading_provider": "LineSmart closing archive",
+              "grading_market_as_of": null,
+              "grading_verified_at": "2026-11-24T20:40:50.921Z",
+              "grading_line_type": "verified_closing",
+              "closing_provider": "LineSmart",
+              "closing_source_url": "https://linesmart.app/nfl/results/2026-11/",
+              "closing_verified_at": "2026-11-24T20:40:50.921Z",
+              "closing_market_as_of": null
+            },
+            "selected": {
+              "provider": "DraftKings via LineSmart",
+              "favorite": "BUF",
+              "spread": -16.5,
+              "total": 45.5,
+              "ats": "BUF",
+              "source_url": "https://linesmart.app/nfl/games/miami-dolphins-at-buffalo-bills-2026-11-22/",
+              "market_as_of": "2026-11-22T12:45:00-05:00"
+            },
+            "corroboration": [
+              {
+                "provider": "FanDuel via LineSmart",
+                "spread": -16.5,
+                "total": 44.5,
+                "market_as_of": "2026-11-22T12:45:00-05:00",
+                "source_url": "https://linesmart.app/nfl/games/miami-dolphins-at-buffalo-bills-2026-11-22/"
+              },
+              {
+                "provider": "NFL Lines",
+                "spread": -16.5,
+                "total": 45.5,
+                "source_url": "https://nfllines.com/results/2026/11/"
+              },
+              {
+                "provider": "Hard Rock Bet via LineSmart",
+                "spread": -17,
+                "total": 44.5,
+                "ats": "PUSH",
+                "market_as_of": "2026-11-22T12:45:00-05:00",
+                "source_url": "https://linesmart.app/nfl/games/miami-dolphins-at-buffalo-bills-2026-11-22/"
+              }
+            ]
+          },
+          "closing_away_spread_price": -104,
+          "closing_home_spread_price": -115,
+          "closing_over_price": -105,
+          "closing_under_price": -114,
+          "grading_source_url": "https://linesmart.app/nfl/games/miami-dolphins-at-buffalo-bills-2026-11-22/"
         },
         {
           "game_id": "2026-W11-NO-CHI",
