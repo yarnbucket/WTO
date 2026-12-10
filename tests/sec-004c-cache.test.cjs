@@ -3,13 +3,15 @@ const assert = require('node:assert/strict');
 const vm = require('node:vm');
 const fs = require('node:fs');
 const scope = 'https://example.test/WTO/';
-const name = 'wto-shell-v144-christmas-gift-wrap-cache-isolation1';
+const workerSource = fs.readFileSync('sw.js','utf8');
+const name = workerSource.match(/^const CACHE = '([^']+)';/m)?.[1];
+assert.match(name || '', /^wto-shell-[\w-]+$/);
 function setup() {
   const handlers = {}, deleted = [], writes = [], reads = [];
   const entries = new Map();
   let network = async () => { throw Error('offline'); };
   const own = {match: async req => { reads.push(req.url || req); return entries.get(req.url || req); }, put: async (req,res) => writes.push([req.url,res]), addAll: async () => {}};
-  vm.runInNewContext(fs.readFileSync('sw.js','utf8'), {
+  vm.runInNewContext(workerSource, {
     URL, Response, fetch: (...args) => network(...args),
     self: {registration:{scope}, addEventListener:(n,f)=>handlers[n]=f, skipWaiting:async()=>{}, clients:{claim:async()=>{}}},
     caches:{open:async key=>{assert.equal(key,name);return own;},keys:async()=>[name,'wto-shell-old','wtg-shell-other'],delete:async key=>deleted.push(key),match:()=>{throw Error('global lookup');}}
