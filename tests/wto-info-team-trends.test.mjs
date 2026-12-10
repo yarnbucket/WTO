@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const start=html.indexOf('function rankTeamTrends('),end=html.indexOf('function scopeTeamTrendTables(',start);
+assert.ok(start>=0&&end>start);
+const c={};vm.runInNewContext(html.slice(start,end),c);
+const fixture=[{"id":"1","week":1,"status":"final","away":"A","home":"B","awayScore":21,"homeScore":17,"favorite":"B","spread":-3,"ats":"A","ou":"over"},{"id":"2","week":2,"status":"final","away":"A","home":"B","awayScore":20,"homeScore":17,"favorite":"A","spread":-3,"ats":"PUSH","ou":"push"},{"id":"3","week":2,"status":"final","away":"A","home":"C","awayScore":3,"homeScore":7,"favorite":"C","spread":-1,"ats":"C","ou":"under"},{"id":"4","week":3,"status":"scheduled","away":"A","home":"C","awayScore":null,"homeScore":null,"favorite":"C","spread":-1}];
+const rank=(games,teams,week,mode)=>c.rankTeamTrends(games,teams,week,mode,g=>g.ats,g=>g.ou);
+test('excludes scheduled games and duplicates; pushes excluded from rates',()=>{const r=rank([...fixture,fixture[0]],['A','B','C'],2,'through');assert.equal(r.finals,3);assert.equal(r.rankings.ats.find(x=>x.team==='A').pct,50);assert.equal(r.rankings.ats.find(x=>x.team==='A').p,1);assert.equal(r.rankings.dog.find(x=>x.team==='A').pct,50);});
+test('week only, scope filter, and empty future weeks',()=>{assert.equal(rank(fixture,['A'],2,'week').finals,2);assert.equal(rank(fixture,['A'],3,'week').rankings.ats.length,0);assert.equal(rank(fixture,['B'],1,'through').finals,1);});
+test('unknown market roles and pickem do not qualify for underdog ATS',()=>{const r=rank([{...fixture[0],favorite:null,spread:null},{...fixture[0],id:'pk',spread:0}],['A'],1,'through');assert.equal(r.rankings.dog.length,0);assert.equal(r.rankings.ats[0].pct,100);});
+test('top five sorts exact percentage then sample then team',()=>{const games=Array.from({length:7},(_,i)=>({...fixture[0],id:String(i),away:'T'+i,ats:'T'+i}));games.push({...games[6],id:'extra'});const r=rank(games,games.map(g=>g.away).filter((v,i,a)=>a.indexOf(v)===i),1,'season');assert.equal(r.rankings.ats.length,5);assert.equal(r.rankings.ats[0].team,'T6');assert.equal(r.rankings.ats[1].team,'T0');});

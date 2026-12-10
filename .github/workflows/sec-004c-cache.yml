@@ -11,3 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node --test tests/sec-004c-cache.test.cjs
+      - run: node --test tests/wto-info-team-trends.test.mjs

@@ -61,3 +61,7 @@ Signed average error measures directional bias (actual minus projected). Mean ab
 ### WTO versus the market — proposed evaluation
 
 Compare timestamped independent WTO predictions and closing market lines against the same verified final scores. Preserve original forecasts, use consistent sign conventions and samples, and avoid hindsight changes. Audit dates, duplicate games, missing lines, pushes and final scores before drawing conclusions. The 1,359 games seen in the December 9 screenshot are an observed chart count, not a verified complete historical dataset.
+
+### INFO — Top 5 Team Trends
+
+League, conference and division INFO pages rank teams by Over, Under, overall ATS cover and underdog ATS cover percentages. Choose season totals, cumulative through the selected week, or that week only. The season file is the source; scheduled games, unavailable grades and pushes are excluded from percentage denominators. W–L–P shows hits, misses and pushes. Underdog ATS excludes pick’em games and unknown market roles. Sort by exact percentage, then larger graded sample, then team abbreviation; display at most five teams. A 100% record on one game is not evidence of sustained performance.
