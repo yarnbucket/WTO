@@ -929,7 +929,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=154',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=155',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1818,13 +1818,13 @@ if(document.readyState==='loading'){
 (function(){
 const head=document.getElementById('summaryHead'),flight=head.querySelector('.wto-christmas-flight'),settings=document.getElementById('settingsOverlay'),row=document.getElementById('wtoChristmasSoundSetting'),button=document.getElementById('wtoChristmasSoundSwitch'),volume=document.getElementById('wtoChristmasVolume');
 const AC=window.AudioContext||window.webkitAudioContext,motion=matchMedia('(prefers-reduced-motion: reduce)');let ctx=null,bus=null,notes=[],enabled=false,level=.25;
-try{enabled=localStorage.getItem('wto-christmas-voices')==='on';const v=localStorage.getItem('wto-christmas-volume');if(v!==null)level=Math.max(0,Math.min(1,Number(v)||0))}catch(e){}
+try{enabled=localStorage.getItem('wto-christmas-music-opt-in-v155')==='on';const v=localStorage.getItem('wto-christmas-volume');if(v!==null)level=Math.max(0,Math.min(1,Number(v)||0))}catch(e){}
 function christmas(){return document.body.dataset.theme==='christmas'}
 function active(){return christmas()&&!document.hidden&&!motion.matches&&!head.closest('.app-hidden')&&!head.classList.contains('wto-christmas-stop')&&!settings.classList.contains('open')}
 function stop(){for(const o of notes){try{o.stop();o.disconnect()}catch(e){}}notes=[]}
 function unlock(){if(!AC||!enabled||!christmas())return;try{if(!ctx){ctx=new AC();bus=ctx.createGain();bus.gain.value=level*.16;bus.connect(ctx.destination)}if(ctx.state==='suspended')ctx.resume().catch(()=>{})}catch(e){}}
 function sync(){row.hidden=!christmas();button.classList.toggle('on',enabled);button.setAttribute('aria-pressed',String(enabled));button.disabled=!AC;volume.value=String(Math.round(level*100));if(!active()||!enabled)stop()}
-button.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem('wto-christmas-voices',enabled?'on':'off')}catch(e){}if(enabled)unlock();sync()});
+button.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem('wto-christmas-music-opt-in-v155',enabled?'on':'off')}catch(e){}if(enabled)unlock();sync()});
 volume.addEventListener('input',()=>{level=Number(volume.value)/100;if(bus)bus.gain.value=level*.16;try{localStorage.setItem('wto-christmas-volume',String(level))}catch(e){}});
 document.addEventListener('pointerdown',unlock,{passive:true});document.addEventListener('keydown',unlock);
 function pass(reverse){stop();if(!active()||!enabled||!ctx||ctx.state!=='running')return;
