@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "through_week": 13,
-  "status": "in_progress",
+  "status": "partially_reconciled",
   "canonical_commit": "38a841c57ad5566610a6f41372fd39f6178909ec",
   "scope": "External benchmark comparison; no canonical markets altered",
   "source_precedence": {
@@ -65,5 +65,1019 @@
       "status": "documented disagreement; retain until consistent precedence is applied"
     }
   ],
-  "remaining": "All 193 games and all three aggregate benchmarks must be reconciled at game level; external benchmarks not substitute for source-matched closing quotes."
+  "remaining": "Complete independent per-game matched-source verification of the other 186 records; resolve or document remaining benchmark differences. Existing personal wager lines and forecast inputs untouched; historical benchmark grades change where evidenced.",
+  "checked_date": "2026-12-10",
+  "canonical_base_commit": "8ae3a9dc0508f73583c1dec0a609cc232abb5108",
+  "game_count": 193,
+  "arithmetic_validated": 193,
+  "external_game_quotes_reviewed": 7,
+  "external_game_quotes_not_individually_reverified": 186,
+  "selected_quote_methodology": "7 targeted games compared to timestamped archived modal six-book consensus; full game pair preserved. No claim of uniform provider across season.",
+  "targeted_games": [
+    {
+      "game_id": "2026-W01-DAL-NYG",
+      "previous": {
+        "favorite": "DAL",
+        "spread": -3,
+        "total": 48,
+        "ats": "NYG",
+        "ou": "push"
+      },
+      "selected": {
+        "provider": "ParlayLab archived multi-book consensus",
+        "source_url": "https://parlaylab.app/nfl/dallas-cowboys-vs-new-york-giants",
+        "market_as_of": "2026-09-13T20:05:00-04:00",
+        "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+        "favorite": "DAL",
+        "spread": -3,
+        "total": 47.5,
+        "alternate_sources": [
+          "https://www.probetrics.com/football/nfl/games/15838",
+          "https://benchscout.com/g/nfl/nfl_401872930"
+        ],
+        "checked_date": "2026-12-10",
+        "scope": "full_game"
+      },
+      "result": {
+        "ats_winner": "NYG",
+        "total_result": "over"
+      },
+      "changed": true
+    },
+    {
+      "game_id": "2026-W03-BAL-DAL",
+      "previous": {
+        "favorite": "BAL",
+        "spread": -3,
+        "total": 54.5,
+        "ats": "PUSH",
+        "ou": "over"
+      },
+      "selected": {
+        "provider": "ParlayLab archived multi-book consensus",
+        "source_url": "https://parlaylab.app/nfl/baltimore-ravens-vs-dallas-cowboys",
+        "market_as_of": "2026-09-27T15:50:00-04:00",
+        "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+        "favorite": "BAL",
+        "spread": -3.5,
+        "total": 53.5,
+        "alternate_sources": [
+          "https://agentbets.ai/odds/nfl/baltimore-ravens-vs-dallas-cowboys/"
+        ],
+        "checked_date": "2026-12-10",
+        "scope": "full_game"
+      },
+      "result": {
+        "ats_winner": "DAL",
+        "total_result": "over"
+      },
+      "changed": true
+    },
+    {
+      "game_id": "2026-W04-TEN-BAL",
+      "previous": {
+        "favorite": "BAL",
+        "spread": -11.5,
+        "total": 41.5,
+        "ats": "TEN",
+        "ou": "over"
+      },
+      "selected": {
+        "provider": "ParlayLab archived multi-book consensus",
+        "source_url": "https://parlaylab.app/nfl/tennessee-titans-vs-baltimore-ravens",
+        "market_as_of": "2026-10-04T12:45:00-04:00",
+        "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+        "favorite": "BAL",
+        "spread": -11.5,
+        "total": 42.5,
+        "alternate_sources": [
+          "https://gamedayquant.com/nfl/games/2026-week-4-titans-at-ravens/",
+          "https://nfllines.com/results/2026/4/",
+          "https://benchscout.com/g/nfl/nfl_401872973"
+        ],
+        "checked_date": "2026-12-10",
+        "scope": "full_game"
+      },
+      "result": {
+        "ats_winner": "TEN",
+        "total_result": "under"
+      },
+      "changed": true
+    },
+    {
+      "game_id": "2026-W04-LAR-PHI",
+      "previous": {
+        "favorite": "LAR",
+        "spread": -4.5,
+        "total": 42.5,
+        "ats": "PHI",
+        "ou": "over"
+      },
+      "selected": {
+        "provider": "ParlayLab archived multi-book consensus",
+        "source_url": "https://parlaylab.app/nfl/los-angeles-rams-vs-philadelphia-eagles",
+        "market_as_of": "2026-10-04T12:45:00-04:00",
+        "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+        "favorite": "LAR",
+        "spread": -3.5,
+        "total": 43,
+        "alternate_sources": [
+          "https://nfllines.com/results/2026/4/",
+          "https://sharp-unit.com/tools/nfl-ats-standings/los-angeles-rams"
+        ],
+        "checked_date": "2026-12-10",
+        "scope": "full_game"
+      },
+      "result": {
+        "ats_winner": "LAR",
+        "total_result": "over"
+      },
+      "changed": true
+    },
+    {
+      "game_id": "2026-W05-CIN-MIA",
+      "previous": {
+        "favorite": "CIN",
+        "spread": -7,
+        "total": 44.5,
+        "ats": "PUSH",
+        "ou": "over"
+      },
+      "selected": {
+        "provider": "ParlayLab archived multi-book consensus",
+        "source_url": "https://parlaylab.app/nfl/cincinnati-bengals-vs-miami-dolphins",
+        "market_as_of": "2026-10-11T12:45:00-04:00",
+        "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+        "favorite": "CIN",
+        "spread": -7,
+        "total": 44.5,
+        "alternate_sources": [
+          "https://nfllines.com/results/2026/5/",
+          "https://agentbets.ai/odds/nfl/cincinnati-bengals-vs-miami-dolphins/"
+        ],
+        "checked_date": "2026-12-10",
+        "scope": "full_game"
+      },
+      "result": {
+        "ats_winner": "PUSH",
+        "total_result": "over"
+      },
+      "changed": false
+    },
+    {
+      "game_id": "2026-W11-MIN-SF",
+      "previous": {
+        "favorite": "SF",
+        "spread": -5,
+        "total": 45,
+        "ats": "SF",
+        "ou": "push"
+      },
+      "selected": {
+        "provider": "ParlayLab archived multi-book consensus",
+        "source_url": "https://parlaylab.app/nfl/minnesota-vikings-vs-san-francisco-49ers",
+        "market_as_of": "2026-11-22T20:05:00-05:00",
+        "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+        "favorite": "SF",
+        "spread": -4,
+        "total": 45,
+        "alternate_sources": [
+          "https://linesmart.app/nfl/games/minnesota-vikings-at-san-francisco-49ers-2026-11-22/",
+          "https://wagerbird.com/markets/nfl/minnesota-vikings-at-san-francisco-49ers-total-2026-11-22-35905"
+        ],
+        "checked_date": "2026-12-10",
+        "scope": "full_game"
+      },
+      "result": {
+        "ats_winner": "SF",
+        "total_result": "push"
+      },
+      "changed": true
+    },
+    {
+      "game_id": "2026-W12-NYG-IND",
+      "previous": {
+        "favorite": "NYG",
+        "spread": -4.5,
+        "total": 41.5,
+        "ats": "IND",
+        "ou": "over"
+      },
+      "selected": {
+        "provider": "ParlayLab archived multi-book consensus",
+        "source_url": "https://parlaylab.app/nfl/new-york-giants-vs-indianapolis-colts",
+        "market_as_of": "2026-11-29T12:17:00-05:00",
+        "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+        "favorite": "NYG",
+        "spread": -4.5,
+        "total": 41.5,
+        "alternate_sources": [
+          "https://www.askcourtside.com/nfl/teams/new-york-giants/2026",
+          "https://sgplab.com/games/nfl/2026-11-29-nyg-at-ind"
+        ],
+        "checked_date": "2026-12-10",
+        "scope": "full_game"
+      },
+      "result": {
+        "ats_winner": "IND",
+        "total_result": "over"
+      },
+      "changed": false
+    }
+  ],
+  "benchmarks": {
+    "teamrankings": {
+      "url": "https://www.teamrankings.com/nfl/trends/ou_trends/",
+      "ats_url": "https://www.teamrankings.com/nfl/trends/ats_trends/",
+      "ou_before": [
+        {
+          "team": "DAL",
+          "wto": [
+            8,
+            4,
+            1
+          ],
+          "external": [
+            9,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "TEN",
+          "wto": [
+            9,
+            3,
+            0
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "NYG",
+          "wto": [
+            7,
+            4,
+            1
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "BAL",
+          "wto": [
+            9,
+            3,
+            0
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "SF",
+          "wto": [
+            6,
+            5,
+            1
+          ],
+          "external": [
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "team": "MIN",
+          "wto": [
+            3,
+            8,
+            1
+          ],
+          "external": [
+            3,
+            9,
+            0
+          ]
+        }
+      ],
+      "ou_after": [
+        {
+          "team": "SF",
+          "wto": [
+            6,
+            5,
+            1
+          ],
+          "external": [
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "team": "MIN",
+          "wto": [
+            3,
+            8,
+            1
+          ],
+          "external": [
+            3,
+            9,
+            0
+          ]
+        }
+      ],
+      "ats_before": [
+        {
+          "team": "NYG",
+          "wto": [
+            7,
+            5,
+            0
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "LAR",
+          "wto": [
+            6,
+            6,
+            0
+          ],
+          "external": [
+            7,
+            5,
+            0
+          ]
+        },
+        {
+          "team": "CIN",
+          "wto": [
+            6,
+            5,
+            1
+          ],
+          "external": [
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "team": "IND",
+          "wto": [
+            6,
+            6,
+            0
+          ],
+          "external": [
+            5,
+            7,
+            0
+          ]
+        },
+        {
+          "team": "MIA",
+          "wto": [
+            4,
+            7,
+            1
+          ],
+          "external": [
+            5,
+            7,
+            0
+          ]
+        },
+        {
+          "team": "DAL",
+          "wto": [
+            4,
+            8,
+            1
+          ],
+          "external": [
+            5,
+            8,
+            0
+          ]
+        },
+        {
+          "team": "BAL",
+          "wto": [
+            4,
+            7,
+            1
+          ],
+          "external": [
+            4,
+            8,
+            0
+          ]
+        },
+        {
+          "team": "PHI",
+          "wto": [
+            4,
+            8,
+            0
+          ],
+          "external": [
+            3,
+            9,
+            0
+          ]
+        }
+      ],
+      "ats_after": [
+        {
+          "team": "NYG",
+          "wto": [
+            7,
+            5,
+            0
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "CIN",
+          "wto": [
+            6,
+            5,
+            1
+          ],
+          "external": [
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "team": "IND",
+          "wto": [
+            6,
+            6,
+            0
+          ],
+          "external": [
+            5,
+            7,
+            0
+          ]
+        },
+        {
+          "team": "MIA",
+          "wto": [
+            4,
+            7,
+            1
+          ],
+          "external": [
+            5,
+            7,
+            0
+          ]
+        }
+      ]
+    },
+    "parlaylab": {
+      "url": "https://parlaylab.app/nfl/teams",
+      "ou_before": [
+        {
+          "team": "DAL",
+          "wto": [
+            8,
+            4,
+            1
+          ],
+          "external": [
+            9,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "TEN",
+          "wto": [
+            9,
+            3,
+            0
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "NYG",
+          "wto": [
+            7,
+            4,
+            1
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "BAL",
+          "wto": [
+            9,
+            3,
+            0
+          ],
+          "external": [
+            8,
+            4,
+            0
+          ]
+        }
+      ],
+      "ou_after": [],
+      "ats_before": [
+        {
+          "team": "GB",
+          "wto": [
+            7,
+            5,
+            0
+          ],
+          "external": [
+            6,
+            5,
+            1
+          ]
+        },
+        {
+          "team": "LAR",
+          "wto": [
+            6,
+            6,
+            0
+          ],
+          "external": [
+            7,
+            5,
+            0
+          ]
+        },
+        {
+          "team": "NYJ",
+          "wto": [
+            6,
+            5,
+            1
+          ],
+          "external": [
+            5,
+            5,
+            2
+          ]
+        },
+        {
+          "team": "NE",
+          "wto": [
+            5,
+            6,
+            1
+          ],
+          "external": [
+            5,
+            5,
+            2
+          ]
+        },
+        {
+          "team": "IND",
+          "wto": [
+            6,
+            6,
+            0
+          ],
+          "external": [
+            5,
+            6,
+            1
+          ]
+        },
+        {
+          "team": "TB",
+          "wto": [
+            5,
+            7,
+            0
+          ],
+          "external": [
+            5,
+            6,
+            1
+          ]
+        },
+        {
+          "team": "DAL",
+          "wto": [
+            4,
+            8,
+            1
+          ],
+          "external": [
+            5,
+            7,
+            1
+          ]
+        },
+        {
+          "team": "BAL",
+          "wto": [
+            4,
+            7,
+            1
+          ],
+          "external": [
+            4,
+            8,
+            0
+          ]
+        },
+        {
+          "team": "PHI",
+          "wto": [
+            4,
+            8,
+            0
+          ],
+          "external": [
+            3,
+            9,
+            0
+          ]
+        }
+      ],
+      "ats_after": [
+        {
+          "team": "GB",
+          "wto": [
+            7,
+            5,
+            0
+          ],
+          "external": [
+            6,
+            5,
+            1
+          ]
+        },
+        {
+          "team": "NYJ",
+          "wto": [
+            6,
+            5,
+            1
+          ],
+          "external": [
+            5,
+            5,
+            2
+          ]
+        },
+        {
+          "team": "NE",
+          "wto": [
+            5,
+            6,
+            1
+          ],
+          "external": [
+            5,
+            5,
+            2
+          ]
+        },
+        {
+          "team": "IND",
+          "wto": [
+            6,
+            6,
+            0
+          ],
+          "external": [
+            5,
+            6,
+            1
+          ]
+        },
+        {
+          "team": "TB",
+          "wto": [
+            5,
+            7,
+            0
+          ],
+          "external": [
+            5,
+            6,
+            1
+          ]
+        },
+        {
+          "team": "DAL",
+          "wto": [
+            5,
+            8,
+            0
+          ],
+          "external": [
+            5,
+            7,
+            1
+          ]
+        }
+      ],
+      "dog_before": [
+        {
+          "team": "NYJ",
+          "wto": [
+            4,
+            3,
+            1
+          ],
+          "external": [
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "team": "IND",
+          "wto": [
+            5,
+            4,
+            0
+          ],
+          "external": [
+            4,
+            4,
+            1
+          ]
+        },
+        {
+          "team": "DEN",
+          "wto": [
+            1,
+            2,
+            0
+          ],
+          "external": [
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "team": "KC",
+          "wto": [
+            1,
+            2,
+            1
+          ],
+          "external": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "team": "DAL",
+          "wto": [
+            1,
+            2,
+            1
+          ],
+          "external": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "team": "PHI",
+          "wto": [
+            4,
+            4,
+            0
+          ],
+          "external": [
+            3,
+            5,
+            0
+          ]
+        },
+        {
+          "team": "MIN",
+          "wto": [
+            3,
+            3,
+            0
+          ],
+          "external": [
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "team": "CAR",
+          "wto": [
+            3,
+            4,
+            0
+          ],
+          "external": [
+            2,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "NO",
+          "wto": [
+            3,
+            4,
+            0
+          ],
+          "external": [
+            3,
+            5,
+            0
+          ]
+        },
+        {
+          "team": "TB",
+          "wto": [
+            3,
+            4,
+            0
+          ],
+          "external": [
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "team": "LAR",
+          "wto": [
+            0,
+            1,
+            0
+          ],
+          "external": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "dog_after": [
+        {
+          "team": "NYJ",
+          "wto": [
+            4,
+            3,
+            1
+          ],
+          "external": [
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "team": "IND",
+          "wto": [
+            5,
+            4,
+            0
+          ],
+          "external": [
+            4,
+            4,
+            1
+          ]
+        },
+        {
+          "team": "DEN",
+          "wto": [
+            1,
+            2,
+            0
+          ],
+          "external": [
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "team": "KC",
+          "wto": [
+            1,
+            2,
+            1
+          ],
+          "external": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "team": "MIN",
+          "wto": [
+            3,
+            3,
+            0
+          ],
+          "external": [
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "team": "CAR",
+          "wto": [
+            3,
+            4,
+            0
+          ],
+          "external": [
+            2,
+            4,
+            0
+          ]
+        },
+        {
+          "team": "NO",
+          "wto": [
+            3,
+            4,
+            0
+          ],
+          "external": [
+            3,
+            5,
+            0
+          ]
+        },
+        {
+          "team": "TB",
+          "wto": [
+            3,
+            4,
+            0
+          ],
+          "external": [
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "team": "LAR",
+          "wto": [
+            0,
+            1,
+            0
+          ],
+          "external": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  }
 }

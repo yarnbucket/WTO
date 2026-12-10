@@ -5095,9 +5095,9 @@
           "straight_up_winner": "NYG",
           "closing_favorite": "DAL",
           "closing_spread": -3,
-          "closing_total": 48,
+          "closing_total": 47.5,
           "ats_winner": "NYG",
-          "total_result": "push",
+          "total_result": "over",
           "verified_at": "2026-10-13T10:11:00.131554+00:00",
           "source_note": "Final score verified across ESPN and Sleeper; verified consensus closing line not yet available, so ATS and total grading remain pending.",
           "result_sources": [
@@ -5123,15 +5123,15 @@
           "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872930",
           "opening_market_timestamp": null,
           "opening_retrieved_at": "2026-09-14T09:30:00-04:00",
-          "closing_provider": "PFF",
-          "closing_source_url": "https://www.pff.com/nfl/scores/2026/1/dallas-cowboys_at_new-york-giants_30608",
-          "closing_market_timestamp": null,
-          "closing_verified_at": "2026-09-15T05:57:25-04:00",
+          "closing_provider": "ParlayLab archived multi-book consensus",
+          "closing_source_url": "https://parlaylab.app/nfl/dallas-cowboys-vs-new-york-giants",
+          "closing_market_timestamp": "2026-09-13T20:05:00-04:00",
+          "closing_verified_at": "2026-12-10",
           "closing_away_spread_price": null,
           "closing_home_spread_price": null,
           "closing_over_price": null,
           "closing_under_price": null,
-          "closing_price_note": "PFF archived DAL -3 and 48 as closing; exact closing prices and market timestamp were unavailable.",
+          "closing_price_note": "Consensus points do not carry one sportsbook price; prior matched sportsbook prices retained in historical_closing_revisions.",
           "box_score": {
             "provider": "ESPN",
             "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872930",
@@ -5375,7 +5375,103 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "historical_closing_revisions": [
+            {
+              "revision_date": "2026-12-10",
+              "reason": "Higher precedence timestamped matched spread and total with documented multi-book methodology; original provider fields and grades preserved.",
+              "previous": {
+                "closing_favorite": "DAL",
+                "closing_spread": -3,
+                "closing_total": 48,
+                "ats_winner": "NYG",
+                "total_result": "push",
+                "source_note": "Final score verified across ESPN and Sleeper; verified consensus closing line not yet available, so ATS and total grading remain pending.",
+                "closing_provider": "PFF",
+                "closing_source_url": "https://www.pff.com/nfl/scores/2026/1/dallas-cowboys_at_new-york-giants_30608",
+                "closing_market_timestamp": null,
+                "closing_verified_at": "2026-09-15T05:57:25-04:00",
+                "closing_away_spread_price": null,
+                "closing_home_spread_price": null,
+                "closing_over_price": null,
+                "closing_under_price": null,
+                "closing_price_note": "PFF archived DAL -3 and 48 as closing; exact closing prices and market timestamp were unavailable.",
+                "closing_followups": [
+                  {
+                    "checked_at": "2026-10-20T10:13:42.215325+00:00",
+                    "attempted_sources": [
+                      "https://www.vegasinsider.com/nfl/nfl-week-1-odds-2026/",
+                      "https://www.cbssports.com/nfl/odds/2026/regular/week-1/"
+                    ],
+                    "source_retrieved_at": [
+                      "2026-10-20T10:00:00.451419+00:00",
+                      "2026-10-20T10:00:00.805855+00:00"
+                    ],
+                    "unavailable_fields": [
+                      "closing_away_spread_price",
+                      "closing_home_spread_price",
+                      "closing_over_price",
+                      "closing_under_price"
+                    ],
+                    "reason": "Shared weekly archives checked. Generic Final/current table values and prior-week prose do not authenticate compatible field-specific consensus closing quotes. Retained all saved closes and pregame grading; retry unresolved fields during existing updates."
+                  },
+                  {
+                    "checked_at": "2026-10-25T11:12:16.866323+00:00",
+                    "attempted_sources": [
+                      "https://www.vegasinsider.com/nfl/nfl-week-1-odds-2026/",
+                      "https://www.cbssports.com/nfl/odds/2026/regular/week-1/"
+                    ],
+                    "unavailable_fields": [
+                      "closing_away_spread_price",
+                      "closing_home_spread_price",
+                      "closing_over_price",
+                      "closing_under_price"
+                    ],
+                    "reason": "Shared weekly archive checked; generic current/final quotes are not authenticated source-explicit consensus closes. Existing verified closes preserved; fallback remains Last Verified."
+                  },
+                  {
+                    "checked_at": "2026-10-27T10:27:17.883555+00:00",
+                    "attempted_sources": [
+                      "https://www.vegasinsider.com/nfl/nfl-week-1-odds-2026/",
+                      "https://www.cbssports.com/nfl/scoreboard/2026/regular/1/"
+                    ],
+                    "source_retrieved_at": [
+                      "2026-10-27T10:18:43.071749+00:00",
+                      "2026-10-27T10:07:23.784726+00:00"
+                    ],
+                    "unavailable_fields": [
+                      "closing_away_spread_price",
+                      "closing_home_spread_price",
+                      "closing_over_price",
+                      "closing_under_price"
+                    ],
+                    "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
+                  }
+                ]
+              },
+              "selected": {
+                "provider": "ParlayLab archived multi-book consensus",
+                "source_url": "https://parlaylab.app/nfl/dallas-cowboys-vs-new-york-giants",
+                "market_as_of": "2026-09-13T20:05:00-04:00",
+                "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+                "favorite": "DAL",
+                "spread": -3,
+                "total": 47.5,
+                "alternate_sources": [
+                  "https://www.probetrics.com/football/nfl/games/15838",
+                  "https://benchscout.com/g/nfl/nfl_401872930"
+                ],
+                "checked_date": "2026-12-10",
+                "scope": "full_game"
+              }
+            }
+          ],
+          "closing_market_as_of": "2026-09-13T20:05:00-04:00",
+          "closing_line_type": "timestamped_multi_book_consensus_close",
+          "closing_consensus_verified": true,
+          "closing_market_status": "verified_consensus_archive",
+          "closing_consensus_unavailable": null,
+          "closing_market_unavailable_reason": null
         },
         {
           "game_id": "2026-W01-DEN-KC",
@@ -15153,10 +15249,10 @@
           "away_score": 34,
           "home_score": 31,
           "closing_favorite": "BAL",
-          "closing_spread": -3,
-          "closing_total": 54.5,
+          "closing_spread": -3.5,
+          "closing_total": 53.5,
           "straight_up_winner": "BAL",
-          "ats_winner": "PUSH",
+          "ats_winner": "DAL",
           "total_result": "over",
           "combined_points": 65,
           "source_note": "Final score verified from Reuters and cross-checked against the reported Week 3 scoreboard. No approved source explicitly identified an official closing line; ATS and total were graded from the latest stored verified pregame ScoresAndOdds snapshot and must display as Last Verified.",
@@ -15253,29 +15349,23 @@
               "checked_at": "2026-09-29T05:58:07-04:00"
             }
           ],
-          "closing_market_unavailable_reason": "No approved source checked explicitly labeled its archived market as official closing/final.",
+          "closing_market_unavailable_reason": null,
           "closing_market_attempted_sources": [
             "https://www.scoresandodds.com/nfl",
             "https://www.vegasinsider.com/nfl/matchups/"
           ],
           "overtime": false,
           "scorigami": false,
-          "closing_provider": "DraftKings via ESPN",
-          "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872960",
-          "closing_verified_at": "2026-10-11T10:09:17.981682+00:00",
-          "closing_line_type": "explicit_sportsbook_close",
-          "closing_consensus_verified": false,
-          "closing_away_spread_price": -112,
-          "closing_home_spread_price": -108,
-          "closing_over_price": -108,
-          "closing_under_price": -112,
-          "closing_consensus_unavailable": {
-            "reason": "Explicit sportsbook close verified from ESPN; this is not verified consensus. Earlier consensus-search limitations are preserved.",
-            "attempted_sources": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872960"
-            ],
-            "checked_at": "2026-10-11T10:09:17.981682+00:00"
-          },
+          "closing_provider": "ParlayLab archived multi-book consensus",
+          "closing_source_url": "https://parlaylab.app/nfl/baltimore-ravens-vs-dallas-cowboys",
+          "closing_verified_at": "2026-12-10",
+          "closing_line_type": "timestamped_multi_book_consensus_close",
+          "closing_consensus_verified": true,
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_consensus_unavailable": null,
           "box_score": {
             "provider": "ESPN",
             "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872960",
@@ -15470,7 +15560,67 @@
           "opening_verified_at": "2026-10-20T10:13:42.215325+00:00",
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
-          "opening_source_retrieved_at": "2026-10-19T20:07:43.557069+00:00"
+          "opening_source_retrieved_at": "2026-10-19T20:07:43.557069+00:00",
+          "historical_closing_revisions": [
+            {
+              "revision_date": "2026-12-10",
+              "reason": "Higher precedence timestamped matched spread and total with documented multi-book methodology; original provider fields and grades preserved.",
+              "previous": {
+                "closing_favorite": "BAL",
+                "closing_spread": -3,
+                "closing_total": 54.5,
+                "ats_winner": "PUSH",
+                "total_result": "over",
+                "source_note": "Final score verified from Reuters and cross-checked against the reported Week 3 scoreboard. No approved source explicitly identified an official closing line; ATS and total were graded from the latest stored verified pregame ScoresAndOdds snapshot and must display as Last Verified.",
+                "grading_favorite": "BAL",
+                "grading_spread": -3.5,
+                "grading_total": 53.5,
+                "grading_provider": "ScoresAndOdds",
+                "grading_market_as_of": "2026-09-27T06:02:04-04:00",
+                "grading_verified_at": "2026-09-29T05:58:07-04:00",
+                "grading_line_type": "latest_verified_pregame_snapshot",
+                "closing_market_unavailable_reason": "No approved source checked explicitly labeled its archived market as official closing/final.",
+                "closing_market_attempted_sources": [
+                  "https://www.scoresandodds.com/nfl",
+                  "https://www.vegasinsider.com/nfl/matchups/"
+                ],
+                "closing_provider": "DraftKings via ESPN",
+                "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872960",
+                "closing_verified_at": "2026-10-11T10:09:17.981682+00:00",
+                "closing_line_type": "explicit_sportsbook_close",
+                "closing_consensus_verified": false,
+                "closing_away_spread_price": -112,
+                "closing_home_spread_price": -108,
+                "closing_over_price": -108,
+                "closing_under_price": -112,
+                "closing_consensus_unavailable": {
+                  "reason": "Explicit sportsbook close verified from ESPN; this is not verified consensus. Earlier consensus-search limitations are preserved.",
+                  "attempted_sources": [
+                    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872960"
+                  ],
+                  "checked_at": "2026-10-11T10:09:17.981682+00:00"
+                }
+              },
+              "selected": {
+                "provider": "ParlayLab archived multi-book consensus",
+                "source_url": "https://parlaylab.app/nfl/baltimore-ravens-vs-dallas-cowboys",
+                "market_as_of": "2026-09-27T15:50:00-04:00",
+                "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+                "favorite": "BAL",
+                "spread": -3.5,
+                "total": 53.5,
+                "alternate_sources": [
+                  "https://agentbets.ai/odds/nfl/baltimore-ravens-vs-dallas-cowboys/"
+                ],
+                "checked_date": "2026-12-10",
+                "scope": "full_game"
+              }
+            }
+          ],
+          "closing_market_timestamp": "2026-09-27T15:50:00-04:00",
+          "closing_market_as_of": "2026-09-27T15:50:00-04:00",
+          "closing_market_status": "verified_consensus_archive",
+          "closing_price_note": "Consensus points do not carry one sportsbook price; prior matched sportsbook prices retained in historical_closing_revisions."
         },
         {
           "game_id": "2026-W03-LAR-DEN",
@@ -17897,10 +18047,10 @@
           "over_price": -112,
           "under_price": -108,
           "closing_favorite": "LAR",
-          "closing_spread": -4.5,
-          "closing_total": 42.5,
+          "closing_spread": -3.5,
+          "closing_total": 43,
           "straight_up_winner": "LAR",
-          "ats_winner": "PHI",
+          "ats_winner": "LAR",
           "total_result": "over",
           "combined_points": 44,
           "market_snapshots": [
@@ -17994,7 +18144,7 @@
               "checked_at": "2026-10-06T06:03:52-04:00"
             }
           ],
-          "closing_market_status": "unavailable_after_source_check",
+          "closing_market_status": "verified_consensus_archive",
           "closing_market_attempts": [
             {
               "provider": "CBS Sports",
@@ -18024,22 +18174,16 @@
             ],
             "verified_at": "2026-10-06T12:32:31.173Z"
           },
-          "closing_provider": "DraftKings via ESPN",
-          "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872970",
-          "closing_verified_at": "2026-10-11T10:08:37.440332+00:00",
-          "closing_line_type": "explicit_sportsbook_close",
-          "closing_consensus_verified": false,
-          "closing_away_spread_price": -105,
-          "closing_home_spread_price": -115,
-          "closing_over_price": -120,
-          "closing_under_price": 100,
-          "closing_consensus_unavailable": {
-            "reason": "Explicit sportsbook close verified from ESPN; this is not verified consensus. Earlier consensus-search limitations are preserved.",
-            "attempted_sources": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872970"
-            ],
-            "checked_at": "2026-10-11T10:08:37.440332+00:00"
-          },
+          "closing_provider": "ParlayLab archived multi-book consensus",
+          "closing_source_url": "https://parlaylab.app/nfl/los-angeles-rams-vs-philadelphia-eagles",
+          "closing_verified_at": "2026-12-10",
+          "closing_line_type": "timestamped_multi_book_consensus_close",
+          "closing_consensus_verified": true,
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_consensus_unavailable": null,
           "box_score": {
             "provider": "ESPN",
             "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872970",
@@ -18172,7 +18316,84 @@
           "opening_verified_at": "2026-10-20T10:13:42.215325+00:00",
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
-          "opening_source_retrieved_at": "2026-10-19T20:07:47.866757+00:00"
+          "opening_source_retrieved_at": "2026-10-19T20:07:47.866757+00:00",
+          "historical_closing_revisions": [
+            {
+              "revision_date": "2026-12-10",
+              "reason": "Higher precedence timestamped matched spread and total with documented multi-book methodology; original provider fields and grades preserved.",
+              "previous": {
+                "closing_favorite": "LAR",
+                "closing_spread": -4.5,
+                "closing_total": 42.5,
+                "ats_winner": "PHI",
+                "total_result": "over",
+                "source_note": "Week 4 matchup populated from the verified Tuesday market. The ScoresAndOdds Open column and Tuesday current snapshot are preserved separately; no closing line or result has been assigned.",
+                "grading_favorite": "LAR",
+                "grading_spread": -3.5,
+                "grading_total": 42.5,
+                "grading_provider": "ScoresAndOdds",
+                "grading_market_as_of": "2026-10-04T06:01:25-04:00",
+                "grading_verified_at": "2026-10-06T06:03:52-04:00",
+                "grading_line_type": "latest_verified_pregame_snapshot",
+                "closing_market_status": "unavailable_after_source_check",
+                "closing_market_attempts": [
+                  {
+                    "provider": "CBS Sports",
+                    "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/4/",
+                    "checked_at": "2026-10-06T06:03:52-04:00",
+                    "result": "Final score verified; no explicit closing market stated."
+                  },
+                  {
+                    "provider": "NFL",
+                    "url": "https://www.nfl.com/schedules/2026/REG4/",
+                    "checked_at": "2026-10-06T06:03:52-04:00",
+                    "result": "Final score cross-check; no explicit closing market stated."
+                  },
+                  {
+                    "provider": "ScoresAndOdds",
+                    "url": "https://www.scoresandodds.com/nfl",
+                    "checked_at": "2026-10-06T06:03:52-04:00",
+                    "result": "No accessible explicit archived closing designation; latest stored verified pregame snapshot retained for grading."
+                  }
+                ],
+                "closing_provider": "DraftKings via ESPN",
+                "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872970",
+                "closing_verified_at": "2026-10-11T10:08:37.440332+00:00",
+                "closing_line_type": "explicit_sportsbook_close",
+                "closing_consensus_verified": false,
+                "closing_away_spread_price": -105,
+                "closing_home_spread_price": -115,
+                "closing_over_price": -120,
+                "closing_under_price": 100,
+                "closing_consensus_unavailable": {
+                  "reason": "Explicit sportsbook close verified from ESPN; this is not verified consensus. Earlier consensus-search limitations are preserved.",
+                  "attempted_sources": [
+                    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872970"
+                  ],
+                  "checked_at": "2026-10-11T10:08:37.440332+00:00"
+                }
+              },
+              "selected": {
+                "provider": "ParlayLab archived multi-book consensus",
+                "source_url": "https://parlaylab.app/nfl/los-angeles-rams-vs-philadelphia-eagles",
+                "market_as_of": "2026-10-04T12:45:00-04:00",
+                "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+                "favorite": "LAR",
+                "spread": -3.5,
+                "total": 43,
+                "alternate_sources": [
+                  "https://nfllines.com/results/2026/4/",
+                  "https://sharp-unit.com/tools/nfl-ats-standings/los-angeles-rams"
+                ],
+                "checked_date": "2026-12-10",
+                "scope": "full_game"
+              }
+            }
+          ],
+          "closing_market_timestamp": "2026-10-04T12:45:00-04:00",
+          "closing_market_as_of": "2026-10-04T12:45:00-04:00",
+          "closing_price_note": "Consensus points do not carry one sportsbook price; prior matched sportsbook prices retained in historical_closing_revisions.",
+          "closing_market_unavailable_reason": null
         },
         {
           "game_id": "2026-W04-NE-BUF",
@@ -18783,10 +19004,10 @@
           "under_price": -105,
           "closing_favorite": "BAL",
           "closing_spread": -11.5,
-          "closing_total": 41.5,
+          "closing_total": 42.5,
           "straight_up_winner": "BAL",
           "ats_winner": "TEN",
-          "total_result": "over",
+          "total_result": "under",
           "combined_points": 42,
           "market_snapshots": [
             {
@@ -18879,7 +19100,7 @@
               "checked_at": "2026-10-06T06:03:52-04:00"
             }
           ],
-          "closing_market_status": "unavailable_after_source_check",
+          "closing_market_status": "verified_consensus_archive",
           "closing_market_attempts": [
             {
               "provider": "CBS Sports",
@@ -18909,22 +19130,16 @@
             ],
             "verified_at": "2026-10-06T12:32:31.173Z"
           },
-          "closing_provider": "DraftKings via ESPN",
-          "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872973",
-          "closing_verified_at": "2026-10-11T10:08:37.440332+00:00",
-          "closing_line_type": "explicit_sportsbook_close",
-          "closing_consensus_verified": false,
-          "closing_away_spread_price": -115,
-          "closing_home_spread_price": -105,
-          "closing_over_price": -115,
-          "closing_under_price": -105,
-          "closing_consensus_unavailable": {
-            "reason": "Explicit sportsbook close verified from ESPN; this is not verified consensus. Earlier consensus-search limitations are preserved.",
-            "attempted_sources": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872973"
-            ],
-            "checked_at": "2026-10-11T10:08:37.440332+00:00"
-          },
+          "closing_provider": "ParlayLab archived multi-book consensus",
+          "closing_source_url": "https://parlaylab.app/nfl/tennessee-titans-vs-baltimore-ravens",
+          "closing_verified_at": "2026-12-10",
+          "closing_line_type": "timestamped_multi_book_consensus_close",
+          "closing_consensus_verified": true,
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_consensus_unavailable": null,
           "box_score": {
             "provider": "ESPN",
             "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872973",
@@ -19057,7 +19272,85 @@
           "opening_verified_at": "2026-10-20T10:13:42.215325+00:00",
           "opening_line_type": "explicit_sportsbook_open",
           "opening_market_as_of": null,
-          "opening_source_retrieved_at": "2026-10-19T20:07:48.097161+00:00"
+          "opening_source_retrieved_at": "2026-10-19T20:07:48.097161+00:00",
+          "historical_closing_revisions": [
+            {
+              "revision_date": "2026-12-10",
+              "reason": "Higher precedence timestamped matched spread and total with documented multi-book methodology; original provider fields and grades preserved.",
+              "previous": {
+                "closing_favorite": "BAL",
+                "closing_spread": -11.5,
+                "closing_total": 41.5,
+                "ats_winner": "TEN",
+                "total_result": "over",
+                "source_note": "Week 4 matchup populated from the verified Tuesday market. The ScoresAndOdds Open column and Tuesday current snapshot are preserved separately; no closing line or result has been assigned.",
+                "grading_favorite": "BAL",
+                "grading_spread": -11.5,
+                "grading_total": 41.5,
+                "grading_provider": "ScoresAndOdds",
+                "grading_market_as_of": "2026-10-04T06:01:25-04:00",
+                "grading_verified_at": "2026-10-06T06:03:52-04:00",
+                "grading_line_type": "latest_verified_pregame_snapshot",
+                "closing_market_status": "unavailable_after_source_check",
+                "closing_market_attempts": [
+                  {
+                    "provider": "CBS Sports",
+                    "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/4/",
+                    "checked_at": "2026-10-06T06:03:52-04:00",
+                    "result": "Final score verified; no explicit closing market stated."
+                  },
+                  {
+                    "provider": "NFL",
+                    "url": "https://www.nfl.com/schedules/2026/REG4/",
+                    "checked_at": "2026-10-06T06:03:52-04:00",
+                    "result": "Final score cross-check; no explicit closing market stated."
+                  },
+                  {
+                    "provider": "ScoresAndOdds",
+                    "url": "https://www.scoresandodds.com/nfl",
+                    "checked_at": "2026-10-06T06:03:52-04:00",
+                    "result": "No accessible explicit archived closing designation; latest stored verified pregame snapshot retained for grading."
+                  }
+                ],
+                "closing_provider": "DraftKings via ESPN",
+                "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872973",
+                "closing_verified_at": "2026-10-11T10:08:37.440332+00:00",
+                "closing_line_type": "explicit_sportsbook_close",
+                "closing_consensus_verified": false,
+                "closing_away_spread_price": -115,
+                "closing_home_spread_price": -105,
+                "closing_over_price": -115,
+                "closing_under_price": -105,
+                "closing_consensus_unavailable": {
+                  "reason": "Explicit sportsbook close verified from ESPN; this is not verified consensus. Earlier consensus-search limitations are preserved.",
+                  "attempted_sources": [
+                    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872973"
+                  ],
+                  "checked_at": "2026-10-11T10:08:37.440332+00:00"
+                }
+              },
+              "selected": {
+                "provider": "ParlayLab archived multi-book consensus",
+                "source_url": "https://parlaylab.app/nfl/tennessee-titans-vs-baltimore-ravens",
+                "market_as_of": "2026-10-04T12:45:00-04:00",
+                "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+                "favorite": "BAL",
+                "spread": -11.5,
+                "total": 42.5,
+                "alternate_sources": [
+                  "https://gamedayquant.com/nfl/games/2026-week-4-titans-at-ravens/",
+                  "https://nfllines.com/results/2026/4/",
+                  "https://benchscout.com/g/nfl/nfl_401872973"
+                ],
+                "checked_date": "2026-12-10",
+                "scope": "full_game"
+              }
+            }
+          ],
+          "closing_market_timestamp": "2026-10-04T12:45:00-04:00",
+          "closing_market_as_of": "2026-10-04T12:45:00-04:00",
+          "closing_price_note": "Consensus points do not carry one sportsbook price; prior matched sportsbook prices retained in historical_closing_revisions.",
+          "closing_market_unavailable_reason": null
         },
         {
           "game_id": "2026-W04-MIA-MIN",
@@ -60271,7 +60564,7 @@
           "over_price": -108,
           "under_price": -111,
           "closing_favorite": "SF",
-          "closing_spread": -5,
+          "closing_spread": -4,
           "closing_total": 45,
           "straight_up_winner": "SF",
           "ats_winner": "SF",
@@ -60441,17 +60734,68 @@
           "grading_market_as_of": null,
           "grading_verified_at": "2026-11-24T20:40:50.921Z",
           "grading_line_type": "verified_closing",
-          "closing_provider": "LineSmart",
-          "closing_source_url": "https://linesmart.app/nfl/results/2026-11/",
-          "closing_verified_at": "2026-11-24T20:40:50.921Z",
-          "closing_market_as_of": null,
+          "closing_provider": "ParlayLab archived multi-book consensus",
+          "closing_source_url": "https://parlaylab.app/nfl/minnesota-vikings-vs-san-francisco-49ers",
+          "closing_verified_at": "2026-12-10",
+          "closing_market_as_of": "2026-11-22T20:05:00-05:00",
           "result_sources": [
             {
               "provider": "LineSmart",
               "url": "https://linesmart.app/nfl/results/2026-11/",
               "verified_at": "2026-11-24T20:40:50.921Z"
             }
-          ]
+          ],
+          "historical_closing_revisions": [
+            {
+              "revision_date": "2026-12-10",
+              "reason": "Higher precedence timestamped matched spread and total with documented multi-book methodology; original provider fields and grades preserved.",
+              "previous": {
+                "closing_favorite": "SF",
+                "closing_spread": -5,
+                "closing_total": 45,
+                "ats_winner": "SF",
+                "total_result": "push",
+                "source_note": "Official regular-season matchup populated; scores and betting markets will be added only when verified.",
+                "grading_favorite": "SF",
+                "grading_spread": -5,
+                "grading_total": 45,
+                "grading_provider": "LineSmart closing archive",
+                "grading_market_as_of": null,
+                "grading_verified_at": "2026-11-24T20:40:50.921Z",
+                "grading_line_type": "verified_closing",
+                "closing_provider": "LineSmart",
+                "closing_source_url": "https://linesmart.app/nfl/results/2026-11/",
+                "closing_verified_at": "2026-11-24T20:40:50.921Z",
+                "closing_market_as_of": null
+              },
+              "selected": {
+                "provider": "ParlayLab archived multi-book consensus",
+                "source_url": "https://parlaylab.app/nfl/minnesota-vikings-vs-san-francisco-49ers",
+                "market_as_of": "2026-11-22T20:05:00-05:00",
+                "methodology": "Mode of closing spread and total across six US-licensed sportsbooks at last archived pre-kickoff observation; not necessarily last possible tick.",
+                "favorite": "SF",
+                "spread": -4,
+                "total": 45,
+                "alternate_sources": [
+                  "https://linesmart.app/nfl/games/minnesota-vikings-at-san-francisco-49ers-2026-11-22/",
+                  "https://wagerbird.com/markets/nfl/minnesota-vikings-at-san-francisco-49ers-total-2026-11-22-35905"
+                ],
+                "checked_date": "2026-12-10",
+                "scope": "full_game"
+              }
+            }
+          ],
+          "closing_market_timestamp": "2026-11-22T20:05:00-05:00",
+          "closing_line_type": "timestamped_multi_book_consensus_close",
+          "closing_consensus_verified": true,
+          "closing_market_status": "verified_consensus_archive",
+          "closing_away_spread_price": null,
+          "closing_home_spread_price": null,
+          "closing_over_price": null,
+          "closing_under_price": null,
+          "closing_price_note": "Consensus points do not carry one sportsbook price; prior matched sportsbook prices retained in historical_closing_revisions.",
+          "closing_consensus_unavailable": null,
+          "closing_market_unavailable_reason": null
         },
         {
           "game_id": "2026-W11-CIN-WAS",
@@ -83921,5 +84265,14 @@
         }
       }
     ]
+  },
+  "historical_source_audit": {
+    "status": "partially_reconciled",
+    "checked_date": "2026-12-10",
+    "through_week": 13,
+    "arithmetic_validated": 193,
+    "targeted_game_quotes_reviewed": 7,
+    "selected_market_revisions": 5,
+    "checkpoint_path": "maintenance/checkpoints/2026-12-10-info-trends-source-audit.json"
   }
 }

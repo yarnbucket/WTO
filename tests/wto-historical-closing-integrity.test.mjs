@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const season=JSON.parse(fs.readFileSync(new URL('../ff26-nfl-lines-2026.json',import.meta.url),'utf8'));
+const games=season.weeks.flatMap(w=>w.games);
+const finals=games.filter(g=>g.status==='final');
+const grade=(g,f,s,t)=>{const margin=(f===g.away?g.away_score-g.home_score:g.home_score-g.away_score)+s;const pts=g.away_score+g.home_score;return {ats:margin===0?'PUSH':margin>0?f:f===g.away?g.home:g.away,ou:pts===t?'push':pts>t?'over':'under'};};
+test('unique final games, stored grades agree with available historical market',()=>{assert.equal(new Set(finals.map(g=>g.game_id)).size,finals.length);for(const g of finals){const f=g.closing_favorite??g.grading_favorite,s=g.closing_spread??g.grading_spread,t=g.closing_total??g.grading_total; if(![g.away,g.home].includes(f)||!Number.isFinite(s)||!Number.isFinite(t))continue;const r=grade(g,f,s,t);if(g.ats_winner!=null)assert.equal(g.ats_winner,r.ats,g.game_id);if(g.total_result!=null)assert.equal(g.total_result,r.ou,g.game_id);}});
+test('historical consensus revisions preserve earlier quote and are pre-kickoff matched pairs',()=>{const revised=finals.filter(g=>g.historical_closing_revisions?.length);assert.ok(revised.length>=5);for(const g of revised){for(const h of g.historical_closing_revisions){assert.ok(h.previous);assert.ok(Number.isFinite(h.previous.closing_spread));assert.ok(Number.isFinite(h.previous.closing_total));assert.ok(h.selected.source_url);assert.ok(Date.parse(h.selected.market_as_of)<Date.parse(g.kickoff_et));assert.ok(Number.isFinite(h.selected.spread));assert.ok(Number.isFinite(h.selected.total));}if(g.closing_line_type==='timestamped_multi_book_consensus_close'){assert.ok(Date.parse(g.closing_market_as_of)<Date.parse(g.kickoff_et));for(const key of ['closing_away_spread_price','closing_home_spread_price','closing_over_price','closing_under_price'])assert.equal(g[key],null);}}});
