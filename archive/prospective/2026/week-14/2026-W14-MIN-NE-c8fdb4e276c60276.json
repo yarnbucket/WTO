@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "c8fdb4e276c60276f2217ff41ae85e4dd3ad3c8c3250d8deb650b068aef10408",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "2f02c6bb5d807bac485b38d5a0c9d414fa25393c7b434559452816df05019692",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-10T22:44:08.064Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-MIN-NE",
+          "away": "MIN",
+          "home": "NE",
+          "kickoff": "2026-12-10T20:15:00-05:00",
+          "projection_generated_at": "2026-12-10T22:43:42.810Z",
+          "projection_revision_id": "2026-W14-MIN-NE-baseline-recovery-2026-12-10T22:43:42.810Z",
+          "market_as_of": "2026-12-10T22:43:11.000Z",
+          "projection": {
+            "winner": "MIN",
+            "win_probability": 0.536,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "MIN",
+            "spread": -4.5,
+            "total": 39.5
+          }
+        }
+      ]
+    }
+  }
+}
