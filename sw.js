@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v153-christmas-chiptune-cache-isolation1';
+const CACHE = 'wto-shell-v154-completed-trends-cache-isolation1';
 
 const SHELL = [
   './',
