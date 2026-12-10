@@ -1,0 +1,69 @@
+{
+  "season": 2026,
+  "through_week": 13,
+  "status": "in_progress",
+  "canonical_commit": "38a841c57ad5566610a6f41372fd39f6178909ec",
+  "scope": "External benchmark comparison; no canonical markets altered",
+  "source_precedence": {
+    "version": "1.0",
+    "effective_date": "2026-12-09",
+    "scope": "historical team and league ATS and O/U benchmark, not the original forecast or personal wager line",
+    "priority": [
+      "Explicit timestamped multi-book consensus close with documented methodology",
+      "Explicit timestamped DraftKings full-game close",
+      "Other identified sportsbook explicit full-game close, or explicitly labeled archival close with provider limitations recorded",
+      "Latest verified pre-kickoff snapshot, labeled Last Verified, not Closing"
+    ],
+    "conflict_rule": "Preserve all alternative values and original records; select the highest-quality matched source before grading. Do not mix spread, total, or price fields from incompatible market snapshots. Re-audit legacy mixed-provider rows separately before claiming uniform season-wide source coverage.",
+    "push_denominator": "Exclude pushes from cover and over/under percentages; report their counts separately."
+  },
+  "benchmark_sources": [
+    "https://www.teamrankings.com/nfl/trends/ou_trends/",
+    "https://www.teamrankings.com/nfl/trends/ats_trends/",
+    "https://betiq.teamrankings.com/nfl/betting-trends/spread-ats-records-as-underdog/?season=2026"
+  ],
+  "game_evidence": [
+    {
+      "game_id": "2026-W04-TEN-BAL",
+      "wto_total": 41.5,
+      "external_total": 42.5,
+      "combined": 42,
+      "wto_result": "over",
+      "external_result": "under",
+      "sources": [
+        "https://gamedayquant.com/nfl/games/2026-week-4-titans-at-ravens/",
+        "https://fanduel.com/research/nfl/matchups/9209/titans-ravens",
+        "https://nfllines.com/results/2026/4"
+      ],
+      "status": "candidate correction; verify matched source and dependent grading before mutation"
+    },
+    {
+      "game_id": "2026-W01-DAL-NYG",
+      "wto_total": 48,
+      "external_total": 47.5,
+      "combined": 48,
+      "wto_result": "push",
+      "external_result": "over",
+      "sources": [
+        "https://gamedayquant.com/nfl/games/2026-week-1-cowboys-at-giants/",
+        "https://www.probetrics.com/football/nfl/games/15838"
+      ],
+      "status": "source variance; compare archived matched close"
+    },
+    {
+      "game_id": "2026-W11-MIN-SF",
+      "wto_total": 45,
+      "external_total": 45.5,
+      "combined": 45,
+      "wto_result": "push",
+      "external_result": "under",
+      "sources": [
+        "https://linesmart.app/nfl/games/minnesota-vikings-at-san-francisco-49ers-2026-11-22/",
+        "https://wagerbird.com/markets/nfl/minnesota-vikings-at-san-francisco-49ers-total-2026-11-22-35905",
+        "https://betsharp.com/nfl/game/2026-11-22-minnesota-vikings-at-san-francisco-49ers"
+      ],
+      "status": "documented disagreement; retain until consistent precedence is applied"
+    }
+  ],
+  "remaining": "All 193 games and all three aggregate benchmarks must be reconciled at game level; external benchmarks not substitute for source-matched closing quotes."
+}

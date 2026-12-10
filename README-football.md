@@ -65,3 +65,5 @@ Compare timestamped independent WTO predictions and closing market lines against
 ### INFO — Top 5 Team Trends
 
 League, conference and division INFO pages rank teams by Over, Under, overall ATS cover and underdog ATS cover percentages. Choose season totals, cumulative through the selected week, or that week only. The season file is the source; scheduled games, unavailable grades and pushes are excluded from percentage denominators. W–L–P shows hits, misses and pushes. Underdog ATS excludes pick’em games and unknown market roles. Sort by exact percentage, then larger graded sample, then team abbreviation; display at most five teams. A 100% record on one game is not evidence of sustained performance.
+
+Individual Team Info now includes the same four percentages and records, plus NFL list position calculated by the identical INFO ranking engine. Select season, through selected week or selected week only; the team week picker controls weekly views. A dash denotes no decisive graded games. Historical source reconciliation is in progress: recorded WTO grades may differ from external closing-line benchmarks; source disagreements are not silently overwritten.
