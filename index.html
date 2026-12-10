@@ -392,6 +392,9 @@ body[data-theme]:not([data-theme="classic"]) .summary-screen{background-color:va
 @media(max-width:390px){.special-result-badge{font-size:7px;padding:2px 5px}}
 .scope-info-hero{padding:18px;border:1px solid var(--field-line);border-radius:18px;background:rgba(6,16,9,.82);margin-bottom:14px}.scope-info-hero span{color:var(--gold);font:11px 'Share Tech Mono',monospace;letter-spacing:1px}.scope-info-hero h1{margin:5px 0 2px;font:28px 'Anton',sans-serif;letter-spacing:.7px}.scope-info-hero p{margin:0;color:var(--grey)}.top-player-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.top-player-card{min-height:82px;padding:11px;border:1px solid var(--field-line);border-radius:9px;background:rgba(7,24,14,.82)}.top-player-card span{display:block;color:var(--gold);font:10px 'Share Tech Mono',monospace;letter-spacing:.7px}.top-player-card strong{display:block;margin-top:8px;font:17px 'Anton',sans-serif;letter-spacing:.35px}.top-player-pending{padding:14px;border:1px dashed #665a38;color:var(--grey);font:12px 'Share Tech Mono',monospace;text-align:center}@media(max-width:370px){.top-player-grid{grid-template-columns:1fr}}
 </style>
+<style>
+.wto-trend-period{width:100%;max-width:100%;margin:6px 0 10px;padding:8px;color:inherit;background:var(--turf,#12251b);border:1px solid var(--field-line);border-radius:7px;font:inherit}.wto-trend-table{width:100%;table-layout:fixed;font-size:clamp(12px,3.3vw,16px)}.wto-trend-table th:first-child,.wto-trend-table td:first-child{width:12%}.wto-trend-table th:nth-child(2){width:34%}.wto-trend-table th:nth-child(3){width:29%}.wto-trend-table th:nth-child(4){width:25%}.wto-trend-table td{white-space:nowrap;font-variant-numeric:tabular-nums}.wto-trend-team{display:inline-flex;gap:5px;align-items:center;white-space:nowrap}.wto-trend-team img{object-fit:contain;flex:none}
+</style>
 <link rel="stylesheet" href="./wto-slip.css?v=58">
 
 <style>
@@ -883,7 +886,42 @@ function divisionComparisonHtml(scope){
  const scopes=scope.startsWith('DIVISION_')?[scope]:['EAST','NORTH','SOUTH','WEST'].map(d=>'DIVISION_'+scope.split('_')[1]+'_'+d),games=Object.values(data).flat();
  return '<div class="detail-section"><h2>Expected vs. Actual</h2>'+scopes.map(d=>{const r=WTODivision.compare(games,summaryScopeTeams(d),current),record=x=>x.team+' '+x.w+'–'+x.l+(x.t?'–'+x.t:'');return '<article style="padding:12px 0;border-bottom:1px solid var(--field-line)"><strong style="color:var(--gold)">'+esc(summaryScopeLabel(d))+'</strong><p>Preseason: '+r.favorites.map(t=>esc(t)+' · '+WTODivision.baseline[t].toFixed(1)+' projected wins').join(' / ')+'</p><p>Now: '+(r.leaders.length?r.leaders.map(record).join(' / '):'No completed games')+(r.leaders.length>1?' · tied by record':r.gamesAhead!=null?' · '+r.gamesAhead+' games ahead':'')+'</p><p>'+r.reads.map(esc).join('<br>')+'</p><small>Through Week '+r.throughWeek+' · Record leaders; official tiebreaks not applied.</small></article>'}).join('')+'<p><a href="'+WTODivision.source+'" target="_blank" rel="noopener">ESPN Mike Clay · preseason baseline September 9, 2026</a></p><small>WTO interpretation of season win rate versus projected wins ÷ 17. Opponent win rate excludes games against the featured team and counts each matchup. Early-season context, not betting value.</small></div>';
 }
-function openScopeInfo(scope){const result=playerScopeLeaders(scope,current);returnScroll=scrollY;listView.classList.add('hidden');detailView.classList.add('active');delete detailView.dataset.gameId;delete detailView.dataset.team;detailView.dataset.scope=scope;history.pushState({scope},'',`#scope-${scope}`);scrollTo(0,0);detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO SUMMARY</button></div><div class="detail-body"><div class="scope-info-hero"><span>INFO</span><h1>${esc(summaryScopeLabel(scope))}</h1><p>Verified leaders through Week ${result.week}</p></div>${scopeStandingsHtml(scope)}${divisionComparisonHtml(scope)}<div class="detail-section"><h2>Top Players</h2>${scopeTopPlayersHtml(scope,current)}</div></div>`}
+function rankTeamTrends(games,teams,week,mode,atsFor,totalFor){
+ const records=new Map(teams.map(team=>[team,{team,over:{w:0,l:0,p:0},under:{w:0,l:0,p:0},ats:{w:0,l:0,p:0},dog:{w:0,l:0,p:0}}]));
+ const seen=new Set();let finals=0,latestWeek=0,missingAts=0,missingTotal=0,missingRole=0;
+ for(const g of games){
+  const gw=Number(g.week);
+  if(g.status!=='final'||!Number.isInteger(gw)||gw<1||gw>18||(mode==='week'?gw!==week:mode==='through'?gw>week:false)||(!records.has(g.away)&&!records.has(g.home))||g.awayScore==null||g.homeScore==null||!Number.isFinite(Number(g.awayScore))||!Number.isFinite(Number(g.homeScore))||seen.has(g.id))continue;
+  seen.add(g.id);finals++;latestWeek=Math.max(latestWeek,gw);
+  const ats=atsFor(g),total=totalFor(g),validAts=[g.away,g.home,'PUSH'].includes(ats),validTotal=['over','under','push'].includes(total),validRole=[g.away,g.home].includes(g.favorite)&&Number.isFinite(g.spread)&&g.spread<0;
+  if(!validAts)missingAts++;if(!validTotal)missingTotal++;if(!validRole&&g.spread!==0)missingRole++;
+  for(const team of [g.away,g.home]){
+   const r=records.get(team);if(!r)continue;
+   if(validTotal){for(const key of ['over','under'])r[key][total==='push'?'p':total===key?'w':'l']++;}
+   if(validAts){const result=ats==='PUSH'?'p':ats===team?'w':'l';r.ats[result]++;if(validRole&&team!==g.favorite)r.dog[result]++;}
+  }
+ }
+ const rankings={};
+ for(const key of ['over','under','ats','dog']){
+  rankings[key]=[...records.values()].map(r=>({team:r.team,...r[key],n:r[key].w+r[key].l})).filter(r=>r.n>0).sort((a,b)=>b.w*a.n-a.w*b.n||b.n-a.n||a.team.localeCompare(b.team)).slice(0,5).map(r=>({...r,pct:100*r.w/r.n}));
+ }
+ return {rankings,finals,latestWeek,missingAts,missingTotal,missingRole};
+}
+function scopeTeamTrendTables(scope,mode){
+ const week=Number(current),r=rankTeamTrends(Object.values(data).flat(),summaryScopeTeams(scope),week,mode,resolvedAts,resolvedTotalResult);
+ const period=mode==='week'?'Week '+week+' only':mode==='through'?'Through Week '+week:'Season'+(r.latestWeek?' · through Week '+r.latestWeek:'');
+ const categories=[['over','OVERS'],['under','UNDERS'],['ats','ATS COVER'],['dog','UNDERDOGS ATS']];
+ return '<p class="conference-player-through">'+esc(period)+' · '+r.finals+' completed matchups in scope</p>'+categories.map(([key,label])=>'<div class="conference-player-group"><h3>'+label+' · TOP 5</h3>'+(r.rankings[key].length?'<table class="conference-player-table wto-trend-table"><thead><tr><th scope="col">#</th><th scope="col">Team</th><th scope="col">W–L–P</th><th scope="col">%</th></tr></thead><tbody>'+r.rankings[key].map((row,i)=>'<tr><td>'+(i+1)+'</td><th scope="row"><span class="wto-trend-team"><img src="'+esc(logo(row.team))+'" alt="" width="22" height="22" loading="lazy">'+esc(row.team)+'</span></th><td>'+row.w+'–'+row.l+'–'+row.p+'</td><td><strong>'+row.pct.toFixed(1)+'%</strong></td></tr>').join('')+'</tbody></table>':'<p class="top-player-pending">No eligible graded games yet.</p>')+'</div>').join('')+'<details class="conference-player-sources"><summary>How team trends are calculated</summary><p>W–L–P is hits, misses and pushes for each category. Percentages exclude pushes and use only completed games with valid grades. ATS includes all eligible spread results; underdogs ATS includes only games played as a non-pick’em underdog. Both teams receive the game’s total result. Exact percentages sort first, then larger sample sizes, then team abbreviation. Five rows maximum.</p><p>Source: WTO season data; existing closing or last-verified grading. Missing ATS: '+r.missingAts+' · missing total: '+r.missingTotal+' · missing favorite/spread role: '+r.missingRole+'. Small samples can be misleading. Results do not predict future performance.</p></details>';
+}
+function scopeTeamTrendsHtml(scope){
+ const mode=summarySeasonMode?'season':'through',week=Number(current);
+ return '<div class="detail-section"><h2>Top 5 Team Trends</h2><label class="conference-player-through" for="wtoTrendPeriod">Ranking period</label><select class="wto-trend-period" id="wtoTrendPeriod" onchange="refreshScopeTeamTrends(this.value)"><option value="season"'+(mode==='season'?' selected':'')+'>Season totals</option><option value="through"'+(mode==='through'?' selected':'')+'>Through Week '+week+'</option><option value="week">Week '+week+' only</option></select><div id="wtoTrendTables" data-scope="'+esc(scope)+'">'+scopeTeamTrendTables(scope,mode)+'</div></div>';
+}
+function refreshScopeTeamTrends(mode){
+ if(!['season','through','week'].includes(mode))return;
+ const el=document.getElementById('wtoTrendTables');if(el)el.innerHTML=scopeTeamTrendTables(el.dataset.scope,mode);
+}
+function openScopeInfo(scope){const result=playerScopeLeaders(scope,current);returnScroll=scrollY;listView.classList.add('hidden');detailView.classList.add('active');delete detailView.dataset.gameId;delete detailView.dataset.team;detailView.dataset.scope=scope;history.pushState({scope},'',`#scope-${scope}`);scrollTo(0,0);detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO SUMMARY</button></div><div class="detail-body"><div class="scope-info-hero"><span>INFO</span><h1>${esc(summaryScopeLabel(scope))}</h1><p>Verified leaders through Week ${result.week}</p></div>${scopeStandingsHtml(scope)}${divisionComparisonHtml(scope)}<div class="detail-section"><h2>Top Players</h2>${scopeTopPlayersHtml(scope,summarySeasonMode?18:current)}</div>${scopeTeamTrendsHtml(scope)}</div>`}
 let firstExecutiveRender=true;
 function renderExecutive(fillDelay=0){
   summaryMeters.style.setProperty("--meter-fill-delay",(firstExecutiveRender?5:fillDelay)+"s");firstExecutiveRender=false;
@@ -948,7 +986,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=157',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=158',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();

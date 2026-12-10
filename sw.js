@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v157-theme-gift-update-cache-isolation1';
+const CACHE = 'wto-shell-v158-info-team-trends';
 
 const SHELL = [
   './',
