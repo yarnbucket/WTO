@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 14,
+  "label": "WTO EX Week 14 Thursday pregame baseline",
+  "model_version": "wto-points-recovered-baseline-v1",
+  "generated_at": "2026-12-10T22:43:42.810Z",
+  "through_week": 13,
+  "method": "Unchanged WTO points model and recovered Week 12 baseline probability, using 193 completed games through Week 13. Markets and availability are reference observations only.",
+  "source_snapshot": "ff26-nfl-lines-2026.json",
+  "provenance": {
+    "ledger_commit": "31f989824101c58dd1059e049704afd5736c884d",
+    "ledger_blob": "26dabf7474b813101bff870a75ca87c3d036bd0f",
+    "generator_commit": "6fa866bd64df3c97e2058c41c73f4f440e7dc289",
+    "generator_blob": "e6d1e938e3f16c0cf9f4555db799a7be60996710",
+    "probability_blob": "810afc2c540d0eca7a6d18da955ed5c6fd3a5103",
+    "points_model_blob": "426eb12c12b36806e56deccddb124ddba3e947fb",
+    "schedule": "https://media.nfl.com/news-and-releases/week-14-schedule-change--chiefs-bengals-to-1-p-m--et",
+    "availability_source": "https://www.nfl.com/injuries/league/2026/reg14",
+    "espn_event_id": "401873109"
+  },
+  "limitations": [
+    "Pregame baseline only; no injury or weather adjustment.",
+    "Reference lines are observations as served before kickoff, not native quote timestamps or closing lines."
+  ],
+  "games": [
+    {
+      "game_id": "2026-W14-MIN-NE",
+      "away": "MIN",
+      "home": "NE",
+      "kickoff": "2026-12-10T20:15:00-05:00",
+      "projection_generated_at": "2026-12-10T22:43:42.810Z",
+      "projection_revision_id": "2026-W14-MIN-NE-baseline-recovery-2026-12-10T22:43:42.810Z",
+      "projection": {
+        "away_score": 19,
+        "home_score": 18,
+        "projected_total": 37,
+        "projected_margin": 1,
+        "winner": "MIN",
+        "winner_side": "AWAY",
+        "win_probability": 0.536,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 19.351634117178158,
+        "home": 18.12361213915618
+      },
+      "market": {
+        "favorite": "MIN",
+        "spread": -4.5,
+        "total": 39.5,
+        "away_spread": -4.5,
+        "home_spread": 4.5,
+        "away_moneyline": -246,
+        "home_moneyline": 204,
+        "away_spread_price": -119,
+        "home_spread_price": -101,
+        "over_price": -114,
+        "under_price": -105
+      },
+      "market_as_of": "2026-12-10T22:43:11.000Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    }
+  ]
+}
