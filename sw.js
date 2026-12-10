@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v151-christmas-voices-cache-isolation1';
+const CACHE = 'wto-shell-v152-christmas-audio-only-cache-isolation1';
 
 const SHELL = [
   './',
