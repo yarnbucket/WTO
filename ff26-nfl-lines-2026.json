@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-10T02:24:40.160Z",
+  "updated_at": "2026-12-10T02:26:42.903Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -21117,9 +21117,9 @@
           "home_spread_price": -112,
           "over_price": -105,
           "under_price": -115,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "JAX",
+          "closing_spread": -7.5,
+          "closing_total": 41.5,
           "straight_up_winner": "JAX",
           "ats_winner": "PHI",
           "total_result": "under",
@@ -21479,7 +21479,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "PHI",
+            "total_result": "under",
+            "grading_favorite": "JAX",
+            "grading_spread": -7.5,
+            "grading_total": 41.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-CIN-MIA",
@@ -21498,9 +21512,9 @@
           "home_spread_price": -110,
           "over_price": -112,
           "under_price": -108,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CIN",
+          "closing_spread": -7,
+          "closing_total": 44.5,
           "straight_up_winner": "CIN",
           "ats_winner": "PUSH",
           "total_result": "over",
@@ -21941,7 +21955,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "PUSH",
+            "total_result": "over",
+            "grading_favorite": "CIN",
+            "grading_spread": -7,
+            "grading_total": 43.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-CLE-NYJ",
@@ -21960,9 +21988,9 @@
           "home_spread_price": -110,
           "over_price": -112,
           "under_price": -108,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "NYJ",
+          "closing_spread": -2.5,
+          "closing_total": 38.5,
           "straight_up_winner": "NYJ",
           "ats_winner": "NYJ",
           "total_result": "under",
@@ -22404,7 +22432,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "NYJ",
+            "total_result": "under",
+            "grading_favorite": "NYJ",
+            "grading_spread": -2.5,
+            "grading_total": 39.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-HOU-TEN",
@@ -22423,9 +22465,9 @@
           "home_spread_price": -112,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "HOU",
+          "closing_spread": -6.5,
+          "closing_total": 37.5,
           "straight_up_winner": "HOU",
           "ats_winner": "HOU",
           "total_result": "under",
@@ -22867,7 +22909,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "HOU",
+            "total_result": "under",
+            "grading_favorite": "HOU",
+            "grading_spread": -7,
+            "grading_total": 37.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-IND-PIT",
@@ -22886,9 +22942,9 @@
           "home_spread_price": -118,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "PIT",
+          "closing_spread": -3,
+          "closing_total": 41.5,
           "straight_up_winner": "PIT",
           "ats_winner": "PIT",
           "total_result": "over",
@@ -23325,7 +23381,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "PIT",
+            "total_result": "over",
+            "grading_favorite": "PIT",
+            "grading_spread": -2.5,
+            "grading_total": 43.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-LV-NE",
@@ -23344,9 +23414,9 @@
           "home_spread_price": -112,
           "over_price": -105,
           "under_price": -115,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "NE",
+          "closing_spread": -3.5,
+          "closing_total": 45.5,
           "straight_up_winner": "NE",
           "ats_winner": "NE",
           "total_result": "over",
@@ -23788,7 +23858,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "NE",
+            "total_result": "over",
+            "grading_favorite": "NE",
+            "grading_spread": -3.5,
+            "grading_total": 45.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-MIN-NO",
@@ -23807,9 +23891,9 @@
           "home_spread_price": -115,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "MIN",
+          "closing_spread": -2.5,
+          "closing_total": 41.5,
           "straight_up_winner": "MIN",
           "ats_winner": "MIN",
           "total_result": "under",
@@ -24252,7 +24336,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "MIN",
+            "total_result": "under",
+            "grading_favorite": "MIN",
+            "grading_spread": -2.5,
+            "grading_total": 41.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-NYG-WAS",
@@ -24271,9 +24369,9 @@
           "home_spread_price": -112,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "WAS",
+          "closing_spread": -3.5,
+          "closing_total": 41.5,
           "straight_up_winner": "TIE",
           "ats_winner": "NYG",
           "total_result": "over",
@@ -24722,7 +24820,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "NYG",
+            "total_result": "over",
+            "grading_favorite": "WAS",
+            "grading_spread": -3.5,
+            "grading_total": 41.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-DEN-LAC",
@@ -24741,9 +24853,9 @@
           "home_spread_price": -112,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DEN",
+          "closing_spread": -3.5,
+          "closing_total": 42.5,
           "straight_up_winner": "DEN",
           "ats_winner": "DEN",
           "total_result": "under",
@@ -25185,7 +25297,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "DEN",
+            "total_result": "under",
+            "grading_favorite": "DEN",
+            "grading_spread": -3.5,
+            "grading_total": 41.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-CHI-GB",
@@ -25204,9 +25330,9 @@
           "home_spread_price": -110,
           "over_price": -118,
           "under_price": -102,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CHI",
+          "closing_spread": -1.5,
+          "closing_total": 46.5,
           "straight_up_winner": "GB",
           "ats_winner": "GB",
           "total_result": "under",
@@ -25635,7 +25761,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "GB",
+            "total_result": "under",
+            "grading_favorite": "CHI",
+            "grading_spread": -1.5,
+            "grading_total": 46.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-DET-ARI",
@@ -25654,9 +25794,9 @@
           "home_spread_price": -112,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DET",
+          "closing_spread": -5.5,
+          "closing_total": 55.5,
           "straight_up_winner": "DET",
           "ats_winner": "DET",
           "total_result": "over",
@@ -26103,7 +26243,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "DET",
+            "total_result": "over",
+            "grading_favorite": "DET",
+            "grading_spread": -5.5,
+            "grading_total": 54.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-SF-SEA",
@@ -26122,9 +26276,9 @@
           "home_spread_price": -110,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "SEA",
+          "closing_spread": -3,
+          "closing_total": 46.5,
           "straight_up_winner": "SF",
           "ats_winner": "SF",
           "total_result": "over",
@@ -26566,7 +26720,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "SF",
+            "total_result": "over",
+            "grading_favorite": "SEA",
+            "grading_spread": -3,
+            "grading_total": 45.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-BAL-ATL",
@@ -26585,9 +26753,9 @@
           "home_spread_price": -122,
           "over_price": -110,
           "under_price": -110,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "ATL",
+          "closing_spread": -3.5,
+          "closing_total": 44.5,
           "straight_up_winner": "BAL",
           "ats_winner": "BAL",
           "total_result": "over",
@@ -27049,7 +27217,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "BAL",
+            "total_result": "over",
+            "grading_favorite": "ATL",
+            "grading_spread": -3,
+            "grading_total": 43.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         },
         {
           "game_id": "2026-W05-BUF-LAR",
@@ -27068,9 +27250,9 @@
           "home_spread_price": -110,
           "over_price": -108,
           "under_price": -102,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "LAR",
+          "closing_spread": -3.5,
+          "closing_total": 55.5,
           "straight_up_winner": "BUF",
           "ats_winner": "BUF",
           "total_result": "over",
@@ -27463,7 +27645,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "BUF",
+            "total_result": "over",
+            "grading_favorite": "LAR",
+            "grading_spread": -3,
+            "grading_total": 54.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/5/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/5/"
+          }
         }
       ],
       "wrap_up": {
@@ -27543,9 +27739,9 @@
           "home_spread_price": -108,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "SEA",
+          "closing_spread": -2.5,
+          "closing_total": 40.5,
           "straight_up_winner": "DEN",
           "ats_winner": "DEN",
           "total_result": "under",
@@ -28011,6 +28207,20 @@
             "first_occurrence_date": "1933-11-26T05:00:00.000Z",
             "first_occurrence_source_url": "https://www.pro-football-reference.com/boxscores/193311260chi.htm",
             "is_scorigami": false
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "DEN",
+            "total_result": "under",
+            "grading_favorite": "SEA",
+            "grading_spread": -2.5,
+            "grading_total": 40.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/6/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/6/"
           }
         },
         {
@@ -34878,9 +35088,9 @@
           "home_spread_price": -102,
           "over_price": -118,
           "under_price": -102,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CHI",
+          "closing_spread": -3,
+          "closing_total": 50.5,
           "straight_up_winner": "CHI",
           "ats_winner": "CHI",
           "total_result": "over",
@@ -35335,7 +35545,21 @@
               ],
               "reason": "Shared weekly archive checked once. No compatible source-explicit closing definition and complete field/price provenance were authenticated; all stored closes preserved and Last Verified fallback remains separate."
             }
-          ]
+          ],
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "CHI",
+            "total_result": "over",
+            "grading_favorite": "CHI",
+            "grading_spread": -3,
+            "grading_total": 50.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/7/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/7/"
+          }
         },
         {
           "game_id": "2026-W07-PIT-NO",
@@ -41935,9 +42159,9 @@
           "home_spread_price": -112,
           "over_price": -120,
           "under_price": 100,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "GB",
+          "closing_spread": -3.5,
+          "closing_total": 47.5,
           "straight_up_winner": "GB",
           "ats_winner": "GB",
           "total_result": "under",
@@ -42319,7 +42543,21 @@
           "overtime": false,
           "overtime_source_url": null,
           "scorigami": false,
-          "scorigami_source_url": null
+          "scorigami_source_url": null,
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "GB",
+            "total_result": "under",
+            "grading_favorite": "GB",
+            "grading_spread": -3.5,
+            "grading_total": 46.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/8/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/8/"
+          }
         },
         {
           "game_id": "2026-W08-ARI-DAL",
@@ -47630,9 +47868,9 @@
           "home_spread_price": 100,
           "over_price": -105,
           "under_price": -115,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "JAX",
+          "closing_spread": -8.5,
+          "closing_total": 40.5,
           "straight_up_winner": "JAX",
           "ats_winner": "JAX",
           "total_result": "over",
@@ -47856,6 +48094,20 @@
               "closing prices"
             ],
             "reason": "ESPN game summary did not establish a verified consensus closing market; stored pregame quote is Last Verified, not closing."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "JAX",
+            "total_result": "over",
+            "grading_favorite": "JAX",
+            "grading_spread": -8.5,
+            "grading_total": 42.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -47875,9 +48127,9 @@
           "home_spread_price": 100,
           "over_price": -105,
           "under_price": -115,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CIN",
+          "closing_spread": -3,
+          "closing_total": 52.5,
           "straight_up_winner": "CIN",
           "ats_winner": "CIN",
           "total_result": "under",
@@ -48119,6 +48371,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "30:04"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "CIN",
+            "total_result": "under",
+            "grading_favorite": "CIN",
+            "grading_spread": -3,
+            "grading_total": 52.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -48138,9 +48404,9 @@
           "home_spread_price": -120,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "NO",
+          "closing_spread": -4.5,
+          "closing_total": 43.5,
           "straight_up_winner": "NO",
           "ats_winner": "CLE",
           "total_result": "over",
@@ -48382,6 +48648,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "34:51"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "CLE",
+            "total_result": "over",
+            "grading_favorite": "NO",
+            "grading_spread": -3,
+            "grading_total": 42.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -48401,9 +48681,9 @@
           "home_spread_price": -115,
           "over_price": -112,
           "under_price": -108,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DAL",
+          "closing_spread": -4.5,
+          "closing_total": 51.5,
           "straight_up_winner": "DAL",
           "ats_winner": "IND",
           "total_result": "under",
@@ -48645,6 +48925,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "24:17"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "IND",
+            "total_result": "under",
+            "grading_favorite": "DAL",
+            "grading_spread": -5.5,
+            "grading_total": 51.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -48664,9 +48958,9 @@
           "home_spread_price": 100,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DEN",
+          "closing_spread": -3,
+          "closing_total": 44.5,
           "straight_up_winner": "DEN",
           "ats_winner": "DEN",
           "total_result": "over",
@@ -48908,6 +49202,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "28:05"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "DEN",
+            "total_result": "over",
+            "grading_favorite": "DEN",
+            "grading_spread": -2.5,
+            "grading_total": 44.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -48927,9 +49235,9 @@
           "home_spread_price": -108,
           "over_price": -122,
           "under_price": 102,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DET",
+          "closing_spread": -6.5,
+          "closing_total": 49.5,
           "straight_up_winner": "DET",
           "ats_winner": "DET",
           "total_result": "under",
@@ -49171,6 +49479,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "28:45"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "DET",
+            "total_result": "under",
+            "grading_favorite": "DET",
+            "grading_spread": -6.5,
+            "grading_total": 49.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -49190,9 +49512,9 @@
           "home_spread_price": 100,
           "over_price": -112,
           "under_price": -108,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "LAR",
+          "closing_spread": -4.5,
+          "closing_total": 48.5,
           "straight_up_winner": "LAR",
           "ats_winner": "LAR",
           "total_result": "under",
@@ -49434,6 +49756,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "28:08"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "LAR",
+            "total_result": "under",
+            "grading_favorite": "LAR",
+            "grading_spread": -4.5,
+            "grading_total": 47.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -49453,9 +49789,9 @@
           "home_spread_price": 100,
           "over_price": -112,
           "under_price": -108,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "NYG",
+          "closing_spread": -3,
+          "closing_total": 38.5,
           "straight_up_winner": "NYG",
           "ats_winner": "NYG",
           "total_result": "under",
@@ -49697,6 +50033,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "25:15"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "NYG",
+            "total_result": "under",
+            "grading_favorite": "NYG",
+            "grading_spread": -3,
+            "grading_total": 38.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -49716,9 +50066,9 @@
           "home_spread_price": -115,
           "over_price": -102,
           "under_price": -118,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "KC",
+          "closing_spread": -9.5,
+          "closing_total": 47.5,
           "straight_up_winner": "KC",
           "ats_winner": "KC",
           "total_result": "under",
@@ -49960,6 +50310,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "28:54"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "KC",
+            "total_result": "under",
+            "grading_favorite": "KC",
+            "grading_spread": -9.5,
+            "grading_total": 48.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -49979,9 +50343,9 @@
           "home_spread_price": -108,
           "over_price": -110,
           "under_price": -110,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "HOU",
+          "closing_spread": -5.5,
+          "closing_total": 40.5,
           "straight_up_winner": "HOU",
           "ats_winner": "HOU",
           "total_result": "over",
@@ -50223,6 +50587,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "31:27"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "HOU",
+            "total_result": "over",
+            "grading_favorite": "HOU",
+            "grading_spread": -5.5,
+            "grading_total": 40.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -50242,9 +50620,9 @@
           "home_spread_price": -115,
           "over_price": -120,
           "under_price": 100,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "SF",
+          "closing_spread": -8.5,
+          "closing_total": 51.5,
           "straight_up_winner": "SF",
           "ats_winner": "SF",
           "total_result": "over",
@@ -50462,6 +50840,20 @@
               "defensiveTouchdowns": "1",
               "possessionTime": "38:18"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "SF",
+            "total_result": "over",
+            "grading_favorite": "SF",
+            "grading_spread": -9.5,
+            "grading_total": 51.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -50481,9 +50873,9 @@
           "home_spread_price": -110,
           "over_price": -112,
           "under_price": -108,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "SEA",
+          "closing_spread": -8.5,
+          "closing_total": 39.5,
           "straight_up_winner": "SEA",
           "ats_winner": "SEA",
           "total_result": "under",
@@ -50725,6 +51117,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "31:39"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "SEA",
+            "total_result": "under",
+            "grading_favorite": "SEA",
+            "grading_spread": -8.5,
+            "grading_total": 39.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -50744,9 +51150,9 @@
           "home_spread_price": -112,
           "over_price": -112,
           "under_price": -108,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "NE",
+          "closing_spread": -3,
+          "closing_total": 44.5,
           "straight_up_winner": "GB",
           "ats_winner": "GB",
           "total_result": "over",
@@ -50988,6 +51394,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "24:59"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "GB",
+            "total_result": "over",
+            "grading_favorite": "NE",
+            "grading_spread": -3,
+            "grading_total": 44.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -51007,9 +51427,9 @@
           "home_spread_price": -112,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CHI",
+          "closing_spread": -6.5,
+          "closing_total": 47.5,
           "straight_up_winner": "CHI",
           "ats_winner": "TB",
           "total_result": "over",
@@ -51251,6 +51671,20 @@
               "defensiveTouchdowns": "1",
               "possessionTime": "27:08"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "TB",
+            "total_result": "over",
+            "grading_favorite": "CHI",
+            "grading_spread": -6,
+            "grading_total": 47.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/9/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/9/"
           }
         },
         {
@@ -51518,9 +51952,9 @@
           "home_spread_price": -110,
           "over_price": -118,
           "under_price": -102,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "NYG",
+          "closing_spread": -1.5,
+          "closing_total": 40.5,
           "straight_up_winner": "WAS",
           "ats_winner": "WAS",
           "total_result": "over",
@@ -51814,6 +52248,20 @@
               "closing_prices"
             ],
             "reason": "ESPN summary did not establish a verified consensus closing market; archived sources require follow-up. Last Verified pregame snapshot used for grading."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "WAS",
+            "total_result": "over",
+            "grading_favorite": "NYG",
+            "grading_spread": -2.5,
+            "grading_total": 40.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -51833,9 +52281,9 @@
           "home_spread_price": -118,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DET",
+          "closing_spread": -2.5,
+          "closing_total": 50.5,
           "straight_up_winner": "DET",
           "ats_winner": "DET",
           "total_result": "under",
@@ -52090,6 +52538,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "32:57"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "DET",
+            "total_result": "under",
+            "grading_favorite": "DET",
+            "grading_spread": -2.5,
+            "grading_total": 49.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -52109,9 +52571,9 @@
           "home_spread_price": -115,
           "over_price": 100,
           "under_price": -120,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "BUF",
+          "closing_spread": -8.5,
+          "closing_total": 50.5,
           "straight_up_winner": "BUF",
           "ats_winner": "BUF",
           "total_result": "under",
@@ -52421,6 +52883,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "32:01"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "BUF",
+            "total_result": "under",
+            "grading_favorite": "BUF",
+            "grading_spread": -8.5,
+            "grading_total": 51.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -52440,9 +52916,9 @@
           "home_spread_price": -115,
           "over_price": -115,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "NO",
+          "closing_spread": -1.5,
+          "closing_total": 48.5,
           "straight_up_winner": "CAR",
           "ats_winner": "CAR",
           "total_result": "under",
@@ -52752,6 +53228,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "28:35"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "CAR",
+            "total_result": "under",
+            "grading_favorite": "NO",
+            "grading_spread": -1.5,
+            "grading_total": 48.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -52771,9 +53261,9 @@
           "home_spread_price": -112,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "HOU",
+          "closing_spread": -4.5,
+          "closing_total": 40.5,
           "straight_up_winner": "CLE",
           "ats_winner": "CLE",
           "total_result": "over",
@@ -53083,6 +53573,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "30:22"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "CLE",
+            "total_result": "over",
+            "grading_favorite": "HOU",
+            "grading_spread": -4.5,
+            "grading_total": 40.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -53102,9 +53606,9 @@
           "home_spread_price": -105,
           "over_price": -110,
           "under_price": -110,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "JAX",
+          "closing_spread": -10.5,
+          "closing_total": 45.5,
           "straight_up_winner": "JAX",
           "ats_winner": "JAX",
           "total_result": "over",
@@ -53414,6 +53918,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "21:50"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "JAX",
+            "total_result": "over",
+            "grading_favorite": "JAX",
+            "grading_spread": -10.5,
+            "grading_total": 46.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -53433,9 +53951,9 @@
           "home_spread_price": -110,
           "over_price": -102,
           "under_price": -118,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "KC",
+          "closing_spread": -3,
+          "closing_total": 47.5,
           "straight_up_winner": "KC",
           "ats_winner": "KC",
           "total_result": "over",
@@ -53745,6 +54263,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "31:24"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "KC",
+            "total_result": "over",
+            "grading_favorite": "KC",
+            "grading_spread": -3,
+            "grading_total": 47.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -53764,9 +54296,9 @@
           "home_spread_price": -110,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "IND",
+          "closing_spread": -4.5,
+          "closing_total": 37.5,
           "straight_up_winner": "IND",
           "ats_winner": "MIA",
           "total_result": "over",
@@ -54076,6 +54608,20 @@
               "defensiveTouchdowns": "1",
               "possessionTime": "30:44"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "MIA",
+            "total_result": "over",
+            "grading_favorite": "IND",
+            "grading_spread": -4.5,
+            "grading_total": 37.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -54095,9 +54641,9 @@
           "home_spread_price": -120,
           "over_price": -105,
           "under_price": -115,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "GB",
+          "closing_spread": -2.5,
+          "closing_total": 42.5,
           "straight_up_winner": "MIN",
           "ats_winner": "MIN",
           "total_result": "under",
@@ -54407,6 +54953,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "24:44"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "MIN",
+            "total_result": "under",
+            "grading_favorite": "GB",
+            "grading_spread": -2.5,
+            "grading_total": 42.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -54426,9 +54986,9 @@
           "home_spread_price": -108,
           "over_price": -110,
           "under_price": -110,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "LAR",
+          "closing_spread": -10,
+          "closing_total": 38.5,
           "straight_up_winner": "LAR",
           "ats_winner": "LAR",
           "total_result": "over",
@@ -54738,6 +55298,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "17:37"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "LAR",
+            "total_result": "over",
+            "grading_favorite": "LAR",
+            "grading_spread": -9.5,
+            "grading_total": 38.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -54757,9 +55331,9 @@
           "home_spread_price": -105,
           "over_price": -108,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "SEA",
+          "closing_spread": -6.5,
+          "closing_total": 40.5,
           "straight_up_winner": "SEA",
           "ats_winner": "SEA",
           "total_result": "under",
@@ -55069,6 +55643,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "28:19"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "SEA",
+            "total_result": "under",
+            "grading_favorite": "SEA",
+            "grading_spread": -6.5,
+            "grading_total": 40.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -55088,9 +55676,9 @@
           "home_spread_price": -112,
           "over_price": -118,
           "under_price": -102,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "SF",
+          "closing_spread": -3.5,
+          "closing_total": 55.5,
           "straight_up_winner": "SF",
           "ats_winner": "SF",
           "total_result": "over",
@@ -55400,6 +55988,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "28:13"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "SF",
+            "total_result": "over",
+            "grading_favorite": "SF",
+            "grading_spread": -4.5,
+            "grading_total": 55.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -55419,9 +56021,9 @@
           "home_spread_price": -108,
           "over_price": -105,
           "under_price": -115,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CIN",
+          "closing_spread": -4.5,
+          "closing_total": 49.5,
           "straight_up_winner": "CIN",
           "ats_winner": "CIN",
           "total_result": "over",
@@ -55731,6 +56333,20 @@
               "defensiveTouchdowns": "0",
               "possessionTime": "35:09"
             }
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "CIN",
+            "total_result": "over",
+            "grading_favorite": "CIN",
+            "grading_spread": -3.5,
+            "grading_total": 49.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/10/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/10/"
           }
         },
         {
@@ -57110,7 +57726,7 @@
           "closing_spread": -17,
           "closing_total": 44.5,
           "straight_up_winner": "BUF",
-          "ats_winner": "push",
+          "ats_winner": "PUSH",
           "total_result": "under",
           "combined_points": 35,
           "market_snapshots": [
@@ -59364,9 +59980,9 @@
           "home_spread_price": null,
           "over_price": null,
           "under_price": null,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "LAR",
+          "closing_spread": -2.5,
+          "closing_total": 43.5,
           "straight_up_winner": "LAR",
           "ats_winner": "LAR",
           "total_result": "under",
@@ -59565,6 +60181,20 @@
               "final_score": "LAR 26, GB 13"
             },
             "comparison_to_prediction": "had no saved pregame projection for this game, so the forecast is not graded."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "LAR",
+            "total_result": "under",
+            "grading_favorite": "LAR",
+            "grading_spread": -2.5,
+            "grading_total": 44.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/12/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/12/"
           }
         },
         {
@@ -59584,9 +60214,9 @@
           "home_spread_price": -117,
           "over_price": -106,
           "under_price": -113,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CHI",
+          "closing_spread": -1.5,
+          "closing_total": 56.5,
           "straight_up_winner": "CHI",
           "ats_winner": "CHI",
           "total_result": "over",
@@ -59848,6 +60478,20 @@
               "final_score": "DET 35, CHI 39"
             },
             "comparison_to_prediction": "projected Detroit 27–25, so the winner call missed."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "CHI",
+            "total_result": "over",
+            "grading_favorite": "CHI",
+            "grading_spread": -1.5,
+            "grading_total": 56.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/12/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/12/"
           }
         },
         {
@@ -59867,9 +60511,9 @@
           "home_spread_price": -109,
           "over_price": -113,
           "under_price": -107,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DAL",
+          "closing_spread": -8.5,
+          "closing_total": 49.5,
           "straight_up_winner": "PHI",
           "ats_winner": "PHI",
           "total_result": "over",
@@ -60131,6 +60775,20 @@
               "final_score": "DAL 38, PHI 39"
             },
             "comparison_to_prediction": "projected Dallas 30–22, so the winner and game shape missed."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "PHI",
+            "total_result": "over",
+            "grading_favorite": "DAL",
+            "grading_spread": -8.5,
+            "grading_total": 49.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/12/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/12/"
           }
         },
         {
@@ -60150,11 +60808,11 @@
           "home_spread_price": -101,
           "over_price": -113,
           "under_price": -107,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "BUF",
+          "closing_spread": -3,
+          "closing_total": 46.5,
           "straight_up_winner": "BUF",
-          "ats_winner": "push",
+          "ats_winner": "PUSH",
           "total_result": "under",
           "combined_points": 23,
           "market_snapshots": [
@@ -60414,6 +61072,20 @@
               "final_score": "BUF 13, KC 10"
             },
             "comparison_to_prediction": "correctly projected Buffalo by two, but its 26–24 score was far too high, making the call Partially Accurate."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "push",
+            "total_result": "under",
+            "grading_favorite": "BUF",
+            "grading_spread": -3,
+            "grading_total": 45.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/12/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/12/"
           }
         },
         {
@@ -60433,9 +61105,9 @@
           "home_spread_price": -110,
           "over_price": -119,
           "under_price": -101,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "DEN",
+          "closing_spread": -4.5,
+          "closing_total": 36.5,
           "straight_up_winner": "PIT",
           "ats_winner": "PIT",
           "total_result": "under",
@@ -60697,6 +61369,20 @@
               "final_score": "PIT 27, DEN 5"
             },
             "comparison_to_prediction": "projected Denver 21–20, so the winner, margin and scoring call missed."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "PIT",
+            "total_result": "under",
+            "grading_favorite": "DEN",
+            "grading_spread": -4.5,
+            "grading_total": 36.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/12/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/12/"
           }
         },
         {
@@ -64373,12 +65059,12 @@
           "home_spread_price": -116,
           "over_price": -107,
           "under_price": -112,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "LAR",
+          "closing_spread": -1.5,
+          "closing_total": 43.5,
           "straight_up_winner": "KC",
           "ats_winner": "KC",
-          "total_result": "Under",
+          "total_result": "under",
           "combined_points": 27,
           "market_snapshots": [
             {
@@ -64623,6 +65309,20 @@
               "https://www.cbssports.com/nfl/news/nfl-week-13-odds-picks-score-predictions-model-best-bets/"
             ],
             "reason": "No source-explicit archived closing market verified; graded from latest stored verified pregame snapshot."
+          },
+          "prior_grading_before_closing_recovery": {
+            "ats_winner": "KC",
+            "total_result": "Under",
+            "grading_favorite": "KC",
+            "grading_spread": -1.5,
+            "grading_total": 43.5
+          },
+          "closing_source_url": "https://nfllines.com/results/2026/13/",
+          "closing_recovery": {
+            "provider": "NFL Lines",
+            "line_type": "closing",
+            "checked_date": "2026-12-09",
+            "source_url": "https://nfllines.com/results/2026/13/"
           }
         },
         {
