@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-10T17:03:45.636440+00:00",
+  "updated_at": "2026-12-11T19:44:28Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -69766,9 +69766,9 @@
           "schedule_detail": "Thu, December 10th at 8:15 PM EST",
           "away": "MIN",
           "home": "NE",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 9,
           "market_favorite": "MIN",
           "market_spread": -4.5,
           "market_total": 39.5,
@@ -69779,10 +69779,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "MIN",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 19,
           "market_snapshots": [
             {
               "favorite": "MIN",
@@ -69946,7 +69946,52 @@
           "home_moneyline": 191,
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-10T17:03:45.636440+00:00",
-          "price_timestamp": "2026-12-10T17:03:45.636440+00:00"
+          "price_timestamp": "2026-12-10T17:03:45.636440+00:00",
+          "verified_at": "2026-12-11T19:44:28Z",
+          "result_sources": [
+            {
+              "provider": "NFL gamebook",
+              "url": "https://static.clubs.nfl.com/image/upload/patriots/xulpiqykfpgxud25xcsn.pdf#page=3",
+              "verified_at": "2026-12-11T19:44:28Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109",
+              "verified_at": "2026-12-11T19:44:28Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL gamebook",
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://static.clubs.nfl.com/image/upload/patriots/xulpiqykfpgxud25xcsn.pdf#page=3",
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873109"
+            ],
+            "verified_at": "2026-12-11T19:44:28Z",
+            "available_metrics": {
+              "MIN_first_downs": 17,
+              "NE_first_downs": 14,
+              "MIN_net_yards": 323,
+              "NE_net_yards": 193,
+              "MIN_net_rushing_yards": 71,
+              "NE_net_rushing_yards": 54,
+              "MIN_net_passing_yards": 252,
+              "NE_net_passing_yards": 139,
+              "MIN_penalties": 8,
+              "NE_penalties": 3,
+              "MIN_penalty_yards": 60,
+              "NE_penalty_yards": 34,
+              "MIN_time_of_possession": "32:52",
+              "NE_time_of_possession": "27:08",
+              "MIN_turnovers": 3,
+              "NE_turnovers": 2
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-ATL-CLE",
