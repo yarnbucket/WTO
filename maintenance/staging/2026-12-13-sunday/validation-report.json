@@ -1,0 +1,51 @@
+{
+  "run": "Sunday 2026-12-13 6 AM ET",
+  "base_commit": "6c58f5eaf787e9635bd5c6fe961b45ce077bcf6b",
+  "generated_at": "2026-12-13T11:10:00.000000+00:00",
+  "changed_files": [
+    "ff26-nfl-lines-2026.json",
+    "wto-game-insights-2026.json",
+    "wto-team-betting-2026.json",
+    "wto-ex-week14-20261213.json",
+    "wto-slip.js",
+    "sw.js",
+    "index.html"
+  ],
+  "checks": {
+    "json_parse": true,
+    "sunday_market_count": true,
+    "sunday_projection_count": true,
+    "all_forecasts_before_kickoff": true,
+    "all_market_prices_present": true,
+    "all_available_final_grading_captured": true,
+    "mia_buf_derived_team_rows_present": true,
+    "all_32_teams_rebuilt": true,
+    "residual_set_unchanged": true,
+    "production_weather_unchanged": true,
+    "prior_insight_weeks_preserved": true,
+    "my_picks_untouched": true,
+    "pages_exception_needed": false,
+    "week14_insight_schema": true,
+    "historical_audit_tests": true,
+    "candidate_has_no_new_test_failures": true
+  },
+  "unresolved_optional_fields": [
+    "official 90-minute inactive lists pending",
+    "sportsbook-native quote timestamps unavailable",
+    "complete player prop board unavailable",
+    "production weather remains link-only"
+  ],
+  "unresolved_required_fields": [],
+  "publish_decision": "publish",
+  "notes": [
+    "All 13 Sunday forecasts locked before kickoff and before the target window; no Pages exception entry required.",
+    "MIN-NE has no source-explicit closing market; Last Verified grading fields were used.",
+    "2 older finals still lack a source-explicit close or a verified stored pregame snapshot; grading fields remain null by policy.",
+    "MY PICKS and all earlier immutable market/prediction histories were preserved."
+  ],
+  "validation_notes": [
+    "Week 14-only validateInsightFile returned zero errors and zero warnings.",
+    "Historical audit and grading tests passed.",
+    "The full test suite has the same five failures on base commit 6c58f5e and candidate; no new failure was introduced."
+  ]
+}

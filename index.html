@@ -987,7 +987,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=159',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=160',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1761,7 +1761,7 @@ if(document.readyState==='loading'){
 </script>
 <script src="./wto-slip-lib.js?v=117"></script>
 <script src="./wto-ex.js?v=1"></script>
-<script src="./wto-slip.js?v=131"></script>
+<script src="./wto-slip.js?v=132"></script>
 
 <div class="wto-install-lightning" aria-hidden="true"><span></span></div>
 <aside id="wtoInstallBanner" class="wto-install-banner" aria-labelledby="wtoInstallTitle" hidden>

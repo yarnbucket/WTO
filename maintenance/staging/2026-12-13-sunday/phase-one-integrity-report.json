@@ -1,0 +1,408 @@
+{
+  "generated_at": "2026-12-13T11:10:00.000000+00:00",
+  "base_commit": "6c58f5eaf787e9635bd5c6fe961b45ce077bcf6b",
+  "final_games": 194,
+  "grading_repairs": [
+    {
+      "week": 1,
+      "game_id": "2026-W01-ATL-PIT",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "PIT",
+      "spread": -6.5,
+      "total": 40.5,
+      "ats_winner": "PIT",
+      "total_result": "under",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-BAL-IND",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "BAL",
+      "spread": -3.5,
+      "total": 47.5,
+      "ats_winner": "BAL",
+      "total_result": "over",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-BUF-HOU",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "BUF",
+      "spread": -1.5,
+      "total": 44.5,
+      "ats_winner": "BUF",
+      "total_result": "over",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-CHI-CAR",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "CHI",
+      "spread": -3,
+      "total": 47.5,
+      "ats_winner": "CHI",
+      "total_result": "over",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-CLE-JAX",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "JAX",
+      "spread": -8.5,
+      "total": 39.5,
+      "ats_winner": "JAX",
+      "total_result": "over",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-NO-DET",
+      "line_type": "verified_closing",
+      "favorite": "DET",
+      "spread": -7,
+      "total": 49.5,
+      "ats_winner": "NO",
+      "total_result": "over",
+      "source_url": "https://www.pff.com/nfl/scores/2026/1/new-orleans-saints_at_detroit-lions_30611"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-NYJ-TEN",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "TEN",
+      "spread": -1.5,
+      "total": 38.5,
+      "ats_winner": "NYJ",
+      "total_result": "under",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-TB-CIN",
+      "line_type": "verified_closing",
+      "favorite": "CIN",
+      "spread": -3.5,
+      "total": 50.5,
+      "ats_winner": "CIN",
+      "total_result": "over",
+      "source_url": "https://www.pff.com/nfl/scores/2026/1/tampa-bay-buccaneers_at_cincinnati-bengals_30610"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-ARI-LAC",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "LAC",
+      "spread": -9.5,
+      "total": 47.5,
+      "ats_winner": "ARI",
+      "total_result": "under",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-GB-MIN",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "MIN",
+      "spread": -1.5,
+      "total": 46.5,
+      "ats_winner": "MIN",
+      "total_result": "over",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-MIA-LV",
+      "line_type": "verified_closing",
+      "favorite": "LV",
+      "spread": -3,
+      "total": 40.5,
+      "ats_winner": "LV",
+      "total_result": "under",
+      "source_url": "https://www.pff.com/nfl/scores/2026/1/miami-dolphins_at_las-vegas-raiders_30618"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-WAS-PHI",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "PHI",
+      "spread": -6,
+      "total": 44.5,
+      "ats_winner": "WAS",
+      "total_result": "over",
+      "source_url": "https://www.scoresandodds.com/nfl"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-DAL-NYG",
+      "line_type": "verified_closing",
+      "favorite": "DAL",
+      "spread": -3,
+      "total": 47.5,
+      "ats_winner": "NYG",
+      "total_result": "over",
+      "source_url": "https://parlaylab.app/nfl/dallas-cowboys-vs-new-york-giants"
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-DEN-KC",
+      "line_type": "verified_closing",
+      "favorite": "KC",
+      "spread": -2.5,
+      "total": 43.5,
+      "ats_winner": "KC",
+      "total_result": "under",
+      "source_url": "https://www.pff.com/nfl/scores/2026/1/denver-broncos_at_kansas-city-chiefs_30621"
+    },
+    {
+      "week": 5,
+      "game_id": "2026-W05-TB-DAL",
+      "line_type": "verified_closing",
+      "favorite": "DAL",
+      "spread": -8.5,
+      "total": 49.5,
+      "ats_winner": "TB",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872980"
+    },
+    {
+      "week": 12,
+      "game_id": "2026-W12-LV-CLE",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "CLE",
+      "spread": -6,
+      "total": 38.5,
+      "ats_winner": "LV",
+      "total_result": "under",
+      "source_url": "https://www.boydsbets.com/nfl-odds/"
+    },
+    {
+      "week": 12,
+      "game_id": "2026-W12-SEA-SF",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "SEA",
+      "spread": -1.5,
+      "total": 41.5,
+      "ats_winner": "SF",
+      "total_result": "under",
+      "source_url": "https://www.boydsbets.com/nfl-odds/"
+    },
+    {
+      "week": 12,
+      "game_id": "2026-W12-WAS-ARI",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "WAS",
+      "spread": -6.5,
+      "total": 41.5,
+      "ats_winner": "WAS",
+      "total_result": "over",
+      "source_url": "https://www.boydsbets.com/nfl-odds/"
+    },
+    {
+      "week": 12,
+      "game_id": "2026-W12-NE-LAC",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "NE",
+      "spread": -3,
+      "total": 35.5,
+      "ats_winner": "NE",
+      "total_result": "over",
+      "source_url": "https://www.boydsbets.com/nfl-odds/"
+    },
+    {
+      "week": 12,
+      "game_id": "2026-W12-CAR-TB",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "TB",
+      "spread": -3,
+      "total": 43.5,
+      "ats_winner": "CAR",
+      "total_result": "over",
+      "source_url": "https://www.boydsbets.com/nfl-odds/"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-SF-NYG",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "SF",
+      "spread": -7.5,
+      "total": 47.5,
+      "ats_winner": "SF",
+      "total_result": "over",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-CIN-CLE",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "CIN",
+      "spread": -7,
+      "total": 39.5,
+      "ats_winner": "CLE",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-DET-ATL",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "DET",
+      "spread": -6.5,
+      "total": 53.5,
+      "ats_winner": "DET",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-GB-NO",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "GB",
+      "spread": -6,
+      "total": 43.5,
+      "ats_winner": "GB",
+      "total_result": "over",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-JAX-CHI",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "CHI",
+      "spread": -3,
+      "total": 42.5,
+      "ats_winner": "CHI",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-LAC-TB",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "TB",
+      "spread": -6,
+      "total": 41.5,
+      "ats_winner": "TB",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-WAS-TEN",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "WAS",
+      "spread": -3.5,
+      "total": 42.5,
+      "ats_winner": "TEN",
+      "total_result": "over",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-MIA-DEN",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "DEN",
+      "spread": -17.5,
+      "total": 36.5,
+      "ats_winner": "DEN",
+      "total_result": "over",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-PHI-ARI",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "PHI",
+      "spread": -3.5,
+      "total": 38.5,
+      "ats_winner": "ARI",
+      "total_result": "over",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-BUF-NE",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "BUF",
+      "spread": -8.5,
+      "total": 44.5,
+      "ats_winner": "NE",
+      "total_result": "over",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-CAR-MIN",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "MIN",
+      "spread": -7,
+      "total": 44.5,
+      "ats_winner": "MIN",
+      "total_result": "over",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-HOU-PIT",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "HOU",
+      "spread": -2.5,
+      "total": 36.5,
+      "ats_winner": "PIT",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=1000"
+    },
+    {
+      "week": 13,
+      "game_id": "2026-W13-DAL-SEA",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "SEA",
+      "spread": -6.5,
+      "total": 51.5,
+      "ats_winner": "SEA",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873108"
+    },
+    {
+      "week": 14,
+      "game_id": "2026-W14-MIN-NE",
+      "line_type": "latest_verified_pregame_snapshot",
+      "favorite": "MIN",
+      "spread": -4.5,
+      "total": 39.5,
+      "ats_winner": "NE",
+      "total_result": "under",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14"
+    }
+  ],
+  "grading_unavailable": [
+    {
+      "week": 1,
+      "game_id": "2026-W01-NE-SEA",
+      "reason": "No source-explicit archived close or verified stored pregame market snapshot before kickoff; grading fields remain null."
+    },
+    {
+      "week": 1,
+      "game_id": "2026-W01-SF-LAR",
+      "reason": "No source-explicit archived close or verified stored pregame market snapshot before kickoff; grading fields remain null."
+    }
+  ],
+  "summary": {
+    "repaired_count": 34,
+    "source_explicit_closing_grades": 6,
+    "last_verified_grades": 28,
+    "remaining_final_games_without_complete_grading": 2,
+    "remaining_final_games_without_all_closing_fields": 1
+  },
+  "mia_buf_check": {
+    "game_id": "2026-W11-MIA-BUF",
+    "grading_favorite": "BUF",
+    "grading_spread": -16.5,
+    "ats_winner": "BUF",
+    "team_aggregates_rebuilt": true
+  },
+  "policy": "No absent close was invented. Source-explicit closes were used where available; otherwise the latest verified pregame snapshot supplies separate grading fields."
+}

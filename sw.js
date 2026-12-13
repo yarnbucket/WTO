@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v159-team-info-trends';
+const CACHE = 'wto-shell-v160-week14-sunday';
 
 const SHELL = [
   './',
@@ -33,9 +33,10 @@ const SHELL = [
   './wto-ex-week11-20261122.json',
   './wto-ex-week12-20261126.json',
   './wto-ex-week13-20261206.json',
+  './wto-ex-week14-20261213.json',
   './wto-division-read.js?v=58',
   './wto-slip-lib.js?v=117',
-  './wto-slip.js?v=131',
+  './wto-slip.js?v=132',
   './wto-slip.css?v=58'
 ];
 
