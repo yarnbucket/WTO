@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "75b28e17d059867c6fe1ad88083c3079680f3b275be9bd5bef391d8f323b5b17",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "4de67cc14a1774d304f69cd283b5351be3805f6ca1e174824192f32154fbc4a2",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-ATL-CLE",
+          "away": "ATL",
+          "home": "CLE",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-ATL-CLE-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "CLE",
+            "win_probability": 0.671,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "CLE",
+            "spread": -3,
+            "total": 36.5
+          }
+        }
+      ]
+    }
+  }
+}

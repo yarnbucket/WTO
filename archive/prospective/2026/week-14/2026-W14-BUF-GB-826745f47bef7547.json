@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "826745f47bef754763df552176e142ce4d429895e5324d494c36f081133489e1",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "30362044318c0a70a02c2e7aa1307931bdb8976c2d89a21b5fce427e000817e1",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-BUF-GB",
+          "away": "BUF",
+          "home": "GB",
+          "kickoff": "2026-12-13T20:20:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-BUF-GB-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "BUF",
+            "win_probability": 0.671,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "BUF",
+            "spread": -2.5,
+            "total": 50.5
+          }
+        }
+      ]
+    }
+  }
+}
