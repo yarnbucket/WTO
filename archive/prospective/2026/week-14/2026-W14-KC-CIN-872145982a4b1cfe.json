@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "872145982a4b1cfe51841b576d47968fab7b3ce79005146ce99ec0c234c00c71",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "0666f397ab1eb921a767b3ecfca4a4faa91ffba41e43e15453490aedd1610f99",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-KC-CIN",
+          "away": "KC",
+          "home": "CIN",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-KC-CIN-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "KC",
+            "win_probability": 0.536,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "KC",
+            "spread": -2.5,
+            "total": 48.5
+          }
+        }
+      ]
+    }
+  }
+}

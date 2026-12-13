@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "c63c2086e24def1678ff367a64e5a6eba7569108eb69c83ca39a40ba0560e902",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "4ea1af315a06f4a3340d0418a41eb12db09b65c0594c4e214a193123cb260b22",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-NYG-SEA",
+          "away": "NYG",
+          "home": "SEA",
+          "kickoff": "2026-12-13T16:25:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-NYG-SEA-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "SEA",
+            "win_probability": 0.731,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "SEA",
+            "spread": -9.5,
+            "total": 39.5
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "768aa019854f2ee2a1c7faac541358552b3c7b12e8d308c08dd348916213f49d",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "d024bea159e91fa7a8cebf75da6d01925d5bccf3806f6fa7415e2344d7dc7498",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-HOU-WAS",
+          "away": "HOU",
+          "home": "WAS",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-HOU-WAS-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "HOU",
+            "win_probability": 0.606,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "HOU",
+            "spread": -3,
+            "total": 45.5
+          }
+        }
+      ]
+    }
+  }
+}

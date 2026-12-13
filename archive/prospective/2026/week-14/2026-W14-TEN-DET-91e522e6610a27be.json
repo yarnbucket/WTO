@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "91e522e6610a27beeed9289740cde949759316849fb2a43fb91dd8310c29b74d",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "e81fbea1df23b91923da0b64dd931497fb06722a2bae6fe5deca16c34aae84ae",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-TEN-DET",
+          "away": "TEN",
+          "home": "DET",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-TEN-DET-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "DET",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "DET",
+            "spread": -9.5,
+            "total": 53.5
+          }
+        }
+      ]
+    }
+  }
+}

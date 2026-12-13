@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "8b4a9bedfe34f8236ad5829f2d982222975dcf0a1a476640bfbf88361e6b8050",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "beea7fe35c964ae9b65cb0fe9139c9dde492ca510ddd29c3909bbdfbf0b61acd",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-LAC-LV",
+          "away": "LAC",
+          "home": "LV",
+          "kickoff": "2026-12-13T16:05:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-LAC-LV-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "LV",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "LV",
+            "spread": -3,
+            "total": 43.5
+          }
+        }
+      ]
+    }
+  }
+}

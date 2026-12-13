@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "47f5d45d3095e97222fd0e8ad38ef2809bc2053c7142deccf213cdd2d22f1207",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "b216df7513d004feaaa649b7d26231b6ce005de0f7c5a8f2b59a6180b9b86d63",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-IND-PHI",
+          "away": "IND",
+          "home": "PHI",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-IND-PHI-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "PHI",
+            "win_probability": 0.606,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "PHI",
+            "spread": -2.5,
+            "total": 42.5
+          }
+        }
+      ]
+    }
+  }
+}

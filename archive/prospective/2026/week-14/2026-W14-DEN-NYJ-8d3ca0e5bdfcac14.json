@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "8d3ca0e5bdfcac147686054364f1ada3df18fe5d595e5cf289df6315a6ea6a36",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "cbe94a0a6626111b11b54ad76c917d1afa3cc27fba54a580815019ebd830ce9b",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-DEN-NYJ",
+          "away": "DEN",
+          "home": "NYJ",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-DEN-NYJ-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "DEN",
+            "win_probability": 0.702,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "DEN",
+            "spread": -3,
+            "total": 43.5
+          }
+        }
+      ]
+    }
+  }
+}

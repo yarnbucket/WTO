@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "f56db06af70d4eed0aea2c0bab12248a3631dc68594c428db1fc5d39466386ac",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "dd128e1f756d6d675f959cf3733d472f6137c79db3242f5cf499e6e660ddd5bd",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-TB-BAL",
+          "away": "TB",
+          "home": "BAL",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-TB-BAL-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "TB",
+            "win_probability": 0.606,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "BAL",
+            "spread": -2.5,
+            "total": 43.5
+          }
+        }
+      ]
+    }
+  }
+}

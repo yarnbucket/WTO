@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "0a0951ecd57e0cbdd8a35a4b4dfc03e0fc060413719b55add2a6299e3e609cdc",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "a8d3238f4375c3cf0d693e9e04e704ecef08fea2cea9a4fc99a1bd97b03a95c6",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-LAR-SF",
+          "away": "LAR",
+          "home": "SF",
+          "kickoff": "2026-12-13T16:25:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-LAR-SF-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "SF",
+            "win_probability": 0.671,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "SF",
+            "spread": -5.5,
+            "total": 46.5
+          }
+        }
+      ]
+    }
+  }
+}

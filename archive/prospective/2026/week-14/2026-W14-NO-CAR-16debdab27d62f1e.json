@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "16debdab27d62f1e05992e2efddc5a60f6a17baf5f88109096e9d1680e7205b9",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "d816be24c39433724136edf2ec68f8bdf817859ae94b39062303d0324f82528c",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-13T11:18:54.150Z",
+      "model_version": "empirical-errors-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-NO-CAR",
+          "away": "NO",
+          "home": "CAR",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "projection_generated_at": "2026-12-13T11:10:00.000000+00:00",
+          "projection_revision_id": "2026-W14-NO-CAR-sunday-baseline-20261213T111000Z",
+          "market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "projection": {
+            "winner": "CAR",
+            "win_probability": 0.671,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "CAR",
+            "spread": -5.5,
+            "total": 45.5
+          }
+        }
+      ]
+    }
+  }
+}
