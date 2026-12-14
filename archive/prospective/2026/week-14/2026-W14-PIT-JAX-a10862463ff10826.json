@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "a10862463ff108263e36dbee81deb8db59325889da654c121e755affd157f355",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "1767951e09a5b642dc3ceedb9c72b195d45f341086c63ce6c809b544d27beddb",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 14,
+      "captured_at": "2026-12-14T19:46:12.206Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W14-PIT-JAX",
+          "away": "PIT",
+          "home": "JAX",
+          "kickoff": "2026-12-14T20:15:00-05:00",
+          "projection_generated_at": "2026-12-14T19:45:46.387Z",
+          "projection_revision_id": "2026-W14-PIT-JAX-baseline-recovery-2026-12-14T19:45:46.387Z",
+          "market_as_of": "2026-12-14T19:45:30.000Z",
+          "projection": {
+            "winner": "JAX",
+            "win_probability": 0.731,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "JAX",
+            "spread": -6,
+            "total": 37.5
+          }
+        }
+      ]
+    }
+  }
+}
