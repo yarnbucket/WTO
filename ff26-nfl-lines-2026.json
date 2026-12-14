@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-13T11:10:00.000000+00:00",
+  "updated_at": "2026-12-14T19:46:42Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -70525,9 +70525,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "ATL",
           "home": "CLE",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 13,
+          "home_score": 27,
           "market_favorite": "CLE",
           "market_spread": -3.0,
           "market_total": 36.5,
@@ -70538,10 +70538,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "CLE",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 40,
           "market_snapshots": [
             {
               "favorite": "CLE",
@@ -70765,7 +70765,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873110",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873110"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "ATL_first_downs": 17,
+              "ATL_net_yards": 271,
+              "ATL_net_passing_yards": 240,
+              "ATL_net_rushing_yards": 31,
+              "ATL_turnovers": 0,
+              "ATL_time_of_possession": "18:02",
+              "ATL_penalties": 9,
+              "ATL_penalty_yards": 41,
+              "CLE_first_downs": 27,
+              "CLE_net_yards": 401,
+              "CLE_net_passing_yards": 226,
+              "CLE_net_rushing_yards": 175,
+              "CLE_turnovers": 1,
+              "CLE_time_of_possession": "41:58",
+              "CLE_penalties": 7,
+              "CLE_penalty_yards": 55
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-CHI-MIA",
@@ -70774,9 +70817,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "CHI",
           "home": "MIA",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 29,
+          "home_score": 23,
           "market_favorite": "CHI",
           "market_spread": -16.5,
           "market_total": 39.5,
@@ -70787,10 +70830,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "CHI",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 52,
           "market_snapshots": [
             {
               "favorite": "CHI",
@@ -71014,7 +71057,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873111",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873111"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "CHI_first_downs": 18,
+              "CHI_net_yards": 327,
+              "CHI_net_passing_yards": 210,
+              "CHI_net_rushing_yards": 117,
+              "CHI_turnovers": 1,
+              "CHI_time_of_possession": "26:26",
+              "CHI_penalties": 5,
+              "CHI_penalty_yards": 35,
+              "MIA_first_downs": 24,
+              "MIA_net_yards": 405,
+              "MIA_net_passing_yards": 308,
+              "MIA_net_rushing_yards": 97,
+              "MIA_turnovers": 0,
+              "MIA_time_of_possession": "33:34",
+              "MIA_penalties": 8,
+              "MIA_penalty_yards": 66
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-DEN-NYJ",
@@ -71023,9 +71109,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "DEN",
           "home": "NYJ",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 24,
+          "home_score": 22,
           "market_favorite": "DEN",
           "market_spread": -3.0,
           "market_total": 43.5,
@@ -71036,10 +71122,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "DEN",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 46,
           "market_snapshots": [
             {
               "favorite": "DEN",
@@ -71263,7 +71349,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873112",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873112"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "DEN_first_downs": 22,
+              "DEN_net_yards": 355,
+              "DEN_net_passing_yards": 295,
+              "DEN_net_rushing_yards": 60,
+              "DEN_turnovers": 1,
+              "DEN_time_of_possession": "28:29",
+              "DEN_penalties": 5,
+              "DEN_penalty_yards": 91,
+              "NYJ_first_downs": 18,
+              "NYJ_net_yards": 299,
+              "NYJ_net_passing_yards": 170,
+              "NYJ_net_rushing_yards": 129,
+              "NYJ_turnovers": 0,
+              "NYJ_time_of_possession": "31:31",
+              "NYJ_penalties": 5,
+              "NYJ_penalty_yards": 56
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-HOU-WAS",
@@ -71272,9 +71401,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "HOU",
           "home": "WAS",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 19,
+          "home_score": 22,
           "market_favorite": "HOU",
           "market_spread": -3.0,
           "market_total": 45.5,
@@ -71285,10 +71414,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "WAS",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 41,
           "market_snapshots": [
             {
               "favorite": "HOU",
@@ -71512,7 +71641,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873113",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873113"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "HOU_first_downs": 21,
+              "HOU_net_yards": 333,
+              "HOU_net_passing_yards": 253,
+              "HOU_net_rushing_yards": 80,
+              "HOU_turnovers": 1,
+              "HOU_time_of_possession": "37:06",
+              "HOU_penalties": 7,
+              "HOU_penalty_yards": 35,
+              "WAS_first_downs": 17,
+              "WAS_net_yards": 317,
+              "WAS_net_passing_yards": 65,
+              "WAS_net_rushing_yards": 252,
+              "WAS_turnovers": 0,
+              "WAS_time_of_possession": "30:22",
+              "WAS_penalties": 6,
+              "WAS_penalty_yards": 48
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-IND-PHI",
@@ -71521,9 +71693,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "IND",
           "home": "PHI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 27,
+          "home_score": 0,
           "market_favorite": "PHI",
           "market_spread": -2.5,
           "market_total": 42.5,
@@ -71534,10 +71706,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "IND",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 27,
           "market_snapshots": [
             {
               "favorite": "PHI",
@@ -71761,7 +71933,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873114",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873114"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "IND_first_downs": 25,
+              "IND_net_yards": 387,
+              "IND_net_passing_yards": 197,
+              "IND_net_rushing_yards": 190,
+              "IND_turnovers": 1,
+              "IND_time_of_possession": "40:47",
+              "IND_penalties": 5,
+              "IND_penalty_yards": 40,
+              "PHI_first_downs": 9,
+              "PHI_net_yards": 168,
+              "PHI_net_passing_yards": 92,
+              "PHI_net_rushing_yards": 76,
+              "PHI_turnovers": 2,
+              "PHI_time_of_possession": "19:13",
+              "PHI_penalties": 3,
+              "PHI_penalty_yards": 30
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-NO-CAR",
@@ -71770,9 +71985,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "NO",
           "home": "CAR",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 35,
+          "home_score": 52,
           "market_favorite": "CAR",
           "market_spread": -5.5,
           "market_total": 45.5,
@@ -71783,10 +71998,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "CAR",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 87,
           "market_snapshots": [
             {
               "favorite": "CAR",
@@ -72010,7 +72225,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873115",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873115"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "NO_first_downs": 19,
+              "NO_net_yards": 358,
+              "NO_net_passing_yards": 310,
+              "NO_net_rushing_yards": 48,
+              "NO_turnovers": 2,
+              "NO_time_of_possession": "24:26",
+              "NO_penalties": 3,
+              "NO_penalty_yards": 25,
+              "CAR_first_downs": 29,
+              "CAR_net_yards": 499,
+              "CAR_net_passing_yards": 293,
+              "CAR_net_rushing_yards": 206,
+              "CAR_turnovers": 0,
+              "CAR_time_of_possession": "35:34",
+              "CAR_penalties": 7,
+              "CAR_penalty_yards": 45
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-TB-BAL",
@@ -72019,9 +72277,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "TB",
           "home": "BAL",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 33,
+          "home_score": 32,
           "market_favorite": "BAL",
           "market_spread": -2.5,
           "market_total": 43.5,
@@ -72032,10 +72290,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "TB",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 65,
           "market_snapshots": [
             {
               "favorite": "BAL",
@@ -72259,7 +72517,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873116",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873116"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "TB_first_downs": 23,
+              "TB_net_yards": 340,
+              "TB_net_passing_yards": 268,
+              "TB_net_rushing_yards": 72,
+              "TB_turnovers": 1,
+              "TB_time_of_possession": "35:07",
+              "TB_penalties": 7,
+              "TB_penalty_yards": 50,
+              "BAL_first_downs": 19,
+              "BAL_net_yards": 407,
+              "BAL_net_passing_yards": 298,
+              "BAL_net_rushing_yards": 109,
+              "BAL_turnovers": 3,
+              "BAL_time_of_possession": "24:53",
+              "BAL_penalties": 5,
+              "BAL_penalty_yards": 46
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-TEN-DET",
@@ -72268,9 +72569,9 @@
           "schedule_detail": "Sun, December 13th at 1:00 PM EST",
           "away": "TEN",
           "home": "DET",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 24,
+          "home_score": 31,
           "market_favorite": "DET",
           "market_spread": -9.5,
           "market_total": 53.5,
@@ -72281,10 +72582,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "DET",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 55,
           "market_snapshots": [
             {
               "favorite": "DET",
@@ -72508,7 +72809,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873117",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873117"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "TEN_first_downs": 22,
+              "TEN_net_yards": 323,
+              "TEN_net_passing_yards": 227,
+              "TEN_net_rushing_yards": 96,
+              "TEN_turnovers": 0,
+              "TEN_time_of_possession": "28:54",
+              "TEN_penalties": 4,
+              "TEN_penalty_yards": 39,
+              "DET_first_downs": 26,
+              "DET_net_yards": 388,
+              "DET_net_passing_yards": 287,
+              "DET_net_rushing_yards": 101,
+              "DET_turnovers": 0,
+              "DET_time_of_possession": "31:06",
+              "DET_penalties": 4,
+              "DET_penalty_yards": 33
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-LAC-LV",
@@ -72517,9 +72861,9 @@
           "schedule_detail": "Sun, December 13th at 4:05 PM EST",
           "away": "LAC",
           "home": "LV",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 41,
+          "home_score": 18,
           "market_favorite": "LV",
           "market_spread": -3.0,
           "market_total": 43.5,
@@ -72530,10 +72874,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "LAC",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 59,
           "market_snapshots": [
             {
               "favorite": "LV",
@@ -72757,7 +73101,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873118",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873118"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "LAC_first_downs": 20,
+              "LAC_net_yards": 368,
+              "LAC_net_passing_yards": 259,
+              "LAC_net_rushing_yards": 109,
+              "LAC_turnovers": 1,
+              "LAC_time_of_possession": "27:35",
+              "LAC_penalties": 8,
+              "LAC_penalty_yards": 50,
+              "LV_first_downs": 25,
+              "LV_net_yards": 400,
+              "LV_net_passing_yards": 267,
+              "LV_net_rushing_yards": 133,
+              "LV_turnovers": 0,
+              "LV_time_of_possession": "32:25",
+              "LV_penalties": 6,
+              "LV_penalty_yards": 40
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-KC-CIN",
@@ -72766,9 +73153,9 @@
           "schedule_detail": "Sun, December 13th at 4:25 PM EST",
           "away": "KC",
           "home": "CIN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 20,
+          "home_score": 30,
           "market_favorite": "KC",
           "market_spread": -2.5,
           "market_total": 48.5,
@@ -72779,10 +73166,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "CIN",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 50,
           "market_snapshots": [
             {
               "favorite": "KC",
@@ -73005,7 +73392,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873119",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873119"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "KC_first_downs": 19,
+              "KC_net_yards": 319,
+              "KC_net_passing_yards": 234,
+              "KC_net_rushing_yards": 85,
+              "KC_turnovers": 3,
+              "KC_time_of_possession": "25:28",
+              "KC_penalties": 14,
+              "KC_penalty_yards": 129,
+              "CIN_first_downs": 27,
+              "CIN_net_yards": 330,
+              "CIN_net_passing_yards": 200,
+              "CIN_net_rushing_yards": 130,
+              "CIN_turnovers": 1,
+              "CIN_time_of_possession": "34:32",
+              "CIN_penalties": 8,
+              "CIN_penalty_yards": 75
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-LAR-SF",
@@ -73014,9 +73444,9 @@
           "schedule_detail": "Sun, December 13th at 4:25 PM EST",
           "away": "LAR",
           "home": "SF",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 12,
+          "home_score": 27,
           "market_favorite": "SF",
           "market_spread": -5.5,
           "market_total": 46.5,
@@ -73027,10 +73457,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "SF",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 39,
           "market_snapshots": [
             {
               "favorite": "SF",
@@ -73254,7 +73684,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873120",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873120"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "LAR_first_downs": 21,
+              "LAR_net_yards": 323,
+              "LAR_net_passing_yards": 199,
+              "LAR_net_rushing_yards": 124,
+              "LAR_turnovers": 2,
+              "LAR_time_of_possession": "27:32",
+              "LAR_penalties": 4,
+              "LAR_penalty_yards": 30,
+              "SF_first_downs": 20,
+              "SF_net_yards": 362,
+              "SF_net_passing_yards": 209,
+              "SF_net_rushing_yards": 153,
+              "SF_turnovers": 0,
+              "SF_time_of_possession": "32:28",
+              "SF_penalties": 6,
+              "SF_penalty_yards": 45
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-NYG-SEA",
@@ -73263,9 +73736,9 @@
           "schedule_detail": "Sun, December 13th at 4:25 PM EST",
           "away": "NYG",
           "home": "SEA",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 38,
           "market_favorite": "SEA",
           "market_spread": -9.5,
           "market_total": 39.5,
@@ -73276,10 +73749,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "SEA",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 48,
           "market_snapshots": [
             {
               "favorite": "SEA",
@@ -73503,7 +73976,50 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873121",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873121"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "NYG_first_downs": 18,
+              "NYG_net_yards": 219,
+              "NYG_net_passing_yards": 119,
+              "NYG_net_rushing_yards": 100,
+              "NYG_turnovers": 2,
+              "NYG_time_of_possession": "32:54",
+              "NYG_penalties": 8,
+              "NYG_penalty_yards": 36,
+              "SEA_first_downs": 17,
+              "SEA_net_yards": 358,
+              "SEA_net_passing_yards": 222,
+              "SEA_net_rushing_yards": 136,
+              "SEA_turnovers": 0,
+              "SEA_time_of_possession": "27:06",
+              "SEA_penalties": 10,
+              "SEA_penalty_yards": 93
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-BUF-GB",
@@ -73512,9 +74028,9 @@
           "schedule_detail": "Sun, December 13th at 8:20 PM EST",
           "away": "BUF",
           "home": "GB",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 40,
+          "home_score": 37,
           "market_favorite": "BUF",
           "market_spread": -2.5,
           "market_total": 50.5,
@@ -73525,10 +74041,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "BUF",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 77,
           "market_snapshots": [
             {
               "favorite": "BUF",
@@ -73752,7 +74268,52 @@
               },
               "selection_reason": "Latest verified DraftKings full-game pregame quote; teams, kickoff, signs and prices validated. Earlier observations preserved."
             }
-          ]
+          ],
+          "verified_at": "2026-12-14T19:46:42Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+              "verified_at": "2026-12-14T19:46:42Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873122",
+              "verified_at": "2026-12-14T19:46:42Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN",
+              "NFL gamebook"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873122",
+              "https://static.clubs.nfl.com/image/upload/packers/hnib49vz2vwmbfdwir4l#page=4"
+            ],
+            "verified_at": "2026-12-14T19:46:42Z",
+            "available_metrics": {
+              "BUF_first_downs": 27,
+              "BUF_net_yards": 395,
+              "BUF_net_passing_yards": 256,
+              "BUF_net_rushing_yards": 139,
+              "BUF_turnovers": 2,
+              "BUF_time_of_possession": "27:58",
+              "BUF_penalties": 7,
+              "BUF_penalty_yards": 50,
+              "GB_first_downs": 26,
+              "GB_net_yards": 420,
+              "GB_net_passing_yards": 282,
+              "GB_net_rushing_yards": 138,
+              "GB_turnovers": 0,
+              "GB_time_of_possession": "32:02",
+              "GB_penalties": 8,
+              "GB_penalty_yards": 59
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         },
         {
           "game_id": "2026-W14-PIT-JAX",
