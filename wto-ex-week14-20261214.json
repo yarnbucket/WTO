@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 14,
+  "label": "WTO EX Week 14 Monday pregame baseline",
+  "model_version": "wto-points-recovered-baseline-v1",
+  "generated_at": "2026-12-14T19:45:46.387Z",
+  "through_week": 13,
+  "method": "Unchanged WTO points model and recovered Week 12 baseline probability, using 193 completed games through Week 13. Markets and availability are reference observations only.",
+  "source_snapshot": "ff26-nfl-lines-2026.json",
+  "provenance": {
+    "ledger_commit": "57d55c621a8e76571648db868e0cc226500ff47c",
+    "ledger_blob": "9805f3637cf9075b4a3b1a483727fcea97edc225",
+    "generator_commit": "6fa866bd64df3c97e2058c41c73f4f440e7dc289",
+    "generator_blob": "e6d1e938e3f16c0cf9f4555db799a7be60996710",
+    "probability_blob": "810afc2c540d0eca7a6d18da955ed5c6fd3a5103",
+    "points_model_blob": "426eb12c12b36806e56deccddb124ddba3e947fb",
+    "schedule": "https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14",
+    "availability_source": "https://www.nfl.com/injuries/league/2026/reg14",
+    "espn_event_id": "401873123"
+  },
+  "limitations": [
+    "Independent baseline only; no injury or weather point adjustment.",
+    "Reference lines were retrieved before kickoff and are not native quote timestamps or closing lines."
+  ],
+  "games": [
+    {
+      "game_id": "2026-W14-PIT-JAX",
+      "away": "PIT",
+      "home": "JAX",
+      "kickoff": "2026-12-14T20:15:00-05:00",
+      "projection_generated_at": "2026-12-14T19:45:46.387Z",
+      "projection_revision_id": "2026-W14-PIT-JAX-baseline-recovery-2026-12-14T19:45:46.387Z",
+      "projection": {
+        "away_score": 16,
+        "home_score": 23,
+        "projected_total": 39,
+        "projected_margin": 7,
+        "winner": "JAX",
+        "winner_side": "HOME",
+        "win_probability": 0.731,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 16.198245838789877,
+        "home": 23.467934483478523
+      },
+      "market": {
+        "favorite": "JAX",
+        "spread": -6,
+        "total": 37.5,
+        "away_spread": 6,
+        "home_spread": -6,
+        "away_moneyline": 229,
+        "home_moneyline": -279,
+        "away_spread_price": -107,
+        "home_spread_price": -112,
+        "over_price": -114,
+        "under_price": -106
+      },
+      "market_as_of": "2026-12-14T19:45:30.000Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    }
+  ]
+}
