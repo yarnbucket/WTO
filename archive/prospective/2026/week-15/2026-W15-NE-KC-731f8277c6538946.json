@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "731f8277c653894649eea93a65e93c2afa71feb1fe125672a3e3b9c0c9c89bfc",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "e11c1149c67fda0f8ee98259a8f81d91ccbdcad2dd644192a17ca8595f32bdfd",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-NE-KC",
+          "away": "NE",
+          "home": "KC",
+          "kickoff": "2026-12-21T20:15:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-NE-KC-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "KC",
+            "win_probability": 0.731,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "KC",
+            "spread": -10.5,
+            "total": 38.5
+          }
+        }
+      ]
+    }
+  }
+}

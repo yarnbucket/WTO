@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "00575152c3191e63cbecec166fbda55ece8f4e23b10cea0af535fda9c2e1daf0",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "86b368723e0fea108551b853f5446012115a70a9caa336bad3e07dcd37359879",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-DAL-LAR",
+          "away": "DAL",
+          "home": "LAR",
+          "kickoff": "2026-12-20T16:25:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-DAL-LAR-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "LAR",
+            "win_probability": 0.702,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "LAR",
+            "spread": -3.5,
+            "total": 51.5
+          }
+        }
+      ]
+    }
+  }
+}

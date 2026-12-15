@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "be32e5991647dfb0216edbedacb028c55ae558ff3fe7622d5a56df2a453d4785",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "b7f9a729d5010ec19c8fdd80171e07a42e3c37170df250db776f2494025c4842",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-ATL-WAS",
+          "away": "ATL",
+          "home": "WAS",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-ATL-WAS-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "WAS",
+            "win_probability": 0.671,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "WAS",
+            "spread": -5.5,
+            "total": 41.5
+          }
+        }
+      ]
+    }
+  }
+}

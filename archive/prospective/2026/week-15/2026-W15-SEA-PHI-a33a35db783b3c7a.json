@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "a33a35db783b3c7a3319212fefaecc99689211d5ba74fffbe9527eef53a50650",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "fd11fe0a23c6912472ba7794319b934e4aebca2d5333210d3ca7d5ad0d98b1b7",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-SEA-PHI",
+          "away": "SEA",
+          "home": "PHI",
+          "kickoff": "2026-12-19T17:00:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-SEA-PHI-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "SEA",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "SEA",
+            "spread": -11.5,
+            "total": 39.5
+          }
+        }
+      ]
+    }
+  }
+}
