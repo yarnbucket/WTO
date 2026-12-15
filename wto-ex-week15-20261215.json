@@ -1,0 +1,601 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 15,
+  "generated_at": "2026-12-15T19:46:50.284Z",
+  "through_week": 14,
+  "model_version": "wto-points-recovered-baseline-v1",
+  "label": "WTO Week 15 original independent baseline",
+  "method": "Approved opponent-adjusted points and baseline win probability; verified prior-week finals only.",
+  "source_snapshot": "ff26-nfl-lines-2026.json",
+  "provenance": {
+    "ledger_commit": "87ea4a3dbdebf9d1fff2d40e46ed22a3cc846005",
+    "ledger_blob": "b0162be74aba0266d95ab0162407ddfcff7822e2",
+    "generator_commit": "6fa866bd64df3c97e2058c41c73f4f440e7dc289",
+    "generator_blob": "e6d1e938e3f16c0cf9f4555db799a7be60996710",
+    "probability_blob": "810afc2c540d0eca7a6d18da955ed5c6fd3a5103",
+    "points_model_blob": "426eb12c12b36806e56deccddb124ddba3e947fb",
+    "schedule": "https://www.nfl.com/schedules/2026/by-week/week-15",
+    "training_final_count": 208
+  },
+  "limitations": [
+    "Independent baseline only; no injury or weather point adjustment.",
+    "Reference lines were retrieved before kickoff and are not native quote timestamps or closing lines."
+  ],
+  "games": [
+    {
+      "game_id": "2026-W15-SF-LAC",
+      "away": "SF",
+      "home": "LAC",
+      "kickoff": "2026-12-17T20:15:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-SF-LAC-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 32,
+        "home_score": 17,
+        "projected_total": 49,
+        "projected_margin": 15,
+        "winner": "SF",
+        "winner_side": "AWAY",
+        "win_probability": 0.75,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 31.722321428571433,
+        "home": 16.564079670329672
+      },
+      "market": {
+        "favorite": "SF",
+        "spread": -10.5,
+        "total": 50.5,
+        "away_spread": -10.5,
+        "home_spread": 10.5,
+        "away_moneyline": -690,
+        "home_moneyline": 496,
+        "away_spread_price": -114,
+        "home_spread_price": -106,
+        "over_price": -109,
+        "under_price": -110
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-SEA-PHI",
+      "away": "SEA",
+      "home": "PHI",
+      "kickoff": "2026-12-19T17:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-SEA-PHI-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 25,
+        "home_score": 13,
+        "projected_total": 38,
+        "projected_margin": 12,
+        "winner": "SEA",
+        "winner_side": "AWAY",
+        "win_probability": 0.75,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 25.295581501831506,
+        "home": 12.978914835164833
+      },
+      "market": {
+        "favorite": "SEA",
+        "spread": -11.5,
+        "total": 39.5,
+        "away_spread": -11.5,
+        "home_spread": 11.5,
+        "away_moneyline": -650,
+        "home_moneyline": 477,
+        "away_spread_price": -108,
+        "home_spread_price": -111,
+        "over_price": -106,
+        "under_price": -113
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-CHI-BUF",
+      "away": "CHI",
+      "home": "BUF",
+      "kickoff": "2026-12-19T20:20:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-CHI-BUF-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 25,
+        "home_score": 28,
+        "projected_total": 53,
+        "projected_margin": 3,
+        "winner": "BUF",
+        "winner_side": "HOME",
+        "win_probability": 0.606,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 25.478182234432236,
+        "home": 28.036607142857147
+      },
+      "market": {
+        "favorite": "BUF",
+        "spread": -2.5,
+        "total": 56.5,
+        "away_spread": 2.5,
+        "home_spread": -2.5,
+        "away_moneyline": 126,
+        "home_moneyline": -149,
+        "away_spread_price": -101,
+        "home_spread_price": -118,
+        "over_price": -112,
+        "under_price": -107
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-ATL-WAS",
+      "away": "ATL",
+      "home": "WAS",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-ATL-WAS-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 19,
+        "home_score": 24,
+        "projected_total": 43,
+        "projected_margin": 5,
+        "winner": "WAS",
+        "winner_side": "HOME",
+        "win_probability": 0.671,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 19.158035714285717,
+        "home": 24.179281135531134
+      },
+      "market": {
+        "favorite": "WAS",
+        "spread": -5.5,
+        "total": 41.5,
+        "away_spread": 5.5,
+        "home_spread": -5.5,
+        "away_moneyline": 200,
+        "home_moneyline": -241,
+        "away_spread_price": -111,
+        "home_spread_price": -108,
+        "over_price": -107,
+        "under_price": -112
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-BAL-PIT",
+      "away": "BAL",
+      "home": "PIT",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-BAL-PIT-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 18,
+        "home_score": 25,
+        "projected_total": 43,
+        "projected_margin": 7,
+        "winner": "PIT",
+        "winner_side": "HOME",
+        "win_probability": 0.731,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 17.867925824175824,
+        "home": 25.003273809523808
+      },
+      "market": {
+        "favorite": "PIT",
+        "spread": -2.5,
+        "total": 38.5,
+        "away_spread": 2.5,
+        "home_spread": -2.5,
+        "away_moneyline": 117,
+        "home_moneyline": -138,
+        "away_spread_price": -104,
+        "home_spread_price": -115,
+        "over_price": -116,
+        "under_price": -103
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-CIN-CAR",
+      "away": "CIN",
+      "home": "CAR",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-CIN-CAR-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 31,
+        "home_score": 27,
+        "projected_total": 58,
+        "projected_margin": 4,
+        "winner": "CIN",
+        "winner_side": "AWAY",
+        "win_probability": 0.639,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 30.548145604395607,
+        "home": 26.693566849816854
+      },
+      "market": {
+        "favorite": "CIN",
+        "spread": -3.5,
+        "total": 55.5,
+        "away_spread": -3.5,
+        "home_spread": 3.5,
+        "away_moneyline": -204,
+        "home_moneyline": 171,
+        "away_spread_price": -113,
+        "home_spread_price": -106,
+        "over_price": -112,
+        "under_price": -107
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-IND-TEN",
+      "away": "IND",
+      "home": "TEN",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-IND-TEN-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 25,
+        "home_score": 24,
+        "projected_total": 49,
+        "projected_margin": 1,
+        "winner": "IND",
+        "winner_side": "AWAY",
+        "win_probability": 0.536,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 25.18184523809524,
+        "home": 24.048511904761906
+      },
+      "market": {
+        "favorite": "TEN",
+        "spread": -1.5,
+        "total": 48.5,
+        "away_spread": 1.5,
+        "home_spread": -1.5,
+        "away_moneyline": -106,
+        "home_moneyline": -111,
+        "away_spread_price": -124,
+        "home_spread_price": 103,
+        "over_price": -104,
+        "under_price": -116
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-JAX-HOU",
+      "away": "JAX",
+      "home": "HOU",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-JAX-HOU-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 25,
+        "home_score": 19,
+        "projected_total": 44,
+        "projected_margin": 6,
+        "winner": "JAX",
+        "winner_side": "AWAY",
+        "win_probability": 0.702,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 24.864262820512824,
+        "home": 19.467376373626376
+      },
+      "market": {
+        "favorite": "HOU",
+        "spread": -3.5,
+        "total": 42.5,
+        "away_spread": 3.5,
+        "home_spread": -3.5,
+        "away_moneyline": 152,
+        "home_moneyline": -182,
+        "away_spread_price": -120,
+        "home_spread_price": 100,
+        "over_price": -114,
+        "under_price": -105
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-MIA-GB",
+      "away": "MIA",
+      "home": "GB",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-MIA-GB-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 16,
+        "home_score": 27,
+        "projected_total": 43,
+        "projected_margin": 11,
+        "winner": "GB",
+        "winner_side": "HOME",
+        "win_probability": 0.75,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 16.22708333333333,
+        "home": 26.993933150183153
+      },
+      "market": {
+        "favorite": "GB",
+        "spread": -13.5,
+        "total": 42.5,
+        "away_spread": 13.5,
+        "home_spread": -13.5,
+        "away_moneyline": 660,
+        "home_moneyline": -1000,
+        "away_spread_price": -110,
+        "home_spread_price": -109,
+        "over_price": -111,
+        "under_price": -108
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-NO-TB",
+      "away": "NO",
+      "home": "TB",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-NO-TB-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 20,
+        "home_score": 27,
+        "projected_total": 47,
+        "projected_margin": 7,
+        "winner": "TB",
+        "winner_side": "HOME",
+        "win_probability": 0.731,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 19.774519230769233,
+        "home": 27.26957417582418
+      },
+      "market": {
+        "favorite": "TB",
+        "spread": -6.5,
+        "total": 42.5,
+        "away_spread": 6.5,
+        "home_spread": -6.5,
+        "away_moneyline": 248,
+        "home_moneyline": -305,
+        "away_spread_price": -104,
+        "home_spread_price": -115,
+        "over_price": -114,
+        "under_price": -105
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-NYJ-ARI",
+      "away": "NYJ",
+      "home": "ARI",
+      "kickoff": "2026-12-20T16:05:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-NYJ-ARI-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 25,
+        "home_score": 22,
+        "projected_total": 47,
+        "projected_margin": 3,
+        "winner": "NYJ",
+        "winner_side": "AWAY",
+        "win_probability": 0.606,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 25.492651098901103,
+        "home": 22.07287087912088
+      },
+      "market": {
+        "favorite": "NYJ",
+        "spread": -3.5,
+        "total": 43.5,
+        "away_spread": -3.5,
+        "home_spread": 3.5,
+        "away_moneyline": -186,
+        "home_moneyline": 156,
+        "away_spread_price": -103,
+        "home_spread_price": -117,
+        "over_price": -110,
+        "under_price": -109
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-DAL-LAR",
+      "away": "DAL",
+      "home": "LAR",
+      "kickoff": "2026-12-20T16:25:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-DAL-LAR-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 24,
+        "home_score": 30,
+        "projected_total": 54,
+        "projected_margin": 6,
+        "winner": "LAR",
+        "winner_side": "HOME",
+        "win_probability": 0.702,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 23.586973443223446,
+        "home": 29.530380036630042
+      },
+      "market": {
+        "favorite": "LAR",
+        "spread": -3.5,
+        "total": 51.5,
+        "away_spread": 3.5,
+        "home_spread": -3.5,
+        "away_moneyline": 167,
+        "home_moneyline": -200,
+        "away_spread_price": -110,
+        "home_spread_price": -109,
+        "over_price": -112,
+        "under_price": -107
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-DEN-LV",
+      "away": "DEN",
+      "home": "LV",
+      "kickoff": "2026-12-20T16:25:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-DEN-LV-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 29,
+        "home_score": 23,
+        "projected_total": 52,
+        "projected_margin": 6,
+        "winner": "DEN",
+        "winner_side": "AWAY",
+        "win_probability": 0.702,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 29.17342032967033,
+        "home": 22.843566849816856
+      },
+      "market": {
+        "favorite": "DEN",
+        "spread": -6.5,
+        "total": 44.5,
+        "away_spread": -6.5,
+        "home_spread": 6.5,
+        "away_moneyline": -303,
+        "home_moneyline": 246,
+        "away_spread_price": -110,
+        "home_spread_price": -109,
+        "over_price": -116,
+        "under_price": -104
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    },
+    {
+      "game_id": "2026-W15-NE-KC",
+      "away": "NE",
+      "home": "KC",
+      "kickoff": "2026-12-21T20:15:00-05:00",
+      "projection_generated_at": "2026-12-15T19:46:50.284Z",
+      "projection_revision_id": "2026-W15-NE-KC-baseline-recovery-2026-12-15T19:46:50.284Z",
+      "projection": {
+        "away_score": 17,
+        "home_score": 24,
+        "projected_total": 41,
+        "projected_margin": 7,
+        "winner": "KC",
+        "winner_side": "HOME",
+        "win_probability": 0.731,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "model_version": "wto-points-recovered-baseline-v1",
+      "raw_scores": {
+        "away": 16.92616758241758,
+        "home": 23.57140567765568
+      },
+      "market": {
+        "favorite": "KC",
+        "spread": -10.5,
+        "total": 38.5,
+        "away_spread": 10.5,
+        "home_spread": -10.5,
+        "away_moneyline": 443,
+        "home_moneyline": -594,
+        "away_spread_price": -109,
+        "home_spread_price": -110,
+        "over_price": -112,
+        "under_price": -107
+      },
+      "market_as_of": "2026-12-15T19:46:46.038Z",
+      "market_provider": "DraftKings via ESPN",
+      "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "market_timestamp_type": "retrieval",
+      "provider_timestamp": null
+    }
+  ]
+}
