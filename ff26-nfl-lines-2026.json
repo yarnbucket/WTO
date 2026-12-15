@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-14T19:46:42Z",
+  "updated_at": "2026-12-15T19:45:46.580Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -74322,9 +74322,9 @@
           "schedule_detail": "Mon, December 14th at 8:15 PM EST",
           "away": "PIT",
           "home": "JAX",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 9,
+          "home_score": 27,
           "market_favorite": "JAX",
           "market_spread": -6.5,
           "market_total": 38.5,
@@ -74335,10 +74335,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
+          "straight_up_winner": "JAX",
           "ats_winner": null,
           "total_result": null,
-          "combined_points": null,
+          "combined_points": 36,
           "market_snapshots": [
             {
               "favorite": "JAX",
@@ -74502,7 +74502,52 @@
           "home_moneyline": -299,
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-10T17:03:45.636440+00:00",
-          "price_timestamp": "2026-12-10T17:03:45.636440+00:00"
+          "price_timestamp": "2026-12-10T17:03:45.636440+00:00",
+          "verified_at": "2026-12-15T19:45:46.580Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://static.www.nfl.com/image/upload/v1797323065/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+              "verified_at": "2026-12-15T19:45:46.580Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873123",
+              "verified_at": "2026-12-15T19:45:46.580Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://static.www.nfl.com/image/upload/v1797323065/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873123"
+            ],
+            "verified_at": "2026-12-15T19:45:46.580Z",
+            "available_metrics": {
+              "PIT_first_downs": 9,
+              "PIT_net_yards": 270,
+              "PIT_net_passing_yards": 214,
+              "PIT_net_rushing_yards": 56,
+              "PIT_turnovers": 1,
+              "PIT_time_of_possession": "26:03",
+              "PIT_penalties": 7,
+              "PIT_penalty_yards": 62,
+              "JAX_first_downs": 20,
+              "JAX_net_yards": 303,
+              "JAX_net_passing_yards": 175,
+              "JAX_net_rushing_yards": 128,
+              "JAX_turnovers": 2,
+              "JAX_time_of_possession": "33:57",
+              "JAX_penalties": 4,
+              "JAX_penalty_yards": 20
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          }
         }
       ]
     },
