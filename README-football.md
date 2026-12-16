@@ -71,3 +71,9 @@ Individual Team Info now includes the same four percentages and records, plus NF
 ### December 10 closing-source reconciliation
 
 193 completed games passed a full arithmetic and unique-game check. Seven disputed games were compared with timestamped multi-book closing archives; five had their selected matched closing pair revised. Provider-specific historical observations and pregame grading fields remain intact. TeamRankings and ParlayLab aggregate comparisons are recorded in the December 10 audit checkpoint; differences remain where sources disagree or have not been individually reverified. Consensus points carry no single sportsbook price. Historical source review is not yet complete.
+
+### December 15 grading integrity and recovery
+
+All 15 completed Week 14 games now contribute to team trends. Fourteen previously missing ATS/total grades were recovered from stored, attributable, full-game pre-kickoff snapshots; they are **Last Verified**, not confirmed closing lines. The historical closing-source audit remains in progress. INFO and Team Info show completed games and separate ATS and O/U graded coverage; incomplete samples are explicitly labeled.
+
+Before each results publication, stage the updated season ledger, run `node scripts/wto-team-betting-integrity.mjs --repair` to recover missing grades and rebuild the 32-team tracker, review the diff, then run `node scripts/wto-team-betting-integrity.mjs` to validate both files. If a complete attributable pre-kickoff snapshot or recorded closing pair is unavailable, or a grade conflicts with the selected pair, stop and investigate rather than inventing a line or silently treating the game as a miss. The read-only GitHub workflow also runs on relevant changes. Forecast archives and personal picks are not modified.
