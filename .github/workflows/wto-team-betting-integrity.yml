@@ -1,0 +1,37 @@
+name: WTO team betting grading integrity
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'ff26-nfl-lines-2026.json'
+      - 'wto-team-betting-2026.json'
+      - 'index.html'
+      - 'sw.js'
+      - 'scripts/wto-team-betting-integrity.mjs'
+      - 'tests/wto-team-betting-integrity.test.mjs'
+      - 'tests/wto-info-team-trends.test.mjs'
+      - '.github/workflows/wto-team-betting-integrity.yml'
+  push:
+    paths:
+      - 'ff26-nfl-lines-2026.json'
+      - 'wto-team-betting-2026.json'
+      - 'index.html'
+      - 'sw.js'
+      - 'scripts/wto-team-betting-integrity.mjs'
+      - 'tests/wto-team-betting-integrity.test.mjs'
+      - 'tests/wto-info-team-trends.test.mjs'
+      - '.github/workflows/wto-team-betting-integrity.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate ledger grades and all team records
+        run: node scripts/wto-team-betting-integrity.mjs
+      - name: Regression checks for trends and caching
+        run: node --test tests/wto-team-betting-integrity.test.mjs tests/wto-info-team-trends.test.mjs tests/sec-004c-cache.test.cjs

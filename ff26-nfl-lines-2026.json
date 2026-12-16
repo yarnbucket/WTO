@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-15T19:45:46.580Z",
+  "updated_at": "2026-12-16T00:34:25.026Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -70529,7 +70529,7 @@
           "away_score": 13,
           "home_score": 27,
           "market_favorite": "CLE",
-          "market_spread": -3.0,
+          "market_spread": -3,
           "market_total": 36.5,
           "away_spread_price": -101,
           "home_spread_price": -119,
@@ -70539,8 +70539,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "CLE",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "CLE",
+          "total_result": "over",
           "combined_points": 40,
           "market_snapshots": [
             {
@@ -70571,10 +70571,10 @@
             },
             {
               "favorite": "CLE",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 35.5,
-              "away_spread": 3.0,
-              "home_spread": -3.0,
+              "away_spread": 3,
+              "home_spread": -3,
               "provider": "DraftKings",
               "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14",
               "captured_at": "2026-12-10T17:03:45.636440+00:00",
@@ -70594,10 +70594,10 @@
             },
             {
               "favorite": "CLE",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 36.5,
-              "away_spread": 3.0,
-              "home_spread": -3.0,
+              "away_spread": 3,
+              "home_spread": -3,
               "away_spread_price": -101,
               "home_spread_price": -119,
               "over_price": -104,
@@ -70738,10 +70738,10 @@
               "checked_at": "2026-12-13T11:04:51.784875+00:00",
               "selected_quote": {
                 "favorite": "CLE",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 36.5,
-                "away_spread": 3.0,
-                "home_spread": -3.0,
+                "away_spread": 3,
+                "home_spread": -3,
                 "away_spread_price": -101,
                 "home_spread_price": -119,
                 "over_price": -104,
@@ -70808,7 +70808,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "CLE",
+          "grading_spread": -3,
+          "grading_total": 36.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-CHI-MIA",
@@ -70831,8 +70839,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "CHI",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "MIA",
+          "total_result": "over",
           "combined_points": 52,
           "market_snapshots": [
             {
@@ -71100,7 +71108,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "CHI",
+          "grading_spread": -16.5,
+          "grading_total": 39.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-DEN-NYJ",
@@ -71113,7 +71129,7 @@
           "away_score": 24,
           "home_score": 22,
           "market_favorite": "DEN",
-          "market_spread": -3.0,
+          "market_spread": -3,
           "market_total": 43.5,
           "away_spread_price": -110,
           "home_spread_price": -109,
@@ -71123,8 +71139,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "DEN",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "NYJ",
+          "total_result": "over",
           "combined_points": 46,
           "market_snapshots": [
             {
@@ -71155,10 +71171,10 @@
             },
             {
               "favorite": "DEN",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 42.5,
-              "away_spread": -3.0,
-              "home_spread": 3.0,
+              "away_spread": -3,
+              "home_spread": 3,
               "provider": "DraftKings",
               "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14",
               "captured_at": "2026-12-10T17:03:45.636440+00:00",
@@ -71178,10 +71194,10 @@
             },
             {
               "favorite": "DEN",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 43.5,
-              "away_spread": -3.0,
-              "home_spread": 3.0,
+              "away_spread": -3,
+              "home_spread": 3,
               "away_spread_price": -110,
               "home_spread_price": -109,
               "over_price": 100,
@@ -71322,10 +71338,10 @@
               "checked_at": "2026-12-13T11:04:51.784875+00:00",
               "selected_quote": {
                 "favorite": "DEN",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 43.5,
-                "away_spread": -3.0,
-                "home_spread": 3.0,
+                "away_spread": -3,
+                "home_spread": 3,
                 "away_spread_price": -110,
                 "home_spread_price": -109,
                 "over_price": 100,
@@ -71392,7 +71408,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "DEN",
+          "grading_spread": -3,
+          "grading_total": 43.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-HOU-WAS",
@@ -71405,7 +71429,7 @@
           "away_score": 19,
           "home_score": 22,
           "market_favorite": "HOU",
-          "market_spread": -3.0,
+          "market_spread": -3,
           "market_total": 45.5,
           "away_spread_price": -112,
           "home_spread_price": -107,
@@ -71415,8 +71439,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "WAS",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "WAS",
+          "total_result": "under",
           "combined_points": 41,
           "market_snapshots": [
             {
@@ -71447,10 +71471,10 @@
             },
             {
               "favorite": "HOU",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 44.5,
-              "away_spread": -3.0,
-              "home_spread": 3.0,
+              "away_spread": -3,
+              "home_spread": 3,
               "provider": "DraftKings",
               "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14",
               "captured_at": "2026-12-10T17:03:45.636440+00:00",
@@ -71470,10 +71494,10 @@
             },
             {
               "favorite": "HOU",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 45.5,
-              "away_spread": -3.0,
-              "home_spread": 3.0,
+              "away_spread": -3,
+              "home_spread": 3,
               "away_spread_price": -112,
               "home_spread_price": -107,
               "over_price": -104,
@@ -71614,10 +71638,10 @@
               "checked_at": "2026-12-13T11:04:51.784875+00:00",
               "selected_quote": {
                 "favorite": "HOU",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 45.5,
-                "away_spread": -3.0,
-                "home_spread": 3.0,
+                "away_spread": -3,
+                "home_spread": 3,
                 "away_spread_price": -112,
                 "home_spread_price": -107,
                 "over_price": -104,
@@ -71684,7 +71708,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "HOU",
+          "grading_spread": -3,
+          "grading_total": 45.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-IND-PHI",
@@ -71707,8 +71739,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "IND",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "IND",
+          "total_result": "under",
           "combined_points": 27,
           "market_snapshots": [
             {
@@ -71739,10 +71771,10 @@
             },
             {
               "favorite": "PHI",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 42.5,
-              "away_spread": 3.0,
-              "home_spread": -3.0,
+              "away_spread": 3,
+              "home_spread": -3,
               "provider": "DraftKings",
               "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14",
               "captured_at": "2026-12-10T17:03:45.636440+00:00",
@@ -71976,7 +72008,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "PHI",
+          "grading_spread": -2.5,
+          "grading_total": 42.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-NO-CAR",
@@ -71999,8 +72039,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "CAR",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "CAR",
+          "total_result": "over",
           "combined_points": 87,
           "market_snapshots": [
             {
@@ -72268,7 +72308,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "CAR",
+          "grading_spread": -5.5,
+          "grading_total": 45.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-TB-BAL",
@@ -72291,8 +72339,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "TB",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "TB",
+          "total_result": "over",
           "combined_points": 65,
           "market_snapshots": [
             {
@@ -72560,7 +72608,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "BAL",
+          "grading_spread": -2.5,
+          "grading_total": 43.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-TEN-DET",
@@ -72583,8 +72639,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "DET",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "TEN",
+          "total_result": "over",
           "combined_points": 55,
           "market_snapshots": [
             {
@@ -72852,7 +72908,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "DET",
+          "grading_spread": -9.5,
+          "grading_total": 53.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-LAC-LV",
@@ -72865,7 +72929,7 @@
           "away_score": 41,
           "home_score": 18,
           "market_favorite": "LV",
-          "market_spread": -3.0,
+          "market_spread": -3,
           "market_total": 43.5,
           "away_spread_price": -111,
           "home_spread_price": -108,
@@ -72875,8 +72939,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "LAC",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "LAC",
+          "total_result": "over",
           "combined_points": 59,
           "market_snapshots": [
             {
@@ -72930,10 +72994,10 @@
             },
             {
               "favorite": "LV",
-              "favorite_spread": -3.0,
+              "favorite_spread": -3,
               "total": 43.5,
-              "away_spread": 3.0,
-              "home_spread": -3.0,
+              "away_spread": 3,
+              "home_spread": -3,
               "away_spread_price": -111,
               "home_spread_price": -108,
               "over_price": -104,
@@ -73074,10 +73138,10 @@
               "checked_at": "2026-12-13T11:04:51.784875+00:00",
               "selected_quote": {
                 "favorite": "LV",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 43.5,
-                "away_spread": 3.0,
-                "home_spread": -3.0,
+                "away_spread": 3,
+                "home_spread": -3,
                 "away_spread_price": -111,
                 "home_spread_price": -108,
                 "over_price": -104,
@@ -73144,7 +73208,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "LV",
+          "grading_spread": -3,
+          "grading_total": 43.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-KC-CIN",
@@ -73167,8 +73239,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "CIN",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "CIN",
+          "total_result": "over",
           "combined_points": 50,
           "market_snapshots": [
             {
@@ -73435,7 +73507,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "KC",
+          "grading_spread": -2.5,
+          "grading_total": 48.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-LAR-SF",
@@ -73458,8 +73538,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "SF",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "SF",
+          "total_result": "under",
           "combined_points": 39,
           "market_snapshots": [
             {
@@ -73727,7 +73807,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "SF",
+          "grading_spread": -5.5,
+          "grading_total": 46.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-NYG-SEA",
@@ -73750,8 +73838,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "SEA",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "SEA",
+          "total_result": "over",
           "combined_points": 48,
           "market_snapshots": [
             {
@@ -74019,7 +74107,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "SEA",
+          "grading_spread": -9.5,
+          "grading_total": 39.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-BUF-GB",
@@ -74042,8 +74138,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "BUF",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "BUF",
+          "total_result": "over",
           "combined_points": 77,
           "market_snapshots": [
             {
@@ -74313,7 +74409,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "BUF",
+          "grading_spread": -2.5,
+          "grading_total": 50.5,
+          "grading_provider": "DraftKings via ESPN",
+          "grading_market_as_of": "2026-12-13T11:04:51.784875+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=1000"
         },
         {
           "game_id": "2026-W14-PIT-JAX",
@@ -74336,8 +74440,8 @@
           "closing_spread": null,
           "closing_total": null,
           "straight_up_winner": "JAX",
-          "ats_winner": null,
-          "total_result": null,
+          "ats_winner": "JAX",
+          "total_result": "under",
           "combined_points": 36,
           "market_snapshots": [
             {
@@ -74547,7 +74651,15 @@
             "unavailable_fields": [
               "player_stats"
             ]
-          }
+          },
+          "grading_favorite": "JAX",
+          "grading_spread": -6.5,
+          "grading_total": 38.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-10T17:03:45.636440+00:00",
+          "grading_verified_at": "2026-12-16T00:34:25.026Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14"
         }
       ]
     },

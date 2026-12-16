@@ -18,3 +18,26 @@ assert.ok(teamStart>=0&&teamEnd>teamStart);vm.runInNewContext(html.slice(teamSta
 const breakdown=(games,team,week,mode)=>c.teamTrendBreakdown(games,['A','B','C'],team,week,mode,g=>g.ats,g=>g.ou);
 test('team percentages and NFL positions agree with full league ranking',()=>{const r=rank(fixture,['A','B','C'],2,'through'),b=breakdown(fixture,'A',2,'through');for(const row of b.rows){const entry=r.allRankings[row.key].find(x=>x.team==='A');assert.equal(row.pct,entry?.pct??null);assert.equal(row.position,entry?r.allRankings[row.key].indexOf(entry)+1:null);}});
 test('team view reports push-only and future-week samples as unavailable',()=>{const b=breakdown(fixture,'A',2,'week');assert.equal(b.rows.find(x=>x.key==='ats').pct,0);assert.equal(b.rows.find(x=>x.key==='ats').p,1);assert.ok(breakdown(fixture,'A',3,'week').rows.every(x=>x.pct===null&&x.position===null));const p=breakdown([fixture[1]],'A',2,'week');assert.equal(p.rows.find(x=>x.key==='ats').p,1);assert.equal(p.rows.find(x=>x.key==='ats').pct,null);});
+
+test('team trends expose missing grade coverage rather than implying a complete sample',()=>{
+ const b=breakdown([...fixture,{...fixture[0],id:'ungraded',week:2,ats:null,ou:null}], 'A',2,'through');
+ assert.equal(b.completedGames,4);
+ assert.equal(b.rows.find(x=>x.key==='ats').w+b.rows.find(x=>x.key==='ats').l+b.rows.find(x=>x.key==='ats').p,3);
+ assert.equal(b.missingAts,1);
+ assert.equal(b.missingTotal,1);
+});
+test('team trend market role uses a matched pair, and pickem is not favorite or underdog',()=>{
+ const a=html.indexOf('function teamSeasonRecord('),b=html.indexOf('function recordText(',a);
+ const ctx={data:{1:[{...fixture[0],closingFavorite:'A',favorite:'B',spread:-3},{...fixture[1],favorite:'A',spread:0,closingFavorite:'A'}]},resolvedAts:g=>g.ats,resolvedTotalResult:g=>g.ou};
+ vm.runInNewContext(html.slice(a,b),ctx);
+ const r=ctx.teamSeasonRecord('A');
+ assert.equal(r.dog.w,1);assert.equal(r.fav.w,0);assert.equal(r.dog.p+r.fav.p,0);
+});
+test('season view never mixes a partial closing line with a different grading snapshot',()=>{
+ const ui={};ui.globalThis=ui;vm.runInNewContext(fs.readFileSync(new URL('../wto-ui-lib.js',import.meta.url),'utf8'),ui);
+ const a=html.indexOf('function seasonMarketPair('),b=html.indexOf('async function loadJson(',a);
+ assert.ok(a>=0&&b>a);
+ vm.runInNewContext(html.slice(a,b),ui);
+ const market=ui.seasonMarketPair({status:'final',away:'A',home:'B',closing_favorite:'B',closing_spread:null,closing_total:42,grading_favorite:'A',grading_spread:-3,grading_total:45});
+ assert.deepEqual({...market},{favorite:'A',spread:-3,total:45});
+});
