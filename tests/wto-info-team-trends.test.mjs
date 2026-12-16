@@ -43,31 +43,32 @@ test('season view never mixes a partial closing line with a different grading sn
 });
 
 test('selecting a header week refreshes the open team panel and its weekly grades',()=>{
- const teamSelect={value:'1'},period={value:'season'},panel={dataset:{team:'A',week:'1'},innerHTML:''},back={textContent:''};
+ const teamSelect={value:'1'},period={value:'season'},panel={dataset:{team:'A',week:'1'},innerHTML:''},snapshot={innerHTML:''},back={textContent:''};
  const ctx={current:1,userSelectedWeek:false,summarySeasonMode:true,selectedGameId:'old',
   detailView:{dataset:{team:'A'},classList:{contains:()=>true},querySelector:s=>s==='.team-week-select'?teamSelect:s==='.back-btn'?back:null,querySelectorAll:()=>[]},
-  document:{getElementById:id=>id==='teamTrendPeriod'?period:id==='teamTrendBreakdown'?panel:null,querySelectorAll:()=>[]},
+  document:{getElementById:id=>id==='teamTrendPeriod'?period:id==='teamTrendBreakdown'?panel:id==='teamSnapshotStats'?snapshot:null,querySelectorAll:()=>[]},
   render(){ctx.renderedWeek=ctx.current},focusTrackerSelection(){throw Error('hidden matchup list was focused')},
   renderTeamWeek(team,week){ctx.detailView.dataset.teamWeek=String(week)},
-  teamTrendBreakdownHtml(team,week,mode){return team+':'+week+':'+mode},
+  teamTrendBreakdownHtml(team,week,mode){return team+':'+week+':'+mode},teamSnapshotHtml(team,week,mode){return team+':'+week+':'+mode},
   teamDivisionStandingsHtml:()=>'',syncTrackerWeekChips:()=>{}
  };
  const fn=(a,b)=>html.slice(html.indexOf(a),html.indexOf(b,html.indexOf(a)));
  vm.runInNewContext(fn('function choose(','let returnScroll='),ctx);
  vm.runInNewContext(fn('function changeTeamWeek(','function teamScheduleRows('),ctx);
- vm.runInNewContext(fn('function refreshTeamTrendBreakdown(','function openTeamInfo('),ctx);
+ vm.runInNewContext(fn('function refreshTeamTrendBreakdown(','function teamSnapshotHtml('),ctx);
  ctx.choose(2);
  assert.equal(ctx.current,2);assert.equal(ctx.renderedWeek,2);assert.equal(teamSelect.value,'2');
  assert.equal(ctx.detailView.dataset.teamWeek,'2');assert.equal(panel.dataset.week,'2');
- assert.equal(period.value,'week');assert.equal(panel.innerHTML,'A:2:week');
- period.value='through';ctx.changeTeamWeek('A','3');
+ assert.equal(period.value,'through');assert.equal(panel.innerHTML,'A:2:through');assert.equal(snapshot.innerHTML,'A:2:through');
+ period.value='week';ctx.refreshTeamTrendBreakdown();assert.equal(snapshot.innerHTML,'A:2:week');ctx.changeTeamWeek('A','3');
  assert.equal(ctx.current,3);assert.equal(ctx.renderedWeek,3);assert.equal(teamSelect.value,'3');
- assert.equal(panel.innerHTML,'A:3:through');
+ assert.equal(panel.innerHTML,'A:3:through');assert.equal(snapshot.innerHTML,'A:3:through');assert.equal(period.value,'through');
 });
 
 test('opening a team on a specific week can render that weekly betting period immediately',()=>{
  const ctx={esc:v=>String(v),teamTrendBreakdownHtml:(t,w,m)=>t+':'+w+':'+m};
  vm.runInNewContext(html.slice(html.indexOf('function teamTrendSectionHtml('),html.indexOf('function refreshTeamTrendBreakdown(')),ctx);
+ const cumulative=ctx.teamTrendSectionHtml('A',7);assert.match(cumulative,/value="through" selected/);assert.match(cumulative,/A:7:through/);
  const weekly=ctx.teamTrendSectionHtml('A',7,'week');
  assert.match(weekly,/value="week" selected/);assert.match(weekly,/A:7:week/);
  const season=ctx.teamTrendSectionHtml('A',7,'season');
@@ -78,7 +79,7 @@ test('changing a week while scope INFO is open refreshes the selected ranking pe
  const scopePeriod={value:'season'};
  const ctx={current:1,userSelectedWeek:false,summarySeasonMode:true,selectedGameId:'old',detailView:{classList:{contains:()=>true},dataset:{scope:'LEAGUE'}},document:{getElementById:()=>scopePeriod},render(){ctx.renderedWeek=ctx.current},focusTrackerSelection(){throw Error('hidden matchup list was focused')},renderScopeInfo(scope,mode){ctx.scopeView=[scope,ctx.current,mode]}};
  vm.runInNewContext(html.slice(html.indexOf('function choose('),html.indexOf('let returnScroll=')),ctx);
- ctx.choose(14);assert.equal(ctx.renderedWeek,14);assert.deepEqual(ctx.scopeView,['LEAGUE',14,'week']);
+ ctx.choose(14);assert.equal(ctx.renderedWeek,14);assert.deepEqual(ctx.scopeView,['LEAGUE',14,'through']);
  scopePeriod.value='through';ctx.choose(7);assert.deepEqual(ctx.scopeView,['LEAGUE',7,'through']);
 });
 
@@ -90,4 +91,16 @@ test('scope INFO period dropdown matches its rendered weekly, cumulative, or sea
   assert.match(result,new RegExp('value="'+mode+'" selected'));
   assert.match(result,new RegExp('LEAGUE:'+mode));
  }
+});
+
+test('snapshot records exclude later weeks, respect bye weeks and use the same explicit periods as rankings',()=>{
+ const a=html.indexOf('function teamSeasonRecord('),b=html.indexOf('function recordText(',a);
+ const ctx={data:{1:[fixture[0]],2:[fixture[1],fixture[2]],3:[fixture[3]]},resolvedAts:g=>g.ats,resolvedTotalResult:g=>g.ou};
+ vm.runInNewContext(html.slice(a,b),ctx);
+ const r=ctx.teamSeasonRecord('A',1,'through');
+ assert.equal(r.finals,1);assert.equal(r.su.w,1);assert.equal(r.su.l,0);assert.equal(r.pf,21);
+ assert.equal(r.ats.w,1);assert.equal(r.dog.w,1);assert.equal(r.totals.o,1);
+ const through=ctx.teamSeasonRecord('A',3,'through');assert.equal(through.finals,3);assert.equal(through.pf,44);assert.equal(through.ats.p,1);
+ const week=ctx.teamSeasonRecord('A',2,'week');assert.equal(week.finals,2);assert.equal(week.pf,23);
+ const season=ctx.teamSeasonRecord('A',1,'season');assert.equal(season.finals,3);
 });

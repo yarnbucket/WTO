@@ -838,7 +838,7 @@ function summaryScopeTeams(scope){
 }
 function summaryScopeLabel(scope){return SUMMARY_SCOPE_LABELS[scope]||TEAM[scope]?.[0]?.toUpperCase()||'LEAGUE'}
 function summarySetScope(scope){summaryScopeMode=scope==='LEAGUE'||TEAM[scope]||isSummaryGroupScope(scope)?scope:'LEAGUE';renderExecutive()}
-function summaryOpenTeamInfo(){cancelWtoChristmasReturn();stopStadiumGlow();render();summaryScreen.classList.add('app-hidden');trackerScreen.classList.remove('app-hidden');if(TEAM[summaryScopeMode])openTeamInfo(summaryScopeMode,current,summarySeasonMode?'season':'week');else openScopeInfo(summaryScopeMode);detailView.dataset.returnSummary='true'}
+function summaryOpenTeamInfo(){cancelWtoChristmasReturn();stopStadiumGlow();render();summaryScreen.classList.add('app-hidden');trackerScreen.classList.remove('app-hidden');if(TEAM[summaryScopeMode])openTeamInfo(summaryScopeMode,current);else openScopeInfo(summaryScopeMode);detailView.dataset.returnSummary='true'}
 function teamLeagueTotals(games,scope='LEAGUE'){
   const finals=games.filter(g=>g.status==='final');
   const totalResult=g=>resolvedTotalResult(g),atsResult=g=>resolvedAts(g);
@@ -914,7 +914,7 @@ function scopeTeamTrendTables(scope,mode){
  const categories=[['over','OVERS'],['under','UNDERS'],['ats','ATS COVER'],['dog','UNDERDOGS ATS']];
  return '<p class="conference-player-through">'+esc(period)+' · '+r.finals+' completed matchups in scope · ATS '+(r.finals-r.missingAts)+'/'+r.finals+' graded · O/U '+(r.finals-r.missingTotal)+'/'+r.finals+' graded</p><p class="conference-player-through">'+(r.missingAts||r.missingTotal?'Incomplete betting grades · percentages reflect eligible games only. ':'')+'WTO recorded market grades · historical closing-source audit in progress.</p>'+categories.map(([key,label])=>'<div class="conference-player-group"><h3>'+label+' · TOP 5</h3>'+(r.rankings[key].length?'<table class="conference-player-table wto-trend-table"><thead><tr><th scope="col">#</th><th scope="col">Team</th><th scope="col">W–L–P</th><th scope="col">%</th></tr></thead><tbody>'+r.rankings[key].map((row,i)=>'<tr><td>'+(i+1)+'</td><th scope="row"><span class="wto-trend-team"><img src="'+esc(logo(row.team))+'" alt="" width="22" height="22" loading="lazy">'+esc(row.team)+'</span></th><td>'+row.w+'–'+row.l+'–'+row.p+'</td><td><strong>'+row.pct.toFixed(1)+'%</strong></td></tr>').join('')+'</tbody></table>':'<p class="top-player-pending">No eligible graded games yet.</p>')+'</div>').join('')+'<details class="conference-player-sources"><summary>How team trends are calculated</summary><p>W–L–P is hits, misses and pushes for each category. Percentages exclude pushes and use only completed games with valid grades. ATS includes all eligible spread results; underdogs ATS includes only games played as a non-pick’em underdog. Both teams receive the game’s total result. Exact percentages sort first, then larger sample sizes, then team abbreviation. Five rows maximum.</p><p>Source: WTO season data; existing closing or last-verified grading. Missing ATS: '+r.missingAts+' · missing total: '+r.missingTotal+' · missing favorite/spread role: '+r.missingRole+'. Small samples can be misleading. Results do not predict future performance.</p></details>';
 }
-function scopeTeamTrendsHtml(scope,mode=summarySeasonMode?'season':'week'){
+function scopeTeamTrendsHtml(scope,mode=summarySeasonMode?'season':'through'){
  const week=Number(current);
  return '<div class="detail-section"><h2>Top 5 Team Trends</h2><label class="conference-player-through" for="wtoTrendPeriod">Ranking period</label><select class="wto-trend-period" id="wtoTrendPeriod" onchange="refreshScopeTeamTrends(this.value)"><option value="season"'+(mode==='season'?' selected':'')+'>Season totals</option><option value="through"'+(mode==='through'?' selected':'')+'>Through Week '+week+'</option><option value="week"'+(mode==='week'?' selected':'')+'>Week '+week+' only</option></select><div id="wtoTrendTables" data-scope="'+esc(scope)+'">'+scopeTeamTrendTables(scope,mode)+'</div></div>';
 }
@@ -923,7 +923,7 @@ function refreshScopeTeamTrends(mode){
  const el=document.getElementById('wtoTrendTables');if(el)el.innerHTML=scopeTeamTrendTables(el.dataset.scope,mode);
 }
 function openScopeInfo(scope){returnScroll=scrollY;listView.classList.add('hidden');detailView.classList.add('active');delete detailView.dataset.gameId;delete detailView.dataset.team;detailView.dataset.scope=scope;history.pushState({scope},'',`#scope-${scope}`);scrollTo(0,0);renderScopeInfo(scope)}
-function renderScopeInfo(scope,mode=summarySeasonMode?'season':'week'){const result=playerScopeLeaders(scope,current);detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO SUMMARY</button></div><div class="detail-body"><div class="scope-info-hero"><span>INFO</span><h1>${esc(summaryScopeLabel(scope))}</h1><p>Verified leaders through Week ${result.week}</p></div>${scopeStandingsHtml(scope)}${divisionComparisonHtml(scope)}<div class="detail-section"><h2>Top Players</h2>${scopeTopPlayersHtml(scope,current)}</div>${scopeTeamTrendsHtml(scope,mode)}</div>`}
+function renderScopeInfo(scope,mode=summarySeasonMode?'season':'through'){const result=playerScopeLeaders(scope,current);detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO SUMMARY</button></div><div class="detail-body"><div class="scope-info-hero"><span>INFO</span><h1>${esc(summaryScopeLabel(scope))}</h1><p>Verified leaders through Week ${result.week}</p></div>${scopeStandingsHtml(scope)}${divisionComparisonHtml(scope)}<div class="detail-section"><h2>Top Players</h2>${scopeTopPlayersHtml(scope,current)}</div>${scopeTeamTrendsHtml(scope,mode)}</div>`}
 let firstExecutiveRender=true;
 function renderExecutive(fillDelay=0){
   summaryMeters.style.setProperty("--meter-fill-delay",(firstExecutiveRender?5:fillDelay)+"s");firstExecutiveRender=false;
@@ -968,7 +968,7 @@ addEventListener('beforeinstallprompt',event=>{event.preventDefault();deferredIn
 addEventListener('appinstalled',()=>{deferredInstallPrompt=null;installBtn.classList.remove('show')});
 async function installWto(){if(!deferredInstallPrompt)return null;const prompt=deferredInstallPrompt;deferredInstallPrompt=null;installBtn.classList.remove('show');await prompt.prompt();const choice=await prompt.userChoice;return choice?.outcome??null}
 
-const WTO_RELEASE='2026-12-15-v162';
+const WTO_RELEASE='2026-12-15-v163';
 let wtoUpdateReady=false;
 function wtoUpdateAlertsEnabled(){try{return localStorage.getItem('wto-update-alerts')!=='off'}catch(e){return true}}
 function syncWtoUpdateSettings(){const b=document.getElementById('updateAlertsSwitch');if(b){const on=wtoUpdateAlertsEnabled();b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))}const status=document.getElementById('settingsUpdateStatus');if(status)status.textContent=wtoUpdateReady?'A new version is ready. Tap Update Now.':''}
@@ -988,7 +988,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=162',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=163',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1343,7 +1343,7 @@ function choose(id){
  const week=Number(id),info=detailView.classList.contains('active')&&!detailView.dataset.gameId;
  if(info&&detailView.dataset.team){changeTeamWeek(detailView.dataset.team,week);return}
  userSelectedWeek=true;current=/^\d+$/.test(id)?Number(id):id;selectedGameId=null;
- if(info&&detailView.dataset.scope){const period=document.getElementById('wtoTrendPeriod')?.value;summarySeasonMode=false;render();renderScopeInfo(detailView.dataset.scope,period==='through'?'through':'week');return}
+ if(info&&detailView.dataset.scope){summarySeasonMode=false;render();renderScopeInfo(detailView.dataset.scope,'through');return}
  render();focusTrackerSelection()
 }
 let returnScroll=0;
@@ -1388,13 +1388,15 @@ async function toggleDetailAccordion(gameId,kind){
 function moreGameDataShell(g){return `<section class="more-data"><button class="more-data-toggle" aria-expanded="false" onclick="toggleMoreGameData('${g.id}')">MORE GAME DATA <span>＋</span></button><div class="more-data-panel"></div></section>`}
 async function toggleMoreGameData(id,retry=false){const g=findGame(id),wrap=detailView.querySelector('.more-data'),panel=wrap?.querySelector('.more-data-panel'),button=wrap?.querySelector('.more-data-toggle');if(!g||!panel||!button)return;if(panel.classList.contains('open')&&!retry){panel.classList.remove('open');button.setAttribute('aria-expanded','false');button.querySelector('span').textContent='＋';return}panel.classList.add('open');button.setAttribute('aria-expanded','true');button.querySelector('span').textContent='−';if(panel.dataset.loaded&&!retry)return;panel.innerHTML='<div class="detail-loading">Loading verified game data…</div>';await Promise.all([loadHistory(),advanced.futures?loadFutures():Promise.resolve()]);g.history=historicalMatchup(g.away,g.home);panel.innerHTML=`${lineMovementHtml(g)}${futuresHtml(g)}${historyHtml(g)}`;panel.dataset.loaded='true'}
 async function openGame(id){const g=findGame(id);if(!g)return;if(g.status!=='final'&&g.week>=5){current=g.week;selectedGameId=g.id;detailView.classList.remove('active');listView.classList.remove('hidden');render();focusTrackerSelection();return;}returnScroll=scrollY;listView.classList.add('hidden');detailView.classList.add('active');detailView.dataset.gameId=id;scrollTo(0,0);history.pushState({game:id},'',`#game-${id}`);const accordions=g.status==='final'?`<div class="detail-accordions">${detailAccordionHtml(g,'performers')}${detailAccordionHtml(g,'stats')}${detailAccordionHtml(g,'history')}</div>`:'';detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeGame()">&larr; BACK TO WEEK ${current}</button></div><div class="detail-body"><h1 class="detail-title">${g.status==='final'?'RECAP & STATS':'MATCHUP'}</h1><div class="detail-meta">${TEAM[g.away][0]} at ${TEAM[g.home][0]}</div>${detailScore(g)}${accordions}</div>`}
-function teamSeasonRecord(team){
-  const games=Object.values(data).flat().filter(g=>g.away===team||g.home===team);
+function teamSeasonRecord(team,week=18,mode='through'){
+  const games=Object.values(data).flat().filter(g=>{const gw=Number(g.week);return (g.away===team||g.home===team)&&Number.isInteger(gw)&&gw>=1&&gw<=18&&(mode==='week'?gw===Number(week):mode==='through'?gw<=Number(week):true)});
   const record={games,su:{w:0,l:0,t:0},ats:{w:0,l:0,p:0},fav:{w:0,l:0,p:0},dog:{w:0,l:0,p:0},totals:{o:0,u:0,p:0},pf:0,pa:0,finals:0};
-  for(const g of games.filter(x=>x.status==='final')){
-    record.finals++;const home=g.home===team,sc=home?g.homeScore:g.awayScore,opp=home?g.awayScore:g.homeScore;record.pf+=Number(sc)||0;record.pa+=Number(opp)||0;
+  const seen=new Set();
+  for(const g of games){
+    if(g.status!=='final'||g.awayScore==null||g.homeScore==null||!Number.isFinite(Number(g.awayScore))||!Number.isFinite(Number(g.homeScore))||seen.has(g.id))continue;
+    seen.add(g.id);record.finals++;const home=g.home===team,sc=home?g.homeScore:g.awayScore,opp=home?g.awayScore:g.homeScore;record.pf+=Number(sc)||0;record.pa+=Number(opp)||0;
     sc>opp?record.su.w++:sc<opp?record.su.l++:record.su.t++;
-    const ar=resolvedAts(g),key=ar==='PUSH'?'p':ar===team?'w':ar?'l':null,role=[g.away,g.home].includes(g.favorite)&&Number.isFinite(g.spread)&&g.spread<0?(g.favorite===team?'fav':'dog'):null;
+    const ar=resolvedAts(g),key=ar==='PUSH'?'p':ar===team?'w':[g.away,g.home].includes(ar)?'l':null,role=[g.away,g.home].includes(g.favorite)&&Number.isFinite(g.spread)&&g.spread<0?(g.favorite===team?'fav':'dog'):null;
     if(key){record.ats[key]++;if(role)record[role][key]++}
     const tr=resolvedTotalResult(g);tr==='over'?record.totals.o++:tr==='under'?record.totals.u++:tr==='push'?record.totals.p++:0;
   }
@@ -1522,7 +1524,7 @@ function changeTeamWeek(team,value){
  current=week;userSelectedWeek=true;summarySeasonMode=false;selectedGameId=null;render();
  const dropdown=detailView.querySelector('.team-week-select');if(dropdown)dropdown.value=String(week);
  const back=detailView.querySelector('.back-btn');if(back)back.textContent='← BACK TO WEEK '+week;
- const period=document.getElementById('teamTrendPeriod');if(period&&period.value==='season')period.value='week';
+ const period=document.getElementById('teamTrendPeriod');if(period)period.value='through';
  detailView.querySelectorAll('.team-schedule-row').forEach(row=>row.classList.toggle('current',Number(row.dataset.week)===week));
  const standings=detailView.querySelector('.team-division-standings');if(standings)standings.outerHTML=teamDivisionStandingsHtml(team,week);
  renderTeamWeek(team,week);refreshTeamTrendBreakdown(week)
@@ -1581,7 +1583,7 @@ function teamTrendBreakdownHtml(team,week,mode){
  const period=mode==='week'?'Week '+week+' only':mode==='through'?'Through Week '+week:'Season'+(r.latestWeek?' · through Week '+r.latestWeek:'');
  return '<p class="conference-player-through">'+esc(period)+' · '+r.completedGames+' completed games · ATS '+(r.completedGames-r.missingAts)+'/'+r.completedGames+' graded · O/U '+(r.completedGames-r.missingTotal)+'/'+r.completedGames+' graded</p>'+(r.missingAts||r.missingTotal?'<p class="conference-player-through">Incomplete betting grades · percentages reflect eligible games only.</p>':'')+'<div class="team-record-grid">'+r.rows.map(row=>'<div class="team-record-tile"><span>'+labels[row.key]+'</span><b>'+(row.pct===null?'—':row.pct.toFixed(1)+'%')+'</b><small>'+row.w+'–'+row.l+'–'+row.p+(row.position===null?' · No decisive games':' · NFL #'+row.position+' of '+row.eligible)+'</small></div>').join('')+'</div><small>Records show hits–misses–pushes. Pushes are excluded from percentages. NFL position uses the same tie-breaks as INFO leaders. No eligible results show —. Historical closing-source audit remains in progress.</small>';
 }
-function teamTrendSectionHtml(team,week,mode='week'){
+function teamTrendSectionHtml(team,week,mode='through'){
  return '<div class="detail-section"><h2>Team Betting Trends</h2><label for="teamTrendPeriod" class="conference-player-through">Ranking period</label><select class="wto-trend-period" id="teamTrendPeriod" onchange="refreshTeamTrendBreakdown()"><option value="season"'+(mode==='season'?' selected':'')+'>Season totals</option><option value="through"'+(mode==='through'?' selected':'')+'>Through selected week</option><option value="week"'+(mode==='week'?' selected':'')+'>Selected week only</option></select><div id="teamTrendBreakdown" data-team="'+esc(team)+'" data-week="'+Number(week)+'">'+teamTrendBreakdownHtml(team,Number(week),mode)+'</div></div>';
 }
 function refreshTeamTrendBreakdown(week){
@@ -1590,11 +1592,17 @@ function refreshTeamTrendBreakdown(week){
  if(Number.isInteger(week)&&week>=1&&week<=18)el.dataset.week=String(week);
  if(!['season','through','week'].includes(select.value))return;
  el.innerHTML=teamTrendBreakdownHtml(el.dataset.team,Number(el.dataset.week),select.value);
+ const snapshot=document.getElementById('teamSnapshotStats');if(snapshot)snapshot.innerHTML=teamSnapshotHtml(el.dataset.team,Number(el.dataset.week),select.value);
 }
-function openTeamInfo(team,week=current,mode='week'){
-  const meta=TEAM[team]||[team,'#24352A',team.toLowerCase()],r=teamSeasonRecord(team),available=WEEKS.map(w=>`<option value="${w.id}" ${String(w.id)===String(week)?'selected':''}>${w.title}</option>`).join('');
+function teamSnapshotHtml(team,week,mode='through'){
+ const r=teamSeasonRecord(team,week,mode),period=mode==='week'?'Week '+week+' only':mode==='season'?'Season totals':'Through Week '+week;
+ return '<p class="conference-player-through">'+esc(period)+' · '+r.finals+' completed '+(r.finals===1?'game':'games')+'</p>'+
+ `<div class="team-record-grid"><div class="team-record-tile"><span>Straight Up</span><b>${r.su.w}–${r.su.l}–${r.su.t}</b></div><div class="team-record-tile"><span>ATS</span><b>${recordText(r.ats)}</b></div><div class="team-record-tile"><span>Favorite ATS</span><b>${recordText(r.fav)}</b></div><div class="team-record-tile"><span>Underdog ATS</span><b>${recordText(r.dog)}</b></div><div class="team-record-tile"><span>Totals</span><b>${r.totals.o}O–${r.totals.u}U–${r.totals.p}P</b></div><div class="team-record-tile"><span>Avg. Score</span><b>${r.finals?(r.pf/r.finals).toFixed(1):'—'}</b></div></div>`;
+}
+function openTeamInfo(team,week=current,mode='through'){
+  const meta=TEAM[team]||[team,'#24352A',team.toLowerCase()],available=WEEKS.map(w=>`<option value="${w.id}" ${String(w.id)===String(week)?'selected':''}>${w.title}</option>`).join('');
   returnScroll=scrollY;listView.classList.add('hidden');detailView.classList.add('active');delete detailView.dataset.gameId;delete detailView.dataset.scope;detailView.dataset.team=team;history.pushState({team},'',`#team-${team}`);scrollTo(0,0);
-  detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO WEEK ${current}</button></div><div class="detail-body"><div class="team-info-hero"><img src="${logo(team)}" alt="${meta[0]} logo"><div class="team-info-copy"><span class="team-info-kicker">Team Info</span><div class="team-name-line"><h1><a class="team-roster-link" href="https://www.espn.com/nfl/team/roster/_/name/${({WAS:'wsh',LAR:'lar',LAC:'lac',LV:'lv'}[team]||team.toLowerCase())}" target="_blank" rel="noopener noreferrer" aria-label="${safeText(meta[0])} roster on ESPN">${meta[0]} <span aria-hidden="true">↗</span></a></h1></div></div><div class="team-info-meta">${teamDivisionStandingsHtml(team,week)}<div class="team-info-links">${teamEstablishedHtml(team)}<div class="team-mascot-name"><span>MASCOT</span>${teamMascotHtml(team,meta[0])}</div></div></div></div><div class="detail-section"><h2>Season Snapshot</h2><div class="team-record-grid"><div class="team-record-tile"><span>Straight Up</span><b>${r.su.w}–${r.su.l}–${r.su.t}</b></div><div class="team-record-tile"><span>ATS</span><b>${recordText(r.ats)}</b></div><div class="team-record-tile"><span>Favorite ATS</span><b>${recordText(r.fav)}</b></div><div class="team-record-tile"><span>Underdog ATS</span><b>${recordText(r.dog)}</b></div><div class="team-record-tile"><span>Totals</span><b>${r.totals.o}O–${r.totals.u}U–${r.totals.p}P</b></div><div class="team-record-tile"><span>Avg. Score</span><b>${r.finals?(r.pf/r.finals).toFixed(1):'—'}</b></div></div><select class="team-week-select" aria-label="Select team week" onchange="changeTeamWeek('${team}',this.value)">${available}</select></div>${teamTrendSectionHtml(team,Number(week),mode)}${teamScheduleHtml(team,Number(week))}${teamTriviaHtml(team)}<div class="team-week-content"></div></div>`;
+  detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO WEEK ${current}</button></div><div class="detail-body"><div class="team-info-hero"><img src="${logo(team)}" alt="${meta[0]} logo"><div class="team-info-copy"><span class="team-info-kicker">Team Info</span><div class="team-name-line"><h1><a class="team-roster-link" href="https://www.espn.com/nfl/team/roster/_/name/${({WAS:'wsh',LAR:'lar',LAC:'lac',LV:'lv'}[team]||team.toLowerCase())}" target="_blank" rel="noopener noreferrer" aria-label="${safeText(meta[0])} roster on ESPN">${meta[0]} <span aria-hidden="true">↗</span></a></h1></div></div><div class="team-info-meta">${teamDivisionStandingsHtml(team,week)}<div class="team-info-links">${teamEstablishedHtml(team)}<div class="team-mascot-name"><span>MASCOT</span>${teamMascotHtml(team,meta[0])}</div></div></div></div><div class="detail-section"><h2>Season Snapshot</h2><div id="teamSnapshotStats">${teamSnapshotHtml(team,Number(week),mode)}</div><select class="team-week-select" aria-label="Select team week" onchange="changeTeamWeek('${team}',this.value)">${available}</select></div>${teamTrendSectionHtml(team,Number(week),mode)}${teamScheduleHtml(team,Number(week))}${teamTriviaHtml(team)}<div class="team-week-content"></div></div>`;
   renderTeamWeek(team,Number(week));
 }
 function closeTeamInfo(fromPop=false){const returnSummary=detailView.dataset.returnSummary==='true';delete detailView.dataset.team;delete detailView.dataset.scope;delete detailView.dataset.returnSummary;detailView.classList.remove('active');listView.classList.remove('hidden');if(!fromPop&&location.hash.startsWith('#team-'))history.back();if(returnSummary){trackerScreen.classList.add('app-hidden');summaryScreen.classList.remove('app-hidden');renderExecutive();scheduleStadiumGlow();resumeWtoChristmasFlights()}requestAnimationFrame(()=>scrollTo(0,returnScroll))}
