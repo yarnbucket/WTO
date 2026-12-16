@@ -62,3 +62,37 @@ test('repair prefers a matched pregame snapshot and rejects later observations',
   const rejected=run('--repair');assert.notEqual(rejected.status,0);assert.match(rejected.stderr,/no complete attributable pre-kickoff market/);
   assert.equal(fs.readFileSync(lp,'utf8'),before);assert.equal(fs.readFileSync(tp,'utf8'),priorTracker);
 });
+
+test('each of 18 weeks and cumulative periods reconcile independently for all 32 teams',()=>{
+  const teams=Object.keys(tracker.teams),views=games.map(gameView),metrics=['ats','dog','over','under'];
+  const blank=()=>Object.fromEntries(metrics.map(k=>[k,[0,0,0]]));
+  for(let week=1;week<=18;week++)for(const mode of ['week','through']){
+    const eligible=games.filter(g=>mode==='week'?g.week===week:g.week<=week);
+    const expected=Object.fromEntries(teams.map(t=>[t,{games:0,records:blank()}]));
+    for(const g of eligible){
+      const close=g.closing_favorite!=null&&g.closing_spread!=null&&g.closing_total!=null;
+      const [fav,spread,total]=close?[g.closing_favorite,g.closing_spread,g.closing_total]:[g.grading_favorite,g.grading_spread,g.grading_total];
+      for(const [team,own,other] of [[g.away,g.away_score,g.home_score],[g.home,g.home_score,g.away_score]]){
+        const r=expected[team];r.games++;
+        const margin=own-other+(team===fav?spread:-spread);
+        const ats=margin>0?0:margin<0?1:2,points=own+other-total;
+        r.records.ats[ats]++;if(spread<0&&team!==fav)r.records.dog[ats]++;
+        r.records.over[points>0?0:points<0?1:2]++;r.records.under[points<0?0:points>0?1:2]++;
+      }
+    }
+    const actual=c.rankTeamTrends(views,teams,week,mode,g=>g.ats,g=>g.ou);
+    assert.equal(actual.finals,eligible.length,mode+' Week '+week);
+    assert.equal(actual.missingAts,0);assert.equal(actual.missingTotal,0);
+    for(const t of teams){
+      const expectedTeam=expected[t],actualTeam=actual.records.get(t);
+      assert.equal(actualTeam.finals,expectedTeam.games,t+' '+mode+' W'+week);
+      for(const k of metrics){
+        const r=actualTeam[k],rec=expectedTeam.records[k];
+        assert.deepEqual([r.w,r.l,r.p],rec,t+' '+mode+' W'+week+' '+k);
+        const rate=rec[0]+rec[1]?100*rec[0]/(rec[0]+rec[1]):null;
+        const ranked=actual.allRankings[k].find(x=>x.team===t);
+        assert.equal(ranked?.pct??null,rate,t+' '+mode+' W'+week+' '+k+' percentage');
+      }
+    }
+  }
+});

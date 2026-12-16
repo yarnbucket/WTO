@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v161-team-trends-integrity';
+const CACHE = 'wto-shell-v162-weekly-team-trends';
 
 const SHELL = [
   './',
