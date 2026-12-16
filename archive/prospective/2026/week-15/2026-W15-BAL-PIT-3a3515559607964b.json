@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "3a3515559607964b40864b2ce4d030260bb433bc7e54965d401293e9b0dc2c66",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "da3e88484ac515066f2b0d92849b9ca0bc5bfc368d040b327ee725a5adfc01a8",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-BAL-PIT",
+          "away": "BAL",
+          "home": "PIT",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-BAL-PIT-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "PIT",
+            "win_probability": 0.731,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "PIT",
+            "spread": -2.5,
+            "total": 38.5
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "c522b3c4b6749abaac79f04e90974d71464b277b235a6e4ae40454bd9dc171cb",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "360c06ce9f9983c2abd41da7b57d181a21a4ac0e2b3773f73c298e4c1bbd6fe6",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-DEN-LV",
+          "away": "DEN",
+          "home": "LV",
+          "kickoff": "2026-12-20T16:25:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-DEN-LV-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "DEN",
+            "win_probability": 0.702,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "DEN",
+            "spread": -6.5,
+            "total": 44.5
+          }
+        }
+      ]
+    }
+  }
+}

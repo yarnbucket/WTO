@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "0302470563401a6b3fb9e2ce8c9c2f6932236e48aad7d9593b5681d51dcc6980",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "976140c3c7879f928ea7f5424f8dbf158112a2348945866fcfa64731d660b97d",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-SF-LAC",
+          "away": "SF",
+          "home": "LAC",
+          "kickoff": "2026-12-17T20:15:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-SF-LAC-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "SF",
+            "win_probability": 0.75,
+            "confidence_grade": "A+",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "SF",
+            "spread": -10.5,
+            "total": 50.5
+          }
+        }
+      ]
+    }
+  }
+}
