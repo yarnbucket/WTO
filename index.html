@@ -916,7 +916,7 @@ function scopeTeamTrendTables(scope,mode){
 }
 function scopeTeamTrendsHtml(scope,mode=summarySeasonMode?'season':'week'){
  const week=Number(current);
- return '<div class="detail-section"><h2>Top 5 Team Trends</h2><label class="conference-player-through" for="wtoTrendPeriod">Ranking period</label><select class="wto-trend-period" id="wtoTrendPeriod" onchange="refreshScopeTeamTrends(this.value)"><option value="season"'+(mode==='season'?' selected':'')+'>Season totals</option><option value="through"'+(mode==='through'?' selected':'')+'>Through Week '+week+'</option><option value="week">Week '+week+' only</option></select><div id="wtoTrendTables" data-scope="'+esc(scope)+'">'+scopeTeamTrendTables(scope,mode)+'</div></div>';
+ return '<div class="detail-section"><h2>Top 5 Team Trends</h2><label class="conference-player-through" for="wtoTrendPeriod">Ranking period</label><select class="wto-trend-period" id="wtoTrendPeriod" onchange="refreshScopeTeamTrends(this.value)"><option value="season"'+(mode==='season'?' selected':'')+'>Season totals</option><option value="through"'+(mode==='through'?' selected':'')+'>Through Week '+week+'</option><option value="week"'+(mode==='week'?' selected':'')+'>Week '+week+' only</option></select><div id="wtoTrendTables" data-scope="'+esc(scope)+'">'+scopeTeamTrendTables(scope,mode)+'</div></div>';
 }
 function refreshScopeTeamTrends(mode){
  if(!['season','through','week'].includes(mode))return;

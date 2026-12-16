@@ -81,3 +81,13 @@ test('changing a week while scope INFO is open refreshes the selected ranking pe
  ctx.choose(14);assert.equal(ctx.renderedWeek,14);assert.deepEqual(ctx.scopeView,['LEAGUE',14,'week']);
  scopePeriod.value='through';ctx.choose(7);assert.deepEqual(ctx.scopeView,['LEAGUE',7,'through']);
 });
+
+test('scope INFO period dropdown matches its rendered weekly, cumulative, or season results',()=>{
+ const ctx={current:7,summarySeasonMode:false,esc:v=>String(v),scopeTeamTrendTables:(s,m)=>s+':'+m};
+ vm.runInNewContext(html.slice(html.indexOf('function scopeTeamTrendsHtml('),html.indexOf('function refreshScopeTeamTrends(')),ctx);
+ for(const mode of ['week','through','season']){
+  const result=ctx.scopeTeamTrendsHtml('LEAGUE',mode);
+  assert.match(result,new RegExp('value="'+mode+'" selected'));
+  assert.match(result,new RegExp('LEAGUE:'+mode));
+ }
+});
