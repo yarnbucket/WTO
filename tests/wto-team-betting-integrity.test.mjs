@@ -96,3 +96,29 @@ test('each of 18 weeks and cumulative periods reconcile independently for all 32
     }
   }
 });
+
+test('snapshot totals and cumulative trend records match for every team at every selected week',()=>{
+  const views=games.map(gameView),teams=Object.keys(tracker.teams);
+  const ctx={data:{all:views},resolvedAts:g=>g.ats,resolvedTotalResult:g=>g.ou};
+  vm.runInNewContext(html.slice(html.indexOf('function teamSeasonRecord('),html.indexOf('function recordText(')),ctx);
+  for(let week=1;week<=18;week++)for(const mode of ['through','week','season']){
+    const rank=c.rankTeamTrends(views,teams,week,mode,g=>g.ats,g=>g.ou);
+    for(const team of teams){
+      const label=team+' '+mode+' W'+week;
+      const eligible=games.filter(g=>(g.away===team||g.home===team)&&(mode==='season'||(mode==='week'?g.week===week:g.week<=week)));
+      const expected={w:0,l:0,t:0,pf:0,pa:0,fav:[0,0,0]};
+      for(const g of eligible){
+        const home=team===g.home,own=home?g.home_score:g.away_score,opp=home?g.away_score:g.home_score;
+        expected[own>opp?'w':own<opp?'l':'t']++;expected.pf+=own;expected.pa+=opp;
+        const close=g.closing_favorite!=null&&g.closing_spread!=null&&g.closing_total!=null;
+        const fav=close?g.closing_favorite:g.grading_favorite,spread=close?g.closing_spread:g.grading_spread;
+        if(fav===team&&spread<0){const margin=own-opp+spread;expected.fav[margin>0?0:margin<0?1:2]++;}
+      }
+      const r=ctx.teamSeasonRecord(team,week,mode),trend=rank.records.get(team);
+      assert.equal(r.finals,eligible.length,label+' completed games');
+      assert.deepEqual([r.su.w,r.su.l,r.su.t,r.pf,r.pa],[expected.w,expected.l,expected.t,expected.pf,expected.pa],label+' SU and scores');
+      assert.deepEqual([r.fav.w,r.fav.l,r.fav.p],expected.fav,label+' favorite ATS');
+      assert.deepEqual([r.ats.w,r.ats.l,r.ats.p,r.dog.w,r.dog.l,r.dog.p,r.totals.o,r.totals.u,r.totals.p],[trend.ats.w,trend.ats.l,trend.ats.p,trend.dog.w,trend.dog.l,trend.dog.p,trend.over.w,trend.under.w,trend.over.p],label+' matching snapshot and trends');
+    }
+  }
+});
