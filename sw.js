@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v165-compact-game-time';
+const CACHE = 'wto-shell-v166-score-outcome-directions';
 
 const SHELL = [
   './',

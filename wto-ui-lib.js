@@ -166,9 +166,12 @@
       const last=rows.slice(0,5),mean=i=>last.length?(last.reduce((sum,x)=>sum+scores(x)[i],0)/last.length).toFixed(1):null;
       const read=q?.team_reads?.[team]||r?.team_reads?.[team], clean=x=>typeof x==='string'&&x.trim()&&!/unverified|unavailable|not (?:fully )?(?:verified|confirmed)/i.test(x)?x.trim():null;
       const injuries=(q?.injuries||r?.injuries||[]).filter(x=>x.team===team&&before(x.verified_at)&&/^https:\/\//i.test(x.source_url||'')&&x.player&&(x.reported_status||x.status));
+      const list=value=>Array.isArray(value)?value.map(clean).filter(Boolean).slice(0,4):[];
       const calculated={record:record(rows),recent:record(last),count:last.length,points:mean(0),allowed:mean(1),results:last.map(x=>{const [a,b]=scores(x);return (a>b?'W':a<b?'L':'T')+' '+a+'–'+b+' '+(x.away===team?'@ '+x.home:'vs '+x.away);}),
         upside:clean(read?.player_upside),risk:clean(read?.watch_out),path:clean(read?.keys_to_compete),
-        injuries:injuries.slice(0,2).map(x=>x.player+' '+(x.reported_status||x.status))};
+        pros:list(read?.pros),cons:list(read?.cons),
+        injuries:injuries.slice(0,2).map(x=>x.player+' '+(x.reported_status||x.status)),
+        injuryDetails:injuries.map(x=>({text:x.player+' '+(x.reported_status||x.status),url:x.source_url}))};
       return {team,...calculated,...(q?.form?.[team]||{})};
     }
     const matches=(history?.last_10||[]).filter(x=>((x.away===game.away&&x.home===game.home)||(x.home===game.away&&x.away===game.home))&&before(x.date)&&num(x.away_score)&&num(x.home_score)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
@@ -186,28 +189,30 @@
 
   // The compact card exposes existing evidence, never substitutes a new forecast.
   function gameTimeQuickRead(game, x){
-    const p=x?.projection,m=x?.market,q=x?.research;
+    const p=x?.projection,m=x?.market;
     const line=n=>n>0?'+'+n:String(n);
-    let ats=x?.ats||'Unverified',total=x?.total||'Unverified',slight=false;
-    const same=q&&p&&m&&p.kind==='Archived original baseline'&&p.asOf===q.projection_as_of
-      &&m.asOf===q.market?.as_of&&m.favorite===q.market.favorite&&m.spread===q.market.spread&&m.total===q.market.total;
-    // Only expose the score direction for the explicitly researched, matched baseline.
-    // The original "no material score gap" comparison stays unchanged in the full view.
-    if(same){
+    const teams=[game.away,game.home];
+    const finite=n=>typeof n==='number'&&Number.isFinite(n);
+    const scoreValid=p&&finite(p.away)&&finite(p.home)&&p.away>=0&&p.home>=0;
+    const winner=scoreValid?(p.away===p.home?'Tie':p.away>p.home?game.away:game.home):'Unverified';
+    let ats='Unverified',total='Unverified',slight=false;
+    // These are score-implied forecasts against the validated pregame market,
+    // not official model-edge calls, picks, or actual graded results.
+    if(scoreValid&&m&&teams.includes(m.favorite)&&finite(m.spread)){
       const fav=m.favorite,other=fav===game.away?game.home:game.away;
       const margin=fav===game.away?p.away-p.home:p.home-p.away;
-      const gap=margin-Math.abs(m.spread),totalGap=p.away+p.home-m.total;
-      if(!x.ats&&q.directional_spread&&Number.isFinite(gap)&&Math.abs(gap)<=2){
-        ats=gap===0?'No edge':(gap>0?fav+' '+line(-Math.abs(m.spread)):other+' '+line(Math.abs(m.spread)))+' · slight';
-        slight=slight||gap!==0;
-      }
-      if(!x.total&&q.directional_total&&Number.isFinite(totalGap)&&Math.abs(totalGap)<=2){
-        total=totalGap===0?'No edge':(totalGap>0?'Over ':'Under ')+m.total+' · slight';
-        slight=slight||totalGap!==0;
-      }
+      const gap=margin-Math.abs(m.spread);
+      ats=gap===0?'Push ('+fav+' '+line(-Math.abs(m.spread))+')':(gap>0?fav+' '+line(-Math.abs(m.spread)):other+' '+line(Math.abs(m.spread)));
+      if(gap!==0&&Math.abs(gap)<=2){ats+=' · slight';slight=true;}
+    }
+    if(scoreValid&&m&&finite(m.total)&&m.total>0){
+      const gap=p.away+p.home-m.total;
+      total=gap===0?'Push '+m.total:(gap>0?'Over ':'Under ')+m.total;
+      if(gap!==0&&Math.abs(gap)<=2){total+=' · slight';slight=true;}
     }
     const form=(x?.teams||[]).filter(t=>t.recent&&t.count).map(t=>t.team+' '+t.recent+' (last '+t.count+')').join(' · ');
-    return {winner:p?.winner||'Unverified',ats,total,slight,form,history:x?.history?.edge||null};
+    const assessment=[x?.ats?'ATS '+x.ats:null,x?.total?'Total '+x.total:null].filter(Boolean).join(' · ');
+    return {winner,ats,total,slight,form,history:x?.history?.edge||null,assessment};
   }
 
   root.WTOUI={gameTimeQuickRead,gameTimeSummary,latestMarket,marketOutcome,evaluatePredictionOutcome,selectOutcomeSummary,weatherView,compactRead,pickSummary,postgameBullets,scoringTrendAxis};
