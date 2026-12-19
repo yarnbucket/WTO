@@ -51,3 +51,35 @@ test('application integrates summary, preserves deep history and parses all scri
  assert.ok(html.includes('Sources &amp; recent results'));
  for(const block of html.split('<script').slice(1).map(x=>x.slice(x.indexOf('>')+1,x.indexOf('</script>'))))assert.doesNotThrow(()=>new vm.Script(block));
 });
+
+test('quick read preserves low-confidence score directions without rewriting the archived comparison',()=>{
+ const x=summary(game,[],null,archive,null,now,research);
+ const read=context.WTOUI.gameTimeQuickRead(game,x);
+ assert.equal(read.winner,'WAS');
+ assert.equal(read.ats,'ATL +5.5 · slight');
+ assert.equal(read.total,'Over 41.5 · slight');
+ assert.equal(read.slight,true);
+ assert.equal(x.ats,null);assert.equal(x.total,null);
+ assert.match(read.form,/ATL 0–5.*WAS 4–1/);
+});
+test('quick read cannot turn stale or canonical no-edge comparisons into picks',()=>{
+ const mismatch={...game,favorite:'WAS',spread:-6,total:42,marketAsOf:'2026-12-19T22:00:00Z'};
+ const x=summary(mismatch,[],null,archive,null,now,research);
+ assert.equal(context.WTOUI.gameTimeQuickRead(mismatch,x).ats,'Unverified');
+ const read=context.WTOUI.gameTimeQuickRead(game,{...x,ats:'NO EDGE',total:'NO EDGE'});
+ assert.equal(read.ats,'NO EDGE');assert.equal(read.total,'NO EDGE');
+});
+test('quick card renders before closed full details and retains the original research content',()=>{
+ const html=read('index.html');
+ const code=html.slice(html.indexOf('function gameTimeSummaryHtml'),html.indexOf('async function loadMatchupMore'));
+ const ctx={WTOUI:context.WTOUI,data:{},safeText:v=>String(v??'').replaceAll('<','&lt;'),signed:v=>v>0?'+'+v:String(v),Date:class extends Date{static now(){return now}}};
+ vm.createContext(ctx);vm.runInContext(code,ctx);
+ const rendered=ctx.gameTimeSummaryHtml({...game,time:'1:00 PM'},null,archive,research);
+ const pos=rendered.indexOf('<details class="game-time-full">');
+ assert.ok(pos>0);
+ const quick=rendered.slice(0,pos),full=rendered.slice(pos);
+ assert.match(quick,/ATL 19–24 WAS/);assert.match(quick,/ATL \+5\.5 · slight/);assert.match(quick,/Over 41\.5 · slight/);
+ assert.doesNotMatch(quick,/Upside:|Sources &amp; recent results/);
+ assert.match(full,/FULL GAME ANALYSIS/);assert.match(full,/Bijan Robinson/);assert.match(full,/Sources &amp; recent results/);
+ assert.match(full,/No material score gap/);assert.doesNotMatch(rendered,/<details class="game-time-full" open/);
+});

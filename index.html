@@ -378,6 +378,14 @@ body[data-theme]:not([data-theme="classic"]) .summary-screen{background-color:va
 .game-time-team{padding:6px;border:1px solid rgba(188,160,96,.4);min-width:0}
 .game-time-summary a{color:var(--gold)}
 .game-time-summary details{margin:0;padding:0}
+.game-time-quick-meta{font-size:13px}
+.game-time-quick-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.game-time-quick-picks>div{border:1px solid rgba(188,160,96,.5);border-radius:5px;min-width:0;padding:6px 4px;text-align:center}
+.game-time-quick-picks small,.game-time-quick-picks b{display:block}
+.game-time-quick-picks b{font-size:13px;color:var(--gold)}
+.game-time-summary .game-time-full>summary{cursor:pointer;color:var(--gold);font-weight:700;border-top:1px solid rgba(188,160,96,.5);padding:9px 0 0}
+.game-time-full-body{display:grid;gap:8px;margin-top:10px}
+@media(max-width:320px){.game-time-quick-picks{grid-template-columns:1fr}}
 @media(max-width:340px){.game-time-teams{grid-template-columns:1fr}}
 
 </style>
@@ -1001,7 +1009,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=164',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=165',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1486,7 +1494,7 @@ function gameTimeSummaryHtml(g,r,archive,research){
  if(x.archiveUsed)links.push('<a href="./wto-ex-week15-20261215.json" target="_blank" rel="noopener">Original Week 15 archive</a>');
  links.push('<a href="https://www.nfl.com/schedules/2026/by-week/reg-'+Number(g.week)+'" target="_blank" rel="noopener">NFL schedule</a>');
  links.push('<a href="./ff26-nfl-lines-2026.json" target="_blank" rel="noopener">Prior results ledger</a>');
- return '<section class="game-time-summary" aria-label="Game time summary"><h3>GAME TIME SUMMARY</h3>'+
+ const full=
  '<div class="game-time-score">'+(p?esc(g.away)+' '+esc(p.away)+'–'+esc(p.home)+' '+esc(g.home):'Projection not verified')+'</div>'+
  '<small>'+(p?esc(p.kind)+' · '+esc(stamp(p.asOf))+(p.confidence?' · '+esc(p.confidence)+' confidence':''):'No saved pregame score')+'</small>'+
  '<div>'+pair+' · '+esc(g.day||'')+' '+esc(g.time||'')+' ET</div><div>'+esc(venue||'Venue unverified')+' · '+esc(q?.tv||g.tv||'TV unverified')+'</div>'+
@@ -1496,7 +1504,19 @@ function gameTimeSummaryHtml(g,r,archive,research){
  (h?'<div><b>History:</b> '+esc(h.last)+' · '+esc(q?.series||h.trend)+'. Edge: '+esc(h.edge)+(q?.series?' (regular season)':' (2021–25 archive)')+'</div>':'<div>History: verified archive unavailable.</div>')+
  '<div class="game-time-teams">'+x.teams.map(team).join('')+'</div>'+
  '<small>'+(q?'Research captured '+esc(stamp(q.captured_at))+'. ':'')+esc(q?.expert_read||'Expert disagreement not verified.')+' '+esc(q?.limitations||'Final inactive list and all-time series not verified here.')+' '+(x.started?'Saved inputs only; no live forecast.':'Market is a timestamped snapshot, not a live quote.')+'</small>'+
- '<details><summary>Sources &amp; recent results</summary>'+x.teams.map(t=>'<p><b>'+esc(t.team)+'</b>: '+esc(t.results.join(' · ')||'Not verified')+'</p>').join('')+(h?.venue?'<p>Hosted-meeting trend: '+esc(h.venue)+'</p>':'')+'<p>'+links.join(' · ')+'</p></details></section>';
+ '<details><summary>Sources &amp; recent results</summary>'+x.teams.map(t=>'<p><b>'+esc(t.team)+'</b>: '+esc(t.results.join(' · ')||'Not verified')+'</p>').join('')+(h?.venue?'<p>Hosted-meeting trend: '+esc(h.venue)+'</p>':'')+'<p>'+links.join(' · ')+'</p></details>';
+ const quick=typeof WTOUI.gameTimeQuickRead==='function'?WTOUI.gameTimeQuickRead(g,x):{winner:p?.winner||'Unverified',ats:x.ats||'Unverified',total:x.total||'Unverified',form:'',history:h?.edge};
+ const cell=(label,value)=>'<div><small>'+esc(label)+'</small><b>'+esc(value)+'</b></div>';
+ const marketShort=m?esc(m.favorite)+' '+esc(signed(m.spread))+' · O/U '+esc(m.total):'Market unverified';
+ return '<section class="game-time-summary" aria-label="Game time summary"><h3>GAME TIME SUMMARY</h3>'+
+ '<div class="game-time-score">'+(p?esc(g.away)+' '+esc(p.away)+'–'+esc(p.home)+' '+esc(g.home):'Projection not verified')+'</div>'+
+ '<div class="game-time-quick-meta">'+pair+' · '+esc(g.time||'TBD')+' ET'+(q?.tv?' · '+esc(q.tv):'')+'</div>'+
+ '<div class="game-time-market">'+marketShort+'</div>'+
+ '<div class="game-time-quick-picks">'+cell('Winner',quick.winner+(p?.probability!=null?' '+Math.round(p.probability*100)+'%':''))+cell('Spread lean',quick.ats)+cell('Total lean',quick.total)+'</div>'+
+ (quick.form?'<div>'+esc(quick.form)+(quick.history?' · H2H: '+esc(quick.history):'')+'</div>':'')+
+ '<small>'+(quick.slight?'Low confidence on spread/total · ':'')+(p?.probability!=null?'Uncalibrated model · ':'')+(q?'Final inactives pending. ':'')+(p?esc(p.kind)+' '+esc(stamp(p.asOf)):'No saved forecast')+(m?' · Market '+esc(stamp(m.asOf)):'')+'</small>'+
+ '<details class="game-time-full"><summary>FULL GAME ANALYSIS</summary><div class="game-time-full-body">'+full+'</div></details></section>';
+
 }
 
 async function loadMatchupMore(id,wrap){
