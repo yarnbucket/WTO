@@ -15,7 +15,8 @@ REPO = "https://github.com/nflverse/nflverse-data/releases/download"
 API = "https://api.github.com/repos/nflverse/nflverse-data/releases/tags"
 ASSETS = {"players": ("stats_player", f"stats_player_week_{SEASON}.csv"),
           "teams": ("stats_team", f"stats_team_week_{SEASON}.csv"),
-          "schedule": ("schedules", "games.csv")}
+          "schedule": ("schedules", "games.csv"),
+          "identity": ("players", "players.csv")}
 STATS = ("completions", "attempts", "passing_yards", "passing_tds", "passing_interceptions",
          "carries", "rushing_yards", "rushing_tds", "receptions", "receiving_yards", "receiving_tds")
 POS = ("QB", "RB", "WR", "TE")
@@ -109,6 +110,52 @@ def rank(rows):
         out[pos]=xs[:5]
     return out
 
+def identity_review(candidate, identities, canonical):
+    """Crosswalk exact GSIS keys; do not rewrite candidate or historical IDs."""
+    ranks = [x for scope in candidate["cumulative"].values() for rows in scope.values() for x in rows]
+    ranks += [x for week in candidate["weekly"].values() for rows in week.values() for x in rows]
+    needed = defaultdict(set)
+    for row in ranks:
+        needed[row["player_id"]].add(row["player"])
+    lookup = defaultdict(list)
+    for row in identities:
+        if row.get("gsis_id") in needed:
+            lookup[row["gsis_id"]].append(row)
+    history = defaultdict(set)
+    for kind in ("league_position_snapshots", "conference_position_snapshots"):
+        for snapshot in canonical[kind]:
+            for scope in snapshot["scopes"].values():
+                for rows in scope.values():
+                    for row in rows:
+                        history[row["player"]].add(str(row["player_id"]))
+    mapping, issues, inverse = {}, [], defaultdict(list)
+    for pid, names in sorted(needed.items()):
+        matches = lookup[pid]
+        if len(matches) != 1:
+            issues.append({"gsis_id":pid,"reason":"missing_or_ambiguous_gsis","matches":len(matches)})
+            continue
+        row = matches[0]
+        espn = str(row.get("espn_id",""))
+        if not re.fullmatch(r"[1-9]\d*", espn):
+            issues.append({"gsis_id":pid,"reason":"missing_or_invalid_espn","value":espn})
+            continue
+        inverse[espn].append(pid)
+        known = set().union(*(history[n] for n in names))
+        if known and known != {espn}:
+            issues.append({"gsis_id":pid,"reason":"historical_espn_conflict","historical":sorted(known),"source":espn})
+            continue
+        display = row.get("display_name","")
+        mapping[pid] = {"espn_id":espn,"candidate_names":sorted(names),"source_display_name":display,
+                        "historical_confirmed":bool(known),"name_review":display not in names}
+    for espn, pids in inverse.items():
+        if len(pids)>1:
+            issues.append({"espn_id":espn,"reason":"duplicate_espn","gsis_ids":pids})
+            for pid in pids: mapping.pop(pid,None)
+    return {"required":len(needed),"mapped":len(mapping),"historical_confirmed":sum(x["historical_confirmed"] for x in mapping.values()),
+            "mapping":mapping,"issues":issues,"name_review":[pid for pid,x in mapping.items() if x["name_review"]],
+            "status":"crosswalk_complete" if not issues and len(mapping)==len(needed) else "review_required"}
+
+
 def build(ledger,schedule,players,team_stats,cutoff):
     if ledger["season"]!=SEASON or not 1<=cutoff<=18:
         raise ValueError("invalid season/week")
@@ -184,6 +231,7 @@ def build(ledger,schedule,players,team_stats,cutoff):
     grouped=defaultdict(dict)
     weekly=defaultdict(list)
     assignments=defaultdict(set)
+    team_splits=defaultdict(zero)
     for (gid,team,pid),(p,x) in sorted(individual.items(),key=lambda item:int(item[1][0]["week"])):
         week,_,wto_gid=valid_sides[(gid,team)]
         pos=p["position"]
@@ -191,6 +239,7 @@ def build(ledger,schedule,players,team_stats,cutoff):
         if not p["player_display_name"]: raise ValueError("missing player name")
         div=TEAM_DIV[team]
         assignments[pid].add((team,pos))
+        add(team_splits[(pid,team,pos)],x)
         entry={"player_id":pid,"id_namespace":"nflverse","player":p["player_display_name"],
                "team":team,"position":pos,"counts":x}
         weekly[week].append({**entry,"game_id":wto_gid})
@@ -206,6 +255,8 @@ def build(ledger,schedule,players,team_stats,cutoff):
             "coverage":{"games":len(expected),"game_sides":len(valid_sides),"player_rows":len(individual)},
             "review":{"official_nfl_verification":"pending","identity_mapping":"nflverse IDs; verify before canonical publication",
                       "multi_team_or_position_players":{pid:sorted(a) for pid,a in assignments.items() if len(a)>1},
+                      "multi_team_splits":{pid:[{"team":team,"position":pos,"stats":metrics(pos,team_splits[(pid,team,pos)])}
+                          for team,pos in sorted(a)] for pid,a in assignments.items() if len(a)>1},
                       "incomplete_top_fives":[f"{s}:{p}" for s,v in cumulative.items() for p,rs in v.items() if len(rs)<5]},
             "cumulative":cumulative,"weekly":{str(w):rank(rs) for w,rs in sorted(weekly.items())}}
 
@@ -225,6 +276,9 @@ def main():
         for label,(tag,name) in ASSETS.items():
             data[label],report["sources"][label]=download(tag,name)
         candidate=build(json.loads(raw),data["schedule"],data["players"],data["teams"],a.week)
+        candidate["identity_crosswalk"]=identity_review(candidate,data["identity"],json.loads(Path("wto-player-leaders-2026.json").read_text()))
+        candidate["review"]["identity_mapping"]=candidate["identity_crosswalk"]["status"]
+        report["identity_summary"]={k:v for k,v in candidate["identity_crosswalk"].items() if k!="mapping"}
         candidate["sources"]=report["sources"]
         candidate["ledger_sha256"]=report["ledger_sha256"]
         (a.output_dir/"statistical-candidate.json").write_text(json.dumps(candidate,indent=2)+"\n")
