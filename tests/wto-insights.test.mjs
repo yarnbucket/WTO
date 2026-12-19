@@ -49,7 +49,13 @@ test('grades_ats_with_verified_or_last_verified_line',()=>{const grade=gradeRevi
 test('grades_total_push',()=>assert.equal(gradeRevision(valid(),finalGame).total_result,'PUSH'));
 test('calculates_score_and_margin_error',()=>{const grade=gradeRevision(valid(),finalGame);assert.equal(grade.absolute_score_error,6);assert.equal(grade.absolute_margin_error,0);});
 test('service_worker_caches_insight_artifact',()=>assert.match(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/wto-game-insights-2026\.json/));
-test('service_worker_cache_version_is_incremented',()=>assert.match(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/wto-shell-v55/));
+test('service worker cache version matches app registration and release',()=>{
+ const worker=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8'),html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const version=worker.match(/^const CACHE = 'wto-shell-v(\d+)(?:-[\w-]+)?';/m)?.[1];
+ assert.ok(version&&Number(version)>=55,'cache version must not regress below v55');
+ assert.equal(html.match(/navigator\.serviceWorker\.register\('\.\/sw\.js\?v=(\d+)'/)?.[1],version);
+ assert.equal(html.match(/const WTO_RELEASE='[^']+-v(\d+)'/)?.[1],version);
+});
 
 const editorialModel=()=>({
   away:'PIT',home:'CLE',neutral_total:42,total_adjustments:[{key:'weather',points:-1}],
