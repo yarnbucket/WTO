@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "season": 2026,
   "model_version": "week4-trial-v1",
-  "updated_at": "2026-12-13T11:10:00.000000+00:00",
+  "updated_at": "2026-12-19T16:19:25.045Z",
   "methodology": {
     "projection": "Opponent-adjusted independent offensive/defensive scoring rates with two-game shrinkage; market is only compared afterward. Unresolved material personnel uncertainty holds betting calls.",
     "market_use": "Market is comparison only, never a projection input.",
@@ -87675,13 +87675,13 @@
               ],
               "market_comparison": {
                 "favorite": "NE",
-                "spread": -3.0,
+                "spread": -3,
                 "total": 35.5,
                 "provider": "DraftKings via BoydsBets",
                 "market_as_of": "2026-11-28T22:42:00-05:00",
                 "ats_lean": "NE",
                 "total_lean": "OVER",
-                "spread_edge_points": 3.0,
+                "spread_edge_points": 3,
                 "total_edge_points": 8.5,
                 "call_type": "conditional_best_available_baseline"
               },
@@ -88657,10 +88657,10 @@
               ],
               "market": {
                 "favorite": "CIN",
-                "favorite_spread": -7.0,
+                "favorite_spread": -7,
                 "total": 39.5,
-                "away_spread": -7.0,
-                "home_spread": 7.0,
+                "away_spread": -7,
+                "home_spread": 7,
                 "away_spread_price": -115,
                 "home_spread_price": -105,
                 "over_price": -116,
@@ -89231,10 +89231,10 @@
               ],
               "market": {
                 "favorite": "GB",
-                "favorite_spread": -6.0,
+                "favorite_spread": -6,
                 "total": 43.5,
-                "away_spread": -6.0,
-                "home_spread": 6.0,
+                "away_spread": -6,
+                "home_spread": 6,
                 "away_spread_price": -110,
                 "home_spread_price": -109,
                 "over_price": -118,
@@ -89493,10 +89493,10 @@
               ],
               "market": {
                 "favorite": "CHI",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 42.5,
-                "away_spread": 3.0,
-                "home_spread": -3.0,
+                "away_spread": 3,
+                "home_spread": -3,
                 "away_spread_price": -102,
                 "home_spread_price": -118,
                 "over_price": -119,
@@ -89775,10 +89775,10 @@
               ],
               "market": {
                 "favorite": "TB",
-                "favorite_spread": -6.0,
+                "favorite_spread": -6,
                 "total": 41.5,
-                "away_spread": 6.0,
-                "home_spread": -6.0,
+                "away_spread": 6,
+                "home_spread": -6,
                 "away_spread_price": -112,
                 "home_spread_price": -107,
                 "over_price": -110,
@@ -91055,10 +91055,10 @@
               ],
               "market": {
                 "favorite": "MIN",
-                "favorite_spread": -7.0,
+                "favorite_spread": -7,
                 "total": 44.5,
-                "away_spread": 7.0,
-                "home_spread": -7.0,
+                "away_spread": 7,
+                "home_spread": -7,
                 "away_spread_price": -110,
                 "home_spread_price": -109,
                 "over_price": -107,
@@ -91717,13 +91717,13 @@
               },
               "market_comparison": {
                 "favorite": "CLE",
-                "spread": -3.0,
+                "spread": -3,
                 "total": 36.5,
                 "provider": "DraftKings via ESPN",
                 "market_as_of": "2026-12-13T11:04:51.784875+00:00",
                 "ats_lean": "NO EDGE",
                 "total_lean": "NO EDGE",
-                "spread_edge_points": 2.0,
+                "spread_edge_points": 2,
                 "total_edge_points": 2.5,
                 "call_type": "directional_model_comparison_not_calibrated_value"
               },
@@ -92089,10 +92089,10 @@
               ],
               "market": {
                 "favorite": "CLE",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 36.5,
-                "away_spread": 3.0,
-                "home_spread": -3.0,
+                "away_spread": 3,
+                "home_spread": -3,
                 "away_spread_price": -101,
                 "home_spread_price": -119,
                 "over_price": -104,
@@ -93200,13 +93200,13 @@
               },
               "market_comparison": {
                 "favorite": "DEN",
-                "spread": -3.0,
+                "spread": -3,
                 "total": 43.5,
                 "provider": "DraftKings via ESPN",
                 "market_as_of": "2026-12-13T11:04:51.784875+00:00",
                 "ats_lean": "DEN",
                 "total_lean": "NO EDGE",
-                "spread_edge_points": 3.0,
+                "spread_edge_points": 3,
                 "total_edge_points": 0.5,
                 "call_type": "directional_model_comparison_not_calibrated_value"
               },
@@ -93492,10 +93492,10 @@
               ],
               "market": {
                 "favorite": "DEN",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 43.5,
-                "away_spread": -3.0,
-                "home_spread": 3.0,
+                "away_spread": -3,
+                "home_spread": 3,
                 "away_spread_price": -110,
                 "home_spread_price": -109,
                 "over_price": 100,
@@ -94082,13 +94082,13 @@
               },
               "market_comparison": {
                 "favorite": "HOU",
-                "spread": -3.0,
+                "spread": -3,
                 "total": 45.5,
                 "provider": "DraftKings via ESPN",
                 "market_as_of": "2026-12-13T11:04:51.784875+00:00",
                 "ats_lean": "NO EDGE",
                 "total_lean": "NO EDGE",
-                "spread_edge_points": 0.0,
+                "spread_edge_points": 0,
                 "total_edge_points": -0.5,
                 "call_type": "directional_model_comparison_not_calibrated_value"
               },
@@ -94434,10 +94434,10 @@
               ],
               "market": {
                 "favorite": "HOU",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 45.5,
-                "away_spread": -3.0,
-                "home_spread": 3.0,
+                "away_spread": -3,
+                "home_spread": 3,
                 "away_spread_price": -112,
                 "home_spread_price": -107,
                 "over_price": -104,
@@ -95425,13 +95425,13 @@
               },
               "market_comparison": {
                 "favorite": "LV",
-                "spread": -3.0,
+                "spread": -3,
                 "total": 43.5,
                 "provider": "DraftKings via ESPN",
                 "market_as_of": "2026-12-13T11:04:51.784875+00:00",
                 "ats_lean": "LV",
                 "total_lean": "OVER",
-                "spread_edge_points": 5.0,
+                "spread_edge_points": 5,
                 "total_edge_points": 6.5,
                 "call_type": "directional_model_comparison_not_calibrated_value"
               },
@@ -95757,10 +95757,10 @@
               ],
               "market": {
                 "favorite": "LV",
-                "favorite_spread": -3.0,
+                "favorite_spread": -3,
                 "total": 43.5,
-                "away_spread": 3.0,
-                "home_spread": -3.0,
+                "away_spread": 3,
+                "home_spread": -3,
                 "away_spread_price": -111,
                 "home_spread_price": -108,
                 "over_price": -104,
@@ -97046,6 +97046,359 @@
             "target": "about_90_minutes_before_official_kickoff",
             "hard_cutoff": "official_kickoff",
             "note": "Validated forecast locked before the target window; final inactive list pending."
+          }
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "status": "in_progress",
+      "games": [
+        {
+          "game_id": "2026-W15-SEA-PHI",
+          "revisions": [
+            {
+              "revision_id": "2026-W15-SEA-PHI-saturday-market-2026-12-19T16:19:25.045Z",
+              "revision_type": "saturday_baseline_market_refresh",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-19T16:19:25.045Z",
+              "verified_at": "2026-12-19T16:19:25.045Z",
+              "original_projection_revision_id": "2026-W15-SEA-PHI-baseline-recovery-2026-12-15T19:46:50.284Z",
+              "original_projection_generated_at": "2026-12-15T19:46:50.284Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 25,
+                "home_score": 13,
+                "projected_total": 38,
+                "projected_margin": 12,
+                "winner": "SEA",
+                "winner_side": "AWAY",
+                "win_probability": 0.75,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "market_comparison": {
+                "favorite": "SEA",
+                "spread": -11.5,
+                "total": 39.5,
+                "provider": "DraftKings via AgentBets (The Odds API)",
+                "market_as_of": "2026-12-19T16:00:00Z",
+                "ats_lean": "NO EDGE",
+                "total_lean": "NO EDGE",
+                "spread_edge_points": 0.5,
+                "total_edge_points": -1.5,
+                "call_type": "directional_model_comparison_not_calibrated_value",
+                "hype_check": "NO MATERIAL MODEL EDGE"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 14,
+                "input_cutoff": "2026-12-15T19:46:50.284Z",
+                "raw_scores": {
+                  "away": 25.295581501831506,
+                  "home": 12.978914835164833
+                },
+                "market_used_as_input": false,
+                "probability_calibrated": false,
+                "injury_point_adjustment": 0,
+                "source_snapshot": "https://github.com/yarnbucket/WTO/blob/749ac1c3a413419d3851d5b312445abe48409b0b/wto-ex-week15-20261215.json",
+                "training_final_count": 208
+              },
+              "injuries": [
+                {
+                  "team": "SEA",
+                  "player": "Demarcus Lawrence",
+                  "position": "LB",
+                  "reported_status": "Out",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "SEA",
+                  "player": "Zach Charbonnet",
+                  "position": "RB",
+                  "reported_status": "Questionable",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "PHI",
+                  "player": "Dallas Goedert",
+                  "position": "TE",
+                  "reported_status": "Out",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "PHI",
+                  "player": "Kelee Ringo",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "PHI",
+                  "player": "Tariq Woolen",
+                  "position": "CB",
+                  "reported_status": "Out",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "PHI",
+                  "player": "Drew Kendall",
+                  "position": "C",
+                  "reported_status": "Questionable",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                }
+              ],
+              "factor_summary": {
+                "quarterback": {
+                  "status": "official_game_designations_checked",
+                  "effect": "neutral",
+                  "detail": "No QB game-status designation reported in official Saturday list; no QB adjustment applied."
+                },
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "PHI lists Dallas Goedert out; SEA lists Zach Charbonnet questionable. Final inactives pending."
+                },
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Weather link-only policy; no weather adjustment made."
+                },
+                "home_field": "Original opponent-adjusted baseline includes approved home-field effect.",
+                "travel": "No additional verified travel point adjustment.",
+                "recent_form": "Original through-Week-14 model trained on 208 finals.",
+                "primary_risk": "PHI lists Dallas Goedert out; SEA lists Zach Charbonnet questionable. Final inactives pending."
+              },
+              "editorial_read": "Original WTO baseline SEA 25–13 PHI; refreshed market compared independently. No material edge under established thresholds.",
+              "sources": [
+                {
+                  "provider": "WTO original Week 15 archived baseline",
+                  "url": "https://github.com/yarnbucket/WTO/blob/749ac1c3a413419d3851d5b312445abe48409b0b/wto-ex-week15-20261215.json",
+                  "checked_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "checked_at": "2026-12-19T16:19:25.045Z",
+                  "scope": "official game designations and kickoff"
+                },
+                {
+                  "provider": "DraftKings via AgentBets (The Odds API)",
+                  "url": "https://agentbets.ai/odds/nfl/seattle-seahawks-vs-philadelphia-eagles/",
+                  "checked_at": "2026-12-19T16:19:25.045Z",
+                  "scope": "current full-game market; hourly board"
+                },
+                {
+                  "provider": "CBS Sports",
+                  "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-spreads-totals/",
+                  "checked_at": "2026-12-19T16:19:25.045Z",
+                  "scope": "spread and total corroboration"
+                }
+              ],
+              "unavailable_fields": [
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet published."
+                },
+                {
+                  "field": "sportsbook_native_quote_timestamp",
+                  "reason": "Aggregator observation timestamp, not native sportsbook quote."
+                },
+                {
+                  "field": "away_spread_price",
+                  "reason": "Not supplied in latest source; not inferred."
+                }
+              ]
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-19T16:19:25.045Z",
+            "official_kickoff": "2026-12-19T17:00:00-05:00",
+            "revision_id": "2026-W15-SEA-PHI-saturday-market-2026-12-19T16:19:25.045Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Original December 15 model scores preserved; Saturday market comparison locked early, final inactive list pending."
+          }
+        },
+        {
+          "game_id": "2026-W15-CHI-BUF",
+          "revisions": [
+            {
+              "revision_id": "2026-W15-CHI-BUF-saturday-market-2026-12-19T16:19:25.045Z",
+              "revision_type": "saturday_baseline_market_refresh",
+              "baseline_role": "conditional_best_available_scoring_baseline",
+              "generated_at": "2026-12-19T16:19:25.045Z",
+              "verified_at": "2026-12-19T16:19:25.045Z",
+              "original_projection_revision_id": "2026-W15-CHI-BUF-baseline-recovery-2026-12-15T19:46:50.284Z",
+              "original_projection_generated_at": "2026-12-15T19:46:50.284Z",
+              "confidence": "LOW",
+              "independent_projection": {
+                "away_score": 25,
+                "home_score": 28,
+                "projected_total": 53,
+                "projected_margin": 3,
+                "winner": "BUF",
+                "winner_side": "HOME",
+                "win_probability": 0.606,
+                "estimate_label": "Conditional best-available baseline"
+              },
+              "market_comparison": {
+                "favorite": "BUF",
+                "spread": -3,
+                "total": 56.5,
+                "provider": "DraftKings via AgentBets (The Odds API)",
+                "market_as_of": "2026-12-19T16:00:00Z",
+                "ats_lean": "NO EDGE",
+                "total_lean": "NO EDGE",
+                "spread_edge_points": 0,
+                "total_edge_points": -3.5,
+                "call_type": "directional_model_comparison_not_calibrated_value",
+                "hype_check": "NO MATERIAL MODEL EDGE"
+              },
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 14,
+                "input_cutoff": "2026-12-15T19:46:50.284Z",
+                "raw_scores": {
+                  "away": 25.478182234432236,
+                  "home": 28.036607142857147
+                },
+                "market_used_as_input": false,
+                "probability_calibrated": false,
+                "injury_point_adjustment": 0,
+                "source_snapshot": "https://github.com/yarnbucket/WTO/blob/749ac1c3a413419d3851d5b312445abe48409b0b/wto-ex-week15-20261215.json",
+                "training_final_count": 208
+              },
+              "injuries": [
+                {
+                  "team": "CHI",
+                  "player": "Colston Loveland",
+                  "position": "TE",
+                  "reported_status": "Out",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "CHI",
+                  "player": "Ozzy Trapilo",
+                  "position": "OL",
+                  "reported_status": "Out",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "CHI",
+                  "player": "Austin Booker",
+                  "position": "DL",
+                  "reported_status": "Questionable",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "BUF",
+                  "player": "Keleki Latu",
+                  "position": "TE",
+                  "reported_status": "Out",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "team": "BUF",
+                  "player": "Gregory Rousseau",
+                  "position": "OLB",
+                  "reported_status": "Questionable",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "verified_at": "2026-12-19T16:19:25.045Z"
+                }
+              ],
+              "factor_summary": {
+                "quarterback": {
+                  "status": "official_game_designations_checked",
+                  "effect": "neutral",
+                  "detail": "No QB game-status designation reported in official Saturday list; no QB adjustment applied."
+                },
+                "availability": {
+                  "effect": "uncertain",
+                  "detail": "CHI lists Colston Loveland and Ozzy Trapilo out; BUF lists Gregory Rousseau questionable. Final inactives pending."
+                },
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Weather link-only policy; no weather adjustment made."
+                },
+                "home_field": "Original opponent-adjusted baseline includes approved home-field effect.",
+                "travel": "No additional verified travel point adjustment.",
+                "recent_form": "Original through-Week-14 model trained on 208 finals.",
+                "primary_risk": "CHI lists Colston Loveland and Ozzy Trapilo out; BUF lists Gregory Rousseau questionable. Final inactives pending."
+              },
+              "editorial_read": "Original WTO baseline CHI 25–28 BUF; refreshed market compared independently. No material edge under established thresholds.",
+              "sources": [
+                {
+                  "provider": "WTO original Week 15 archived baseline",
+                  "url": "https://github.com/yarnbucket/WTO/blob/749ac1c3a413419d3851d5b312445abe48409b0b/wto-ex-week15-20261215.json",
+                  "checked_at": "2026-12-19T16:19:25.045Z"
+                },
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+                  "checked_at": "2026-12-19T16:19:25.045Z",
+                  "scope": "official game designations and kickoff"
+                },
+                {
+                  "provider": "DraftKings via AgentBets (The Odds API)",
+                  "url": "https://agentbets.ai/odds/nfl/chicago-bears-vs-buffalo-bills/",
+                  "checked_at": "2026-12-19T16:19:25.045Z",
+                  "scope": "current full-game market; hourly board"
+                },
+                {
+                  "provider": "CBS Sports",
+                  "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-spreads-totals/",
+                  "checked_at": "2026-12-19T16:19:25.045Z",
+                  "scope": "spread and total corroboration"
+                }
+              ],
+              "unavailable_fields": [
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet published."
+                },
+                {
+                  "field": "sportsbook_native_quote_timestamp",
+                  "reason": "Aggregator observation timestamp, not native sportsbook quote."
+                },
+                {
+                  "field": "away_spread_price",
+                  "reason": "Not supplied in latest source; not inferred."
+                }
+              ]
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-19T16:19:25.045Z",
+            "official_kickoff": "2026-12-19T20:20:00-05:00",
+            "revision_id": "2026-W15-CHI-BUF-saturday-market-2026-12-19T16:19:25.045Z",
+            "target": "about_90_minutes_before_official_kickoff",
+            "hard_cutoff": "official_kickoff",
+            "note": "Original December 15 model scores preserved; Saturday market comparison locked early, final inactive list pending."
           }
         }
       ]
