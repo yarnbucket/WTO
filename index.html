@@ -384,7 +384,15 @@ body[data-theme]:not([data-theme="classic"]) .summary-screen{background-color:va
 .game-time-quick-picks small,.game-time-quick-picks b{display:block}
 .game-time-quick-picks b{font-size:13px;color:var(--gold)}
 .game-time-summary .game-time-full>summary{cursor:pointer;color:var(--gold);font-weight:700;border-top:1px solid rgba(188,160,96,.5);padding:9px 0 0}
-.game-time-full-body{display:grid;gap:8px;margin-top:10px}
+.game-time-full-body{display:block;margin-top:12px;line-height:1.5}
+.game-time-full-body h4{margin:17px 0 6px;color:var(--gold);font-size:15px;font-weight:800}
+.game-time-full-body p{margin:7px 0}
+.game-time-full-body ul{margin:6px 0 10px;padding-left:21px;list-style:disc}
+.game-time-full-body li{margin:5px 0;line-height:1.45}
+.game-time-full-body small{display:block;margin:8px 0}
+.game-time-full-body a.game-time-source{font-size:11px;padding:1px 5px;border:1px solid rgba(188,160,96,.5);border-radius:3px;white-space:normal;text-decoration:none}
+.game-time-full-body .game-time-source-list{line-height:1.8}
+.game-time-full-body .game-time-section-sources{margin:0 0 6px}
 @media(max-width:320px){.game-time-quick-picks{grid-template-columns:1fr}}
 @media(max-width:340px){.game-time-teams{grid-template-columns:1fr}}
 
@@ -1479,33 +1487,46 @@ function loadGameTimeOriginal(g){
 function gameTimeSummaryHtml(g,r,archive,research){
  const x=WTOUI.gameTimeSummary(g,Object.values(data).flat(),r,archive,g.history?.head_to_head,Date.now(),research),p=x.projection,m=x.market,h=x.history,q=x.research;
  const esc=safeText,stamp=t=>t?new Date(t).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})+' ET':'Unavailable';
- const short=t=>{const s=String(t||'');return s.length>115?s.slice(0,112)+'…':s};
  const pair=x.teams.map(t=>esc(t.team)+' '+esc(t.record||'record unverified')).join(' · ');
  const odds=n=>typeof n==='number'&&Number.isFinite(n)?signed(n):'—';
  const venue=q?.venue||(typeof g.venue==='string'?g.venue:g.venue?.name||g.venue?.fullName);
  const researchedComparison=q&&m&&p&&p.kind==='Archived original baseline'&&p.asOf===q.projection_as_of&&m.asOf===q.market?.as_of&&m.favorite===q.market.favorite&&m.spread===q.market.spread&&m.total===q.market.total?q:null;
  const market=m?esc(m.favorite)+' '+esc(signed(m.spread))+' · O/U '+esc(m.total)+' · ML '+esc(odds(m.awayML))+'/'+esc(odds(m.homeML)):'Market not verified';
- const team=t=>'<div class="game-time-team"><b>'+esc(t.team)+'</b> · '+esc(t.recent||'Form unavailable')+(t.count?' (last '+t.count+')':'')+
- (t.count?'<div>Scored '+esc(t.points)+' · allowed '+esc(t.allowed)+' PPG</div>':'')+
- (t.upside?'<div>Upside: '+esc(short(t.upside))+'</div>':'')+
- (t.path?'<div>Path: '+esc(short(t.path))+'</div>':'')+(t.risk?'<div>Risk: '+esc(short(t.risk))+'</div>':'')+
- (t.injuries.length?'<div>Availability: '+esc(t.injuries.join(' · '))+'</div>':'')+'</div>';
+ const displayName=t=>typeof TEAM!=='undefined'&&TEAM[t]?.[0]?TEAM[t][0]:t;
+ const source=(label,url)=>url&&/^https:\/\//i.test(url)?' <a class="game-time-source" href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+'</a>':'';
+ const knownSource=label=>{const z=x.sources.find(s=>s.provider===label);return z?source(label,z.url):'';};
+ const list=items=>'<ul>'+items.map(t=>'<li>'+t+'</li>').join('')+'</ul>';
+ const heading=t=>'<h4>'+esc(t)+'</h4>';
+ const verifiedItems=(a,b)=>Array.from(new Set([...(Array.isArray(a)?a:[]),b].filter(Boolean))).slice(0,4).map(esc);
+ const team=t=>{
+   const pros=verifiedItems(t.pros,t.upside),cons=verifiedItems(t.cons,t.risk);
+   const evidenceLinks=q?knownSource('NFL capsule')+knownSource('Commanders preview'):'';
+   const injuryRows=(t.injuryDetails||[]).filter(i=>i.text).map(i=>esc(i.text)+source('Injury report',i.url));
+   if(!injuryRows.length)injuryRows.push(...(t.injuries||[]).map(esc));
+   return heading(displayName(t.team)+' pros')+(pros.length?list(pros)+(evidenceLinks?'<p class="game-time-section-sources">'+evidenceLinks+'</p>':''):'<p>Specific strengths not verified.</p>')+
+     heading(displayName(t.team)+' cons')+(cons.length?list(cons)+(evidenceLinks?'<p class="game-time-section-sources">'+evidenceLinks+'</p>':''):'<p>Specific weaknesses not verified.</p>')+
+     (injuryRows.length?'<p><b>Availability:</b> '+injuryRows.join(' · ')+'</p>':'<p>Current availability not verified.</p>');
+ };
  const links=x.sources.slice(0,8).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.provider||'Source')+'</a>');
  if(x.archiveUsed)links.push('<a href="./wto-ex-week15-20261215.json" target="_blank" rel="noopener">Original Week 15 archive</a>');
  links.push('<a href="https://www.nfl.com/schedules/2026/by-week/reg-'+Number(g.week)+'" target="_blank" rel="noopener">NFL schedule</a>');
  links.push('<a href="./ff26-nfl-lines-2026.json" target="_blank" rel="noopener">Prior results ledger</a>');
  const quick=typeof WTOUI.gameTimeQuickRead==='function'?WTOUI.gameTimeQuickRead(g,x):{winner:p?.winner||'Unverified',ats:'Unverified',total:'Unverified',form:'',history:h?.edge};
  const full=
- '<div class="game-time-score">'+(p?esc(g.away)+' '+esc(p.away)+'–'+esc(p.home)+' '+esc(g.home):'Projection not verified')+'</div>'+
- '<small>'+(p?esc(p.kind)+' · '+esc(stamp(p.asOf))+(p.confidence?' · '+esc(p.confidence)+' confidence':''):'No saved pregame score')+'</small>'+
- '<div>'+pair+' · '+esc(g.day||'')+' '+esc(g.time||'')+' ET</div><div>'+esc(venue||'Venue unverified')+' · '+esc(q?.tv||g.tv||'TV unverified')+'</div>'+
- '<div class="game-time-market">'+market+'</div><small>'+(m?esc(m.kind)+' · '+esc(m.provider||'Provider unverified')+' · '+esc(stamp(m.asOf)):'No verified pregame market snapshot')+'</small>'+
- '<div class="game-time-bottom"><b>Projected winner:</b> '+esc(quick.winner)+(p?.probability!=null?' · '+Math.round(p.probability*100)+'% model estimate (uncalibrated)':'')+
- '<div>Projected ATS: '+esc(quick.ats)+' · Projected total: '+esc(quick.total)+'</div><small>Saved model assessment: ATS '+esc(x.ats||researchedComparison?.directional_spread||'Not verified')+' · Total '+esc(x.total||researchedComparison?.directional_total||'Not verified')+'</small></div>'+
- (h?'<div><b>History:</b> '+esc(h.last)+' · '+esc(q?.series||h.trend)+'. Edge: '+esc(h.edge)+(q?.series?' (regular season)':' (2021–25 archive)')+'</div>':'<div>History: verified archive unavailable.</div>')+
- '<div class="game-time-teams">'+x.teams.map(team).join('')+'</div>'+
- '<small>'+(q?'Research captured '+esc(stamp(q.captured_at))+'. ':'')+esc(q?.expert_read||'Expert disagreement not verified.')+' '+esc(q?.limitations||'Final inactive list and all-time series not verified here.')+' '+(x.started?'Saved inputs only; no live forecast.':'Market is a timestamped snapshot, not a live quote.')+'</small>'+
- '<details><summary>Sources &amp; recent results</summary>'+x.teams.map(t=>'<p><b>'+esc(t.team)+'</b>: '+esc(t.results.join(' · ')||'Not verified')+'</p>').join('')+(h?.venue?'<p>Hosted-meeting trend: '+esc(h.venue)+'</p>':'')+'<p>'+links.join(' · ')+'</p></details>';
+ '<p><b>Matchup:</b> '+esc(displayName(g.away))+' ('+esc(x.teams[0]?.record||'record unverified')+') at '+esc(displayName(g.home))+' ('+esc(x.teams[1]?.record||'record unverified')+'), '+esc(g.day||'')+' '+esc(g.time||'TBD')+' ET. '+esc(venue||'Venue unverified')+' · '+esc(q?.tv||g.tv||'TV unverified')+'.</p>'+
+ '<p><b>Market:</b> '+market+(m?' · '+esc(m.provider||'Provider unverified')+' · '+esc(stamp(m.asOf)):'')+'.'+source('Market source',m?.source_url)+'</p>'+
+ (p?'<p><b>WTO original/saved projection:</b> '+esc(g.away)+' '+esc(p.away)+'–'+esc(p.home)+' '+esc(g.home)+(p.probability!=null?' · '+Math.round(p.probability*100)+'% model estimate (uncalibrated)':'')+'. '+esc(p.kind)+' · '+esc(stamp(p.asOf))+(p.confidence?' · '+esc(p.confidence)+' confidence':'')+'.</p>':'<p>No saved pregame score.</p>')+
+ heading('History')+
+ (h?list([esc(q?.series||h.trend)+(q?.series?knownSource('NFL capsule'):' (2021–25 archive)'), 'Last meeting: '+esc(h.last), ...(h.venue?['Venue trend: '+esc(h.venue)+' (2021–25 archive)']:[]), '<b>Edge: '+esc(h.edge)+'</b>']):'<p>Verified archive unavailable.</p>')+
+ x.teams.map(team).join('')+
+ heading('Recent win upside')+
+ list(x.teams.map(t=>'<b>'+esc(displayName(t.team))+':</b> '+(t.count?esc(t.recent)+' in the last '+esc(t.count)+'; '+esc(t.points)+' scored / '+esc(t.allowed)+' allowed per game. ':'Recent form unverified. ')+(t.path?'<b>Path to win:</b> '+esc(t.path):'Path to win not verified.')))+
+ heading('Bottom line')+
+ '<p><b>Winner:</b> '+esc(quick.winner)+' · <b>Spread:</b> '+esc(quick.ats)+' · <b>Total:</b> '+esc(quick.total)+'.</p>'+
+ '<p>Saved model assessment: ATS '+esc(x.ats||researchedComparison?.directional_spread||'Not verified')+' · Total '+esc(x.total||researchedComparison?.directional_total||'Not verified')+'.</p>'+
+ '<p><b>Expert comparison:</b> '+esc(q?.expert_read||'Expert disagreement not verified.')+(q?.expert_read?knownSource('Covers')+knownSource('BettingPros')+knownSource('NFL Inside Elo'):'')+'</p>'+
+ '<small>'+(q?'Research captured '+esc(stamp(q.captured_at))+'. ':'')+esc(q?.limitations||'Final inactive list and all-time series not verified here.')+' '+(x.started?'Saved inputs only; no live forecast.':'Market is a timestamped snapshot, not a live quote.')+'</small>'+
+ '<details><summary>Sources &amp; recent results</summary>'+x.teams.map(t=>'<p><b>'+esc(t.team)+'</b>: '+esc(t.results.join(' · ')||'Not verified')+'</p>').join('')+'<p class="game-time-source-list">'+links.join(' · ')+'</p></details>';
  const cell=(label,value)=>'<div><small>'+esc(label)+'</small><b>'+esc(value)+'</b></div>';
  const marketShort=m?esc(m.favorite)+' '+esc(signed(m.spread))+' · O/U '+esc(m.total):'Market unverified';
  return '<section class="game-time-summary" aria-label="Game time summary"><h3>GAME TIME SUMMARY</h3>'+

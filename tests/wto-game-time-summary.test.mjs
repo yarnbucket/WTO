@@ -82,6 +82,9 @@ test('quick card renders before closed full details and retains the original res
  assert.doesNotMatch(quick,/Upside:|Sources &amp; recent results/);
  assert.match(full,/FULL GAME ANALYSIS/);assert.match(full,/Bijan Robinson/);assert.match(full,/Sources &amp; recent results/);
  assert.match(full,/No material score gap/);assert.doesNotMatch(rendered,/<details class="game-time-full" open/);
+ const headings=['Matchup:', 'History','ATL pros','ATL cons','WAS pros','WAS cons','Recent win upside','Bottom line'];
+ let prev=-1;for(const heading of headings){const at=full.indexOf(heading);assert.ok(at>prev,heading+' must be in order');prev=at;}
+ assert.match(full,/Injury report/);assert.match(full,/Expert comparison/);assert.doesNotMatch(full,/class="game-time-teams"/);
 });
 
 test('Chicago Buffalo projected 28–25 produces ATS push and under 56.5, not NO EDGE',()=>{
@@ -102,4 +105,10 @@ test('underdog wins outright, away favorite cover, total push and missing eviden
  assert.equal(c.winner,'CHI');assert.equal(c.ats,'Unverified');assert.equal(c.total,'Unverified');
  const d=context.WTOUI.gameTimeQuickRead(g,{market:x.market});
  assert.equal(d.winner,'Unverified');assert.equal(d.ats,'Unverified');assert.equal(d.total,'Unverified');
+});
+
+test('narrative details support up to four explicit evidence bullets and preserve full injury rows',()=>{
+ const revision={generated_at:'2026-12-19T17:00:00Z',team_reads:{ATL:{pros:['One','Two','Three','Four','Five','Unverified claim'],cons:['Risk A','Risk B'],keys_to_compete:'Maintain possession.'}},injuries:[1,2,3].map(n=>({team:'ATL',player:'Player '+n,reported_status:'Questionable',verified_at:'2026-12-19T16:00:00Z',source_url:'https://www.nfl.com/injuries/'}))};
+ const x=summary(game,[],revision,archive,null,now);
+ assert.equal(x.teams[0].pros.length,4);assert.equal(x.teams[0].cons.length,2);assert.equal(x.teams[0].injuryDetails.length,3);
 });

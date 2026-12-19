@@ -166,9 +166,12 @@
       const last=rows.slice(0,5),mean=i=>last.length?(last.reduce((sum,x)=>sum+scores(x)[i],0)/last.length).toFixed(1):null;
       const read=q?.team_reads?.[team]||r?.team_reads?.[team], clean=x=>typeof x==='string'&&x.trim()&&!/unverified|unavailable|not (?:fully )?(?:verified|confirmed)/i.test(x)?x.trim():null;
       const injuries=(q?.injuries||r?.injuries||[]).filter(x=>x.team===team&&before(x.verified_at)&&/^https:\/\//i.test(x.source_url||'')&&x.player&&(x.reported_status||x.status));
+      const list=value=>Array.isArray(value)?value.map(clean).filter(Boolean).slice(0,4):[];
       const calculated={record:record(rows),recent:record(last),count:last.length,points:mean(0),allowed:mean(1),results:last.map(x=>{const [a,b]=scores(x);return (a>b?'W':a<b?'L':'T')+' '+a+'–'+b+' '+(x.away===team?'@ '+x.home:'vs '+x.away);}),
         upside:clean(read?.player_upside),risk:clean(read?.watch_out),path:clean(read?.keys_to_compete),
-        injuries:injuries.slice(0,2).map(x=>x.player+' '+(x.reported_status||x.status))};
+        pros:list(read?.pros),cons:list(read?.cons),
+        injuries:injuries.slice(0,2).map(x=>x.player+' '+(x.reported_status||x.status)),
+        injuryDetails:injuries.map(x=>({text:x.player+' '+(x.reported_status||x.status),url:x.source_url}))};
       return {team,...calculated,...(q?.form?.[team]||{})};
     }
     const matches=(history?.last_10||[]).filter(x=>((x.away===game.away&&x.home===game.home)||(x.home===game.away&&x.away===game.home))&&before(x.date)&&num(x.away_score)&&num(x.home_score)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
