@@ -29,10 +29,12 @@ jobs:
         with:
           node-version: '22'
       - name: Test statistical coverage and integrity
+        id: integrity
         run: python -m unittest discover -s tests -p test_wto_stat_recovery.py -v
       - name: Existing WTO regression suite
         run: node --test tests/*.test.mjs tests/*.test.cjs
       - name: Download and reconcile real data (review only)
+        if: ${{ !cancelled() && steps.integrity.outcome == 'success' }}
         env:
           TARGET_WEEK: ${{ inputs.week || 14 }}
         run: |
