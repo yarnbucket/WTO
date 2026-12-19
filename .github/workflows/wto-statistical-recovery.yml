@@ -5,6 +5,7 @@ on:
       - '.github/workflows/wto-statistical-recovery.yml'
       - 'scripts/wto_stat_recovery.py'
       - 'tests/test_wto_stat_recovery.py'
+      - 'wto-player-leaders-2026.json'
   workflow_dispatch:
     inputs:
       week:
