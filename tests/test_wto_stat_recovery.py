@@ -66,6 +66,33 @@ class RecoveryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"duplicate"):
             r.build(l,s,p+[p[0]],t,2)
 
+    def test_identity_exact_crosswalk_and_conflicts(self):
+        l,s,p,t=example()
+        c=r.build(l,s,p,t,2)
+        canonical={"league_position_snapshots":[{"scopes":{"LEAGUE":{"QB":[{"player":"BUFQB","player_id":"123"}]}}}],
+                   "conference_position_snapshots":[]}
+        ids=[{"gsis_id":"BUFQB","espn_id":"123","display_name":"BUFQB"},
+             {"gsis_id":"NEQB","espn_id":"456","display_name":"NEQB"}]
+        result=r.identity_review(c,ids,canonical)
+        self.assertEqual((result["required"],result["mapped"],result["historical_confirmed"]),(2,2,1))
+        self.assertEqual(result["status"],"crosswalk_complete")
+        ids[0]["espn_id"]="999"
+        self.assertEqual(r.identity_review(c,ids,canonical)["issues"][0]["reason"],"historical_espn_conflict")
+        ids[0]["espn_id"]="456"
+        result=r.identity_review(c,ids,canonical)
+        self.assertEqual(result["mapped"],0)
+        self.assertTrue(any(x["reason"]=="duplicate_espn" for x in result["issues"]))
+        self.assertEqual(r.identity_review(c,[],canonical)["mapped"],0)
+
+    def test_multi_team_splits(self):
+        l,s,p,t=example()
+        p[2]["player_id"]="NEQB"
+        p[2]["player_display_name"]="NEQB"
+        c=r.build(l,s,p,t,2)
+        split=c["review"]["multi_team_splits"]["NEQB"]
+        self.assertEqual({x["team"]:x["stats"]["passingYards"] for x in split},{"BUF":200,"NE":300})
+        self.assertEqual(c["cumulative"]["LEAGUE"]["QB"][0]["stats"]["passingYards"],500)
+
     def test_digest_checks(self):
         import hashlib
         payload=b"test"
