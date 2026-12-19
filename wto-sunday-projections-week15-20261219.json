@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 15,
+  "date": "2026-12-20",
+  "captured_at": "2026-12-19T23:47:00Z",
+  "market_as_of": "2026-12-19T14:07:00Z",
+  "market_timestamp_type": "article_publication_not_native_quote",
+  "market_provider": "DraftKings via CBS Sports",
+  "market_source_url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-spreads-totals/",
+  "model_version": "wto-points-recovered-baseline-v1",
+  "through_week": 14,
+  "training_final_count": 208,
+  "projection_source": "wto-ex-week15-20261215.json",
+  "provenance": {
+    "ledger_commit": "87ea4a3dbdebf9d1fff2d40e46ed22a3cc846005",
+    "ledger_blob": "b0162be74aba0266d95ab0162407ddfcff7822e2",
+    "generator_commit": "6fa866bd64df3c97e2058c41c73f4f440e7dc289",
+    "generator_blob": "e6d1e938e3f16c0cf9f4555db799a7be60996710",
+    "probability_blob": "810afc2c540d0eca7a6d18da955ed5c6fd3a5103",
+    "points_model_blob": "426eb12c12b36806e56deccddb124ddba3e947fb",
+    "schedule": "https://www.nfl.com/schedules/2026/by-week/week-15",
+    "training_final_count": 208
+  },
+  "limitations": [
+    "Directional score comparisons only; not canonical forecast locks or graded picks.",
+    "Market lines from the Dec 19 9:07 AM ET published board, not live quotations.",
+    "Two rounded ties have no official winner; raw-score lean is descriptive only.",
+    "No additional injury or weather point adjustments."
+  ],
+  "games": [
+    {
+      "game_id": "2026-W15-ATL-WAS",
+      "away": "ATL",
+      "home": "WAS",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 19,
+        "home_score": 24,
+        "winner": "WAS",
+        "win_probability": 0.671,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-ATL-WAS-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "WAS",
+        "spread": -6,
+        "total": 40.5
+      },
+      "direction": {
+        "spread": "ATL +6",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-BAL-PIT",
+      "away": "BAL",
+      "home": "PIT",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 18,
+        "home_score": 25,
+        "winner": "PIT",
+        "win_probability": 0.731,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-BAL-PIT-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "PIT",
+        "spread": -3,
+        "total": 39.5
+      },
+      "direction": {
+        "spread": "PIT -3",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-CIN-CAR",
+      "away": "CIN",
+      "home": "CAR",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 31,
+        "home_score": 27,
+        "winner": "CIN",
+        "win_probability": 0.639,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-CIN-CAR-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "CIN",
+        "spread": -3.5,
+        "total": 54.5
+      },
+      "direction": {
+        "spread": "CIN -3.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-CLE-NYG",
+      "away": "CLE",
+      "home": "NYG",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 20,
+        "home_score": 20,
+        "winner": null,
+        "win_probability": null,
+        "raw_lean": "NYG",
+        "raw_scores": {
+          "away": 19.785508241758244,
+          "home": 20.253090659340657
+        },
+        "status": "rounded_tie_no_official_winner",
+        "original_generated_at": null,
+        "original_revision_id": null
+      },
+      "market": {
+        "favorite": "NYG",
+        "spread": -2.5,
+        "total": 39.5
+      },
+      "direction": {
+        "spread": "CLE +2.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-IND-TEN",
+      "away": "IND",
+      "home": "TEN",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 25,
+        "home_score": 24,
+        "winner": "IND",
+        "win_probability": 0.536,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-IND-TEN-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "TEN",
+        "spread": -1.5,
+        "total": 47.5
+      },
+      "direction": {
+        "spread": "IND +1.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-JAX-HOU",
+      "away": "JAX",
+      "home": "HOU",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 25,
+        "home_score": 19,
+        "winner": "JAX",
+        "win_probability": 0.702,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-JAX-HOU-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "JAX",
+        "spread": -3,
+        "total": 47.5
+      },
+      "direction": {
+        "spread": "JAX -3",
+        "total": "UNDER"
+      }
+    },
+    {
+      "game_id": "2026-W15-MIA-GB",
+      "away": "MIA",
+      "home": "GB",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 16,
+        "home_score": 27,
+        "winner": "GB",
+        "win_probability": 0.75,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-MIA-GB-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "GB",
+        "spread": -13.5,
+        "total": 42.5
+      },
+      "direction": {
+        "spread": "MIA +13.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-NO-TB",
+      "away": "NO",
+      "home": "TB",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "projection": {
+        "away_score": 20,
+        "home_score": 27,
+        "winner": "TB",
+        "win_probability": 0.731,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-NO-TB-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "TB",
+        "spread": -6.5,
+        "total": 44.5
+      },
+      "direction": {
+        "spread": "TB -6.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-NYJ-ARI",
+      "away": "NYJ",
+      "home": "ARI",
+      "kickoff": "2026-12-20T16:05:00-05:00",
+      "projection": {
+        "away_score": 25,
+        "home_score": 22,
+        "winner": "NYJ",
+        "win_probability": 0.606,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-NYJ-ARI-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "NYJ",
+        "spread": -3.5,
+        "total": 44.5
+      },
+      "direction": {
+        "spread": "ARI +3.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-DAL-LAR",
+      "away": "DAL",
+      "home": "LAR",
+      "kickoff": "2026-12-20T16:25:00-05:00",
+      "projection": {
+        "away_score": 24,
+        "home_score": 30,
+        "winner": "LAR",
+        "win_probability": 0.702,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-DAL-LAR-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "LAR",
+        "spread": -3.5,
+        "total": 51.5
+      },
+      "direction": {
+        "spread": "LAR -3.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-DEN-LV",
+      "away": "DEN",
+      "home": "LV",
+      "kickoff": "2026-12-20T16:25:00-05:00",
+      "projection": {
+        "away_score": 29,
+        "home_score": 23,
+        "winner": "DEN",
+        "win_probability": 0.702,
+        "raw_lean": null,
+        "raw_scores": null,
+        "status": "original_verified_reproduction",
+        "original_generated_at": "2026-12-15T19:46:50.284Z",
+        "original_revision_id": "2026-W15-DEN-LV-baseline-recovery-2026-12-15T19:46:50.284Z"
+      },
+      "market": {
+        "favorite": "DEN",
+        "spread": -5.5,
+        "total": 44.5
+      },
+      "direction": {
+        "spread": "DEN -5.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W15-DET-MIN",
+      "away": "DET",
+      "home": "MIN",
+      "kickoff": "2026-12-20T20:20:00-05:00",
+      "projection": {
+        "away_score": 20,
+        "home_score": 20,
+        "winner": null,
+        "win_probability": null,
+        "raw_lean": "MIN",
+        "raw_scores": {
+          "away": 19.574885531135532,
+          "home": 20.374519230769234
+        },
+        "status": "rounded_tie_no_official_winner",
+        "original_generated_at": null,
+        "original_revision_id": null
+      },
+      "market": {
+        "favorite": "MIN",
+        "spread": -3.5,
+        "total": 46.5
+      },
+      "direction": {
+        "spread": "DET +3.5",
+        "total": "UNDER"
+      }
+    }
+  ]
+}

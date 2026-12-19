@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v166-score-outcome-directions';
+const CACHE = 'wto-shell-v167-sunday-projection-board';
 
 const SHELL = [
   './',
@@ -18,6 +18,7 @@ const SHELL = [
   './wto-team-betting-2026.json',
   './wto-game-insights-2026.json',
   './wto-game-time-research-2026.json',
+  './wto-sunday-projections-week15-20261219.json',
   './wto-ui-lib.js',
   './ff26-nfl-lines-2026.json',
   './wto-player-leaders-2026.json',

@@ -396,6 +396,17 @@ body[data-theme]:not([data-theme="classic"]) .summary-screen{background-color:va
 @media(max-width:320px){.game-time-quick-picks{grid-template-columns:1fr}}
 @media(max-width:340px){.game-time-teams{grid-template-columns:1fr}}
 
+
+.sunday-projection-board{border:1px solid var(--gold);margin:12px 0;padding:12px;border-radius:8px;color:var(--text,#f8f0dd);background:var(--card,#10271c);font-size:13px;line-height:1.35}
+.sunday-projection-board summary{font-family:Anton,sans-serif;color:var(--gold);cursor:pointer;letter-spacing:.5px;font-size:16px}
+.sunday-projection-board h3{font-size:14px;color:var(--gold);margin:12px 0 4px}
+.sunday-projection-board table{width:100%;border-collapse:collapse;table-layout:fixed}
+.sunday-projection-board th,.sunday-projection-board td{text-align:left;padding:6px 3px;overflow-wrap:anywhere;border-bottom:1px solid rgba(188,160,96,.35);vertical-align:top}
+.sunday-projection-board th:first-child{width:36%}.sunday-projection-board th:nth-child(2){width:24%}.sunday-projection-board th:nth-child(3){width:19%}
+.sunday-projection-board td small{display:block;opacity:.8;font-size:11px}
+.sunday-projection-board a{color:var(--gold)}
+.sunday-matchup-snapshot{border:1px solid var(--gold);border-radius:6px;padding:8px;margin:8px 0;font-size:13px;line-height:1.4}
+.sunday-matchup-snapshot b{color:var(--gold)}.sunday-matchup-snapshot small{font-size:11px}
 </style>
 
 <style>
@@ -789,6 +800,7 @@ body:has(#wtoUpdateNotice) .wto-christmas-flight{animation-play-state:paused!imp
 </section>
 <section class="summary-panel"><h2 id="summaryGlanceTitle">WEEK AT A GLANCE</h2><div id="summaryMeters"></div></section>
 <section class="summary-panel summary-completed"><h2><span class="summary-completed-title"><span>COMPLETED GAMES</span><button type="button" class="summary-readme-trigger" id="wtoReadmeButton" aria-label="What does WTO do?" aria-haspopup="dialog" onclick="openWtoReadme()"><span class="readme-football-spin" aria-hidden="true">🏈</span></button></span><strong><em id="summaryCompleted">0</em> GAMES / <em id="summaryScheduled">0</em> GAMES</strong></h2><div class="summary-completion-track" role="progressbar" aria-label="Completed games" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="summaryCompletionTrack"><span id="summaryCompletionFill"></span></div><div class="summary-completion-label"><strong id="summaryCompletionPct">0%</strong> COMPLETE</div></section>
+<div id="sundayProjectionBoard" hidden></div>
 <button class="summary-open" onclick="openTracker()">VIEW WEEK MATCHUPS →</button>
 <button class="summary-open" onclick="openMySlip()">MY PICKS ★</button>
 <a class="summary-open" href="./wto-audit.html" style="display:block;text-align:center;text-decoration:none" aria-label="Open read-only historical prediction audit">📊 HISTORICAL AUDIT</a>
@@ -954,7 +966,53 @@ function refreshScopeTeamTrends(mode){
 function openScopeInfo(scope){returnScroll=scrollY;listView.classList.add('hidden');detailView.classList.add('active');delete detailView.dataset.gameId;delete detailView.dataset.team;detailView.dataset.scope=scope;history.pushState({scope},'',`#scope-${scope}`);scrollTo(0,0);renderScopeInfo(scope)}
 function renderScopeInfo(scope,mode=summarySeasonMode?'season':'through'){const result=playerScopeLeaders(scope,current);detailView.innerHTML=`<div class="detail-head"><button class="back-btn" onclick="closeTeamInfo()">&larr; BACK TO SUMMARY</button></div><div class="detail-body"><div class="scope-info-hero"><span>INFO</span><h1>${esc(summaryScopeLabel(scope))}</h1><p>Verified leaders through Week ${result.week}</p></div>${scopeStandingsHtml(scope)}${divisionComparisonHtml(scope)}<div class="detail-section"><h2>Top Players</h2>${scopeTopPlayersHtml(scope,current)}</div>${scopeTeamTrendsHtml(scope,mode)}</div>`}
 let firstExecutiveRender=true;
+
+let sundayProjectionBoard=null;
+function validateSundayProjectionBoard(b,games){
+ if(!b||b.schema_version!==1||b.season!==2026||b.week!==15||b.date!=='2026-12-20'||!Array.isArray(b.games)||b.games.length!==12)return null;
+ const date=Date.parse(b.captured_at),market=Date.parse(b.market_as_of);
+ if(!Number.isFinite(date)||!Number.isFinite(market)||market>date||!/^https:\/\/www\.cbssports\.com\//.test(b.market_source_url||''))return null;
+ const seen=new Set();
+ for(const row of b.games){
+  const g=games.find(x=>x.id===row.game_id),p=row.projection,m=row.market,d=row.direction,kick=Date.parse(row.kickoff);
+  if(!g||g.away!==row.away||g.home!==row.home||Date.parse(g.kickoff)!==kick||date>=kick||!row.kickoff.startsWith(b.date)||seen.has(row.game_id)||![row.away,row.home].includes(m?.favorite)||!Number.isFinite(m.spread)||m.spread>0||!Number.isFinite(m.total)||m.total<=0||!Number.isInteger(p?.away_score)||!Number.isInteger(p?.home_score)||p.away_score<0||p.home_score<0)return null;
+  seen.add(row.game_id);
+  const winner=p.away_score===p.home_score?null:p.away_score>p.home_score?row.away:row.home;
+  if(p.winner!==winner||(!winner&&(![row.away,row.home].includes(p.raw_lean)||p.status!=='rounded_tie_no_official_winner'))|| (winner&&p.status!=='original_verified_reproduction'))return null;
+  const gap=(m.favorite===row.away?p.away_score-p.home_score:p.home_score-p.away_score)-Math.abs(m.spread);
+  const ats=gap===0?'PUSH':gap>0?m.favorite+' -'+Math.abs(m.spread):(m.favorite===row.away?row.home:row.away)+' +'+Math.abs(m.spread);
+  const total=p.away_score+p.home_score===m.total?'PUSH':p.away_score+p.home_score>m.total?'OVER':'UNDER';
+  if(d?.spread!==ats||d?.total!==total)return null;
+ }
+ return b;
+}
+function sundayBoardHtml(b){
+ if(!b)return '';
+ const esc=safeText;
+ const sections=[['1:00 PM ET',13,0],['4:05 PM ET',16,5],['4:25 PM ET',16,25],['8:20 PM ET',20,20]];
+ const winner=p=>p.winner||('NO PICK ('+p.raw_lean+' lean)');
+ const line=r=>esc(r.market.favorite)+' '+esc(r.market.spread)+' / '+esc(r.market.total);
+ const row=r=>'<tr><td><b>'+esc(r.away)+' @ '+esc(r.home)+'</b><small>'+esc(r.projection.away_score)+'–'+esc(r.projection.home_score)+' · '+line(r)+'</small></td><td>'+esc(winner(r.projection))+'</td><td>'+esc(r.direction.spread)+'</td><td>'+esc(r.direction.total)+' '+esc(r.market.total)+'</td></tr>';
+ return '<details class="sunday-projection-board"><summary>W15 SUNDAY PROJECTIONS · 12 GAMES</summary><p>Dec 20 · Saved score-based comparison · '+esc(b.market_provider)+' · Dec 19, 9:07 AM ET</p>'+
+ sections.map(([label,h,m])=>{const suffix='T'+String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');return '<h3>'+label+'</h3><div class="sunday-board-scroll"><table><thead><tr><th>Matchup / score / line</th><th>Winner</th><th>ATS</th><th>Total</th></tr></thead><tbody>'+b.games.filter(r=>r.kickoff.includes(suffix)).map(row).join('')+'</tbody></table></div>'}).join('')+
+ '<p><small>Two 20–20 rounded scores have no official winner; raw leans shown. No additional injury/weather adjustment. Snapshot only, not live or graded picks.</small> <a href="'+esc(b.market_source_url)+'" target="_blank" rel="noopener">Market source</a> · <a href="./wto-ex-week15-20261215.json" target="_blank" rel="noopener">Original projections</a></p></details>';
+}
+function renderSundayProjectionBoard(){
+ const node=document.getElementById('sundayProjectionBoard');
+ if(!node)return;
+ const visible=Number(current)===15&&sundayProjectionBoard;
+ node.hidden=!visible;
+ if(visible&&!node.firstElementChild)node.innerHTML=sundayBoardHtml(sundayProjectionBoard);
+}
+function sundayMatchupSnapshot(g){
+ const b=sundayProjectionBoard,r=b?.games.find(x=>x.game_id===g.id);
+ if(!r)return '';
+ const p=r.projection,m=r.market,d=r.direction;
+ return '<div class="sunday-matchup-snapshot"><b>SUNDAY BOARD · Dec 19 snapshot</b><div>'+safeText(g.away)+' '+p.away_score+'–'+p.home_score+' '+safeText(g.home)+' · '+safeText(p.winner||('NO PICK ('+p.raw_lean+' lean)'))+'</div><div>ATS '+safeText(d.spread)+' · '+safeText(d.total)+' '+m.total+'</div><small>DraftKings via CBS Sports · 9:07 AM ET · Archived comparison</small></div>';
+}
+
 function renderExecutive(fillDelay=0){
+  renderSundayProjectionBoard();
   summaryMeters.style.setProperty("--meter-fill-delay",(firstExecutiveRender?5:fillDelay)+"s");firstExecutiveRender=false;
   const meterGames=summarySeasonMode?Object.values(data).flat():Object.entries(data).filter(([week])=>Number(week)<=current).flatMap(([,games])=>games);
   const completionGames=summarySeasonMode?Object.values(data).flat():(data[current]||[]),completionFinals=completionGames.filter(g=>g.status==='final'),stats=teamLeagueTotals(meterGames,summaryScopeMode),teamName=summaryScopeLabel(summaryScopeMode),scopeSelect=document.getElementById('summaryScope'),summaryTeamInfo=document.getElementById('summaryTeamInfo');
@@ -1017,7 +1075,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=166',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=167',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1546,7 +1604,7 @@ async function loadMatchupMore(id,wrap){
  panel.dataset.loaded='loading';panel.innerHTML='<p>Loading verified history…</p>';
  const [h,archive,research]=await Promise.all([loadHistory(),loadGameTimeOriginal(g),loadGameTimeResearch(g)]);
  g.history=h?historicalMatchup(g.away,g.home):null;const r=latestPregameInsight(id),f=r?.factor_summary;
- panel.innerHTML=(typeof WTOUI.gameTimeSummary==='function'?gameTimeSummaryHtml(g,r,archive,research):matchupPredictionHeader(g))+matchupArchiveSummary(g,g.history?.head_to_head||{})+`<details><summary>Current season trends</summary>${teamTrendHtml(g.away,g.week)}${teamTrendHtml(g.home,g.week)}</details><details><summary>Evidence &amp; verification</summary>${matchupWhyHtml(g)}<p>${safeText(f?.primary_risk||'Supporting risk evidence unavailable.')}</p><p>Checked: ${safeText(r?.verification_confirmation?.verified_at||r?.generated_at||'Unavailable')}</p>${latestMatchupEvidence(g)?`<p>Matchup stats through Week ${safeText(latestMatchupEvidence(g).through_week)} · <a href="${safeText(latestMatchupEvidence(g).source_urls[0])}" target="_blank" rel="noopener">ESPN game box sources</a></p>`:''}${verifiedEvidenceLinks(r,g)}</details>`;panel.dataset.loaded='true';
+ panel.innerHTML=sundayMatchupSnapshot(g)+(typeof WTOUI.gameTimeSummary==='function'?gameTimeSummaryHtml(g,r,archive,research):matchupPredictionHeader(g))+matchupArchiveSummary(g,g.history?.head_to_head||{})+`<details><summary>Current season trends</summary>${teamTrendHtml(g.away,g.week)}${teamTrendHtml(g.home,g.week)}</details><details><summary>Evidence &amp; verification</summary>${matchupWhyHtml(g)}<p>${safeText(f?.primary_risk||'Supporting risk evidence unavailable.')}</p><p>Checked: ${safeText(r?.verification_confirmation?.verified_at||r?.generated_at||'Unavailable')}</p>${latestMatchupEvidence(g)?`<p>Matchup stats through Week ${safeText(latestMatchupEvidence(g).through_week)} · <a href="${safeText(latestMatchupEvidence(g).source_urls[0])}" target="_blank" rel="noopener">ESPN game box sources</a></p>`:''}${verifiedEvidenceLinks(r,g)}</details>`;panel.dataset.loaded='true';
 }
 function teamScoringTrend(team,week){
  const games=Object.values(data).flat().filter(g=>g.status==='final'&&Number(g.week)<Number(week)&&(g.away===team||g.home===team)).sort((a,b)=>Date.parse(a.kickoff)-Date.parse(b.kickoff));
@@ -1773,7 +1831,7 @@ function scheduleSpiralPass(delay=650){
 
 function init(){bindWtoChristmasReturn();restoreWtoTheme();scheduleWtoChristmasGust();applyHomeBackground();scheduleSpiralPass(650);Object.keys(TEAM).sort((a,b)=>TEAM[a][0].localeCompare(TEAM[b][0])).forEach(team=>{const o=document.createElement('option');o.value=team;o.textContent=TEAM[team][0].toUpperCase();document.getElementById('summaryTeamOptions').appendChild(o)});WEEKS.forEach(w=>{const o=document.createElement('option');o.value=w.id;o.textContent=w.title;summaryWeek.appendChild(o)});summaryWeek.onchange=()=>summarySetWeek(summaryWeek.value);WEEKS.forEach(w=>{const b=document.createElement('button');b.className='week-chip';b.dataset.week=w.id;b.textContent=w.label;b.onclick=()=>choose(w.id);weekbar.appendChild(b)});render();loadJson()}
 function seasonMarketPair(g){if(g.status!=='final')return {favorite:g.market_favorite,spread:g.market_spread,total:g.market_total};const m=WTOUI.latestMarket(g);return {favorite:m.favorite,spread:m.spread,total:m.total};}
-async function loadJson(){try{await wtoWeatherVenuesReady;const [seasonResponse,playerResponse,insightResponse,highlightResponse]=await Promise.all([fetch('./ff26-nfl-lines-2026.json',{cache:'no-store'}),fetch('./wto-player-leaders-2026.json',{cache:'no-store'}),fetch('./wto-game-insights-2026.json',{cache:'no-store'}).catch(()=>null),fetch('./wto-weekly-highlights-2026.json',{cache:'no-store'}).catch(()=>null)]);if(!seasonResponse.ok)throw Error('Season data unavailable');const j=await seasonResponse.json();if(highlightResponse?.ok){weeklyHighlights=await highlightResponse.json()}if(playerResponse.ok){const playerData=await playerResponse.json();playerLeaderSnapshots=playerData.snapshots||[];positionLeaderSnapshots=playerData.conference_position_snapshots||[];leaguePositionLeaderSnapshots=playerData.league_position_snapshots||[]}if(insightResponse?.ok){const insightData=await insightResponse.json(),insightGames=(insightData.weeks||[]).flatMap(w=>w.games||[]);gameInsights=new Map(insightGames.map(g=>[g.game_id,g.revisions||[]]));gameMatchupEvidence=new Map(insightGames.map(g=>[g.game_id,g.matchup_evidence_snapshots||[]]));gamePostgameReviews=new Map(insightGames.filter(g=>g.postgame_review).map(g=>[g.game_id,g.postgame_review]))}for(const w of j.weeks||[]){data[w.week]=(w.games||[]).map(g=>({id:g.game_id,kickoff:g.kickoff_et,kickoff_weather:g.kickoff_weather??null,venue:g.venue??null,neutral_site:!!g.neutral_site,kickoff_time_tbd:!!g.kickoff_time_tbd,day:g.kickoff_time_tbd?'Week 18':new Date(g.kickoff_et).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'America/New_York'}),time:g.kickoff_time_tbd?'TBD':new Date(g.kickoff_et).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'}),week:w.week,marketAsOf:g.market_as_of,priceProvider:g.price_provider,awayMoneyline:g.away_moneyline,homeMoneyline:g.home_moneyline,tv:g.tv??g.broadcast??null,away:g.away,home:g.home,status:g.status,awayScore:g.away_score,homeScore:g.home_score,combinedPoints:g.combined_points,...seasonMarketPair(g),closingFavorite:g.closing_favorite??g.grading_favorite,closingSpread:g.closing_spread??g.grading_spread,closingTotal:g.closing_total??g.grading_total,gradingFavorite:g.grading_favorite,gradingSpread:g.grading_spread,gradingTotal:g.grading_total,gradingProvider:g.grading_provider,gradingMarketAsOf:g.grading_market_as_of,isVerifiedClose:Boolean(g.closing_favorite&&g.closing_spread!=null&&g.closing_total!=null),lineLabel:g.closing_favorite&&g.closing_spread!=null&&g.closing_total!=null?'Closing':'Last Verified',closingAwaySpreadPrice:g.closing_away_spread_price,closingHomeSpreadPrice:g.closing_home_spread_price,closingOverPrice:g.closing_over_price,closingUnderPrice:g.closing_under_price,currentFavorite:g.current_favorite??g.market_favorite,openingFavorite:g.opening_favorite,openingSpread:g.opening_spread,openingTotal:g.opening_total,currentSpread:g.current_spread??g.market_spread,currentTotal:g.current_total??g.market_total,closingSpread:g.closing_spread,closingTotal:g.closing_total,awaySpreadPrice:g.away_spread_price??g.spread_price_away,homeSpreadPrice:g.home_spread_price??g.spread_price_home,overPrice:g.over_price??g.total_price_over,underPrice:g.under_price??g.total_price_under,ats:g.ats_winner,ou:g.total_result,boxScore:g.box_score,badges:g.badges||g.history_badges,specialBadges:g.special_badges||[],overtime:Boolean(g.went_to_overtime),scorigami:Boolean(g.scorigami),divisional:NFL_GROUP[g.away]?.join('-')===NFL_GROUP[g.home]?.join('-'),history:g.matchup_history||null}))}updated.textContent=`UPD ${new Date(j.updated_at).toLocaleDateString('en-US',{month:'numeric',day:'numeric',year:'2-digit'})}`;if(!userSelectedWeek){current=defaultWeekForDate();}render()}catch(e){error.style.display='block';error.textContent='Season data could not be loaded. Please refresh.'}}
+async function loadJson(){try{await wtoWeatherVenuesReady;const [seasonResponse,playerResponse,insightResponse,highlightResponse,sundayResponse]=await Promise.all([fetch('./ff26-nfl-lines-2026.json',{cache:'no-store'}),fetch('./wto-player-leaders-2026.json',{cache:'no-store'}),fetch('./wto-game-insights-2026.json',{cache:'no-store'}).catch(()=>null),fetch('./wto-weekly-highlights-2026.json',{cache:'no-store'}).catch(()=>null),fetch('./wto-sunday-projections-week15-20261219.json',{cache:'no-store'}).catch(()=>null)]);if(!seasonResponse.ok)throw Error('Season data unavailable');const j=await seasonResponse.json();if(highlightResponse?.ok){weeklyHighlights=await highlightResponse.json()}if(playerResponse.ok){const playerData=await playerResponse.json();playerLeaderSnapshots=playerData.snapshots||[];positionLeaderSnapshots=playerData.conference_position_snapshots||[];leaguePositionLeaderSnapshots=playerData.league_position_snapshots||[]}if(insightResponse?.ok){const insightData=await insightResponse.json(),insightGames=(insightData.weeks||[]).flatMap(w=>w.games||[]);gameInsights=new Map(insightGames.map(g=>[g.game_id,g.revisions||[]]));gameMatchupEvidence=new Map(insightGames.map(g=>[g.game_id,g.matchup_evidence_snapshots||[]]));gamePostgameReviews=new Map(insightGames.filter(g=>g.postgame_review).map(g=>[g.game_id,g.postgame_review]))}for(const w of j.weeks||[]){data[w.week]=(w.games||[]).map(g=>({id:g.game_id,kickoff:g.kickoff_et,kickoff_weather:g.kickoff_weather??null,venue:g.venue??null,neutral_site:!!g.neutral_site,kickoff_time_tbd:!!g.kickoff_time_tbd,day:g.kickoff_time_tbd?'Week 18':new Date(g.kickoff_et).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'America/New_York'}),time:g.kickoff_time_tbd?'TBD':new Date(g.kickoff_et).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'}),week:w.week,marketAsOf:g.market_as_of,priceProvider:g.price_provider,awayMoneyline:g.away_moneyline,homeMoneyline:g.home_moneyline,tv:g.tv??g.broadcast??null,away:g.away,home:g.home,status:g.status,awayScore:g.away_score,homeScore:g.home_score,combinedPoints:g.combined_points,...seasonMarketPair(g),closingFavorite:g.closing_favorite??g.grading_favorite,closingSpread:g.closing_spread??g.grading_spread,closingTotal:g.closing_total??g.grading_total,gradingFavorite:g.grading_favorite,gradingSpread:g.grading_spread,gradingTotal:g.grading_total,gradingProvider:g.grading_provider,gradingMarketAsOf:g.grading_market_as_of,isVerifiedClose:Boolean(g.closing_favorite&&g.closing_spread!=null&&g.closing_total!=null),lineLabel:g.closing_favorite&&g.closing_spread!=null&&g.closing_total!=null?'Closing':'Last Verified',closingAwaySpreadPrice:g.closing_away_spread_price,closingHomeSpreadPrice:g.closing_home_spread_price,closingOverPrice:g.closing_over_price,closingUnderPrice:g.closing_under_price,currentFavorite:g.current_favorite??g.market_favorite,openingFavorite:g.opening_favorite,openingSpread:g.opening_spread,openingTotal:g.opening_total,currentSpread:g.current_spread??g.market_spread,currentTotal:g.current_total??g.market_total,closingSpread:g.closing_spread,closingTotal:g.closing_total,awaySpreadPrice:g.away_spread_price??g.spread_price_away,homeSpreadPrice:g.home_spread_price??g.spread_price_home,overPrice:g.over_price??g.total_price_over,underPrice:g.under_price??g.total_price_under,ats:g.ats_winner,ou:g.total_result,boxScore:g.box_score,badges:g.badges||g.history_badges,specialBadges:g.special_badges||[],overtime:Boolean(g.went_to_overtime),scorigami:Boolean(g.scorigami),divisional:NFL_GROUP[g.away]?.join('-')===NFL_GROUP[g.home]?.join('-'),history:g.matchup_history||null}))}if(sundayResponse?.ok){try{sundayProjectionBoard=validateSundayProjectionBoard(await sundayResponse.json(),Object.values(data).flat());}catch(_){sundayProjectionBoard=null;}}updated.textContent=`UPD ${new Date(j.updated_at).toLocaleDateString('en-US',{month:'numeric',day:'numeric',year:'2-digit'})}`;if(!userSelectedWeek){current=defaultWeekForDate();}render()}catch(e){error.style.display='block';error.textContent='Season data could not be loaded. Please refresh.'}}
 init();
 </script>
 
