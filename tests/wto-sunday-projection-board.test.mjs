@@ -38,3 +38,13 @@ test('board renders all twelve matchups and separates raw winner leans from offi
  assert.match(html,/sundayMatchupSnapshot\(g\)\+/);
  assert.match(html,/renderSundayProjectionBoard\(\)/);
 });
+test('weekly projection accuracy displays no percentage before graded results and compares weeks',()=>{
+ const a=JSON.parse(fs.readFileSync(new URL('wto-projection-board-accuracy-2026.json',root),'utf8'));
+ const pending=ctx.projectionAccuracyHtml(a);
+ assert.match(pending,/WTO PROJECTION ACCURACY/);assert.match(pending,/10 pending · 2 no pick/);assert.match(pending,/12 pending/);assert.doesNotMatch(pending,/0\.0%/);
+ const next=structuredClone(a.snapshots[0]);next.week=16;next.final_count=1;next.records.ats={wins:1,losses:0,pushes:0,pending:11,no_picks:0,win_pct:100};
+ a.snapshots.push(next);
+ const comparison=ctx.projectionAccuracyHtml(a);
+ assert.match(comparison,/W16/);assert.match(comparison,/W15/);assert.match(comparison,/100\.0%/);
+ next.records.ats.win_pct=99;assert.equal(ctx.projectionAccuracyHtml(a),'');
+});
