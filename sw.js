@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v163-cumulative-team-snapshot';
+const CACHE = 'wto-shell-v164-game-time-summary';
 
 const SHELL = [
   './',
@@ -17,6 +17,7 @@ const SHELL = [
   './wto-winter-stadium.jpg',
   './wto-team-betting-2026.json',
   './wto-game-insights-2026.json',
+  './wto-game-time-research-2026.json',
   './wto-ui-lib.js',
   './ff26-nfl-lines-2026.json',
   './wto-player-leaders-2026.json',
@@ -34,6 +35,7 @@ const SHELL = [
   './wto-ex-week12-20261126.json',
   './wto-ex-week13-20261206.json',
   './wto-ex-week14-20261213.json',
+  './wto-ex-week15-20261215.json',
   './wto-division-read.js?v=58',
   './wto-slip-lib.js?v=117',
   './wto-slip.js?v=132',

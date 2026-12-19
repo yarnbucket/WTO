@@ -134,5 +134,55 @@
     return {max,yTop,yBottom,xLeft,xRight,ticks,weekXs};
   }
 
-  root.WTOUI={latestMarket,marketOutcome,evaluatePredictionOutcome,selectOutcomeSummary,weatherView,compactRead,pickSummary,postgameBullets,scoringTrendAxis};
+
+  // Descriptive pregame read; never writes forecasts or calculates new betting leans.
+  function gameTimeSummary(game, priorGames, revision, archive, history, now=Date.now(), research=null){
+    const kickoff=Date.parse(game?.kickoff),cutoff=Math.min(kickoff,Number(now));
+    const before=value=>Number.isFinite(Date.parse(value))&&Date.parse(value)<cutoff;
+    const teams=[game.away,game.home],num=x=>typeof x==='number'&&Number.isFinite(x);
+    const validProjection=p=>p&&num(p.away_score)&&num(p.home_score)&&p.away_score>=0&&p.home_score>=0&&(teams.includes(p.winner)||p.winner==='NO EDGE');
+    const r=before(revision?.generated_at)?revision:null;
+    const original=archive?.season===2026&&Number(archive.week)===Number(game.week)&&Number(archive.through_week)<Number(game.week)
+      ?(archive.games||[]).find(x=>x.game_id===game.id&&x.away===game.away&&x.home===game.home&&Date.parse(x.kickoff)===kickoff&&before(x.projection_generated_at)&&validProjection(x.projection)):null;
+    const q=research?.season===2026&&Number(research.week)===Number(game.week)&&research.game_id===game.id&&research.away===game.away&&research.home===game.home&&Date.parse(research.kickoff)===kickoff&&before(research.captured_at)?research:null;
+    const canonical=validProjection(r?.independent_projection);
+    const p=canonical?r.independent_projection:original?.projection;
+    const projection=p?{away:p.away_score,home:p.home_score,winner:p.winner,probability:num(p.win_probability)&&p.win_probability>=0&&p.win_probability<=1?p.win_probability:null,
+      confidence:canonical?r.confidence:null,kind:canonical?'Saved pregame projection':'Archived original baseline',asOf:canonical?(r.original_projection_generated_at||r.generated_at):original.projection_generated_at}:null;
+    const m=r?.market_comparison, markets=[];
+    function addMarket(x,kind){if(x&&teams.includes(x.favorite)&&num(x.spread)&&num(x.total)&&x.total>0&&before(x.asOf))markets.push({...x,kind});}
+    addMarket(m&&{favorite:m.favorite,spread:m.spread,total:m.total,asOf:m.market_as_of,provider:m.provider,awayML:m.away_moneyline,homeML:m.home_moneyline},'Saved comparison');
+    addMarket(q?.market&&{...q.market,asOf:q.market.as_of},'Researched market snapshot');
+    addMarket(original&&{favorite:original.market?.favorite,spread:original.market?.spread,total:original.market?.total,asOf:original.market_as_of,provider:original.market_provider,awayML:original.market?.away_moneyline,homeML:original.market?.home_moneyline},'Archived market');
+    // Only use the timestamp paired with the same ledger market; closing lines have their own capture.
+    if(game.status==='scheduled')addMarket({favorite:game.favorite,spread:game.spread,total:game.total,asOf:game.marketAsOf,provider:game.priceProvider,awayML:game.awayMoneyline,homeML:game.homeMoneyline},'Last verified ledger market');
+    const market=markets.sort((a,b)=>Date.parse(b.asOf)-Date.parse(a.asOf))[0]||null;
+    const comparison=canonical&&market&&m&&before(m.market_as_of)&&market.favorite===m.favorite&&market.spread===m.spread&&market.total===m.total&&Date.parse(m.market_as_of)===Date.parse(market.asOf)?m:null;
+    const completed=(priorGames||[]).filter(x=>x.id!==game.id&&x.status==='final'&&Number(x.week)<Number(game.week)&&before(x.kickoff)&&num(x.awayScore)&&num(x.homeScore));
+    function form(team){
+      const rows=completed.filter(x=>x.away===team||x.home===team).sort((a,b)=>Date.parse(b.kickoff)-Date.parse(a.kickoff));
+      const scores=x=>x.away===team?[x.awayScore,x.homeScore]:[x.homeScore,x.awayScore];
+      function record(xs){if(!xs.length)return null;let w=0,l=0,t=0;for(const x of xs){const [a,b]=scores(x);if(a>b)w++;else if(a<b)l++;else t++;}return w+'–'+l+(t?'–'+t:'');}
+      const last=rows.slice(0,5),mean=i=>last.length?(last.reduce((sum,x)=>sum+scores(x)[i],0)/last.length).toFixed(1):null;
+      const read=q?.team_reads?.[team]||r?.team_reads?.[team], clean=x=>typeof x==='string'&&x.trim()&&!/unverified|unavailable|not (?:fully )?(?:verified|confirmed)/i.test(x)?x.trim():null;
+      const injuries=(q?.injuries||r?.injuries||[]).filter(x=>x.team===team&&before(x.verified_at)&&/^https:\/\//i.test(x.source_url||'')&&x.player&&(x.reported_status||x.status));
+      const calculated={record:record(rows),recent:record(last),count:last.length,points:mean(0),allowed:mean(1),results:last.map(x=>{const [a,b]=scores(x);return (a>b?'W':a<b?'L':'T')+' '+a+'–'+b+' '+(x.away===team?'@ '+x.home:'vs '+x.away);}),
+        upside:clean(read?.player_upside),risk:clean(read?.watch_out),path:clean(read?.keys_to_compete),
+        injuries:injuries.slice(0,2).map(x=>x.player+' '+(x.reported_status||x.status))};
+      return {team,...calculated,...(q?.form?.[team]||{})};
+    }
+    const matches=(history?.last_10||[]).filter(x=>((x.away===game.away&&x.home===game.home)||(x.home===game.away&&x.away===game.home))&&before(x.date)&&num(x.away_score)&&num(x.home_score)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+    const last=matches[0],wins=t=>matches.filter(x=>x.winner===t).length;
+    const homeMeetings=matches.filter(x=>x.home===game.home);
+    const archiveHistory=last?{last:last.away+' '+last.away_score+'–'+last.home_score+' '+last.home+' ('+last.date+')',
+      trend:game.away+' '+wins(game.away)+' wins · '+game.home+' '+wins(game.home)+' wins ('+matches.length+' archived meetings)',
+      venue:homeMeetings.length?game.home+' '+homeMeetings.filter(x=>x.winner===game.home).length+' wins in '+homeMeetings.length+' hosted meetings':null,
+      edge:wins(game.away)===wins(game.home)?'Even':wins(game.away)>wins(game.home)?game.away:game.home}:null;
+    return {projection,market,teams:teams.map(form),history:archiveHistory,research:q,
+      ats:comparison?.ats_lean??null,total:comparison?.total_lean??null,
+      sources:[...(q?.sources||[]),...(r?.sources||[])].filter(x=>before(x.checked_at)&&/^https:\/\//i.test(x.url||'')),
+      evidenceAsOf:r?.generated_at??null,archiveUsed:!!original,started:!(Number(now)<kickoff)};
+  }
+
+  root.WTOUI={gameTimeSummary,latestMarket,marketOutcome,evaluatePredictionOutcome,selectOutcomeSummary,weatherView,compactRead,pickSummary,postgameBullets,scoringTrendAxis};
 })(typeof globalThis!=='undefined'?globalThis:this);
