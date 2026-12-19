@@ -1,0 +1,245 @@
+{
+  "record_type": "weekly_statistical_closeout_recovery_checkpoint",
+  "checked_at": "2026-12-19T12:59:02.553Z",
+  "base_commit": "8e576585755cdf35e06e1c742b93497e3739566d",
+  "status": "incomplete_no_statistical_publication",
+  "latest_completed_week": 14,
+  "ledger_blob_sha": "35a9ae484a45a7a3462efb4f41ec46eb834fccfe",
+  "ledger_size_bytes": 4002473,
+  "ledger_size_verified": true,
+  "ledger_sha_recomputed": false,
+  "completed_games_through_week_14": 208,
+  "player_leaders_blob_sha": "76e04e096a6146aa7aef64273bb6ecd86023600b",
+  "weekly_highlights_blob_sha": "aceb78000cc43a62fabc2d4b3e32f6e2581dbba2",
+  "existing_snapshot_weeks": {
+    "snapshots": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      12,
+      13
+    ],
+    "league_position_snapshots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "conference_position_snapshots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  "missing_positional_weeks": [
+    14
+  ],
+  "missing_legacy_weeks": [
+    1,
+    4,
+    8,
+    9,
+    10,
+    11,
+    14
+  ],
+  "weeks": [
+    {
+      "week": 9,
+      "scheduled": 15,
+      "ledger_final": 15,
+      "highlight_status": "in_progress",
+      "highlight_final_count": 0,
+      "individual_game_coverage_verified": false,
+      "game_ids_requiring_individual_coverage": [
+        "2026-W09-JAX-BAL",
+        "2026-W09-CIN-ATL",
+        "2026-W09-CLE-NO",
+        "2026-W09-DAL-IND",
+        "2026-W09-DEN-CAR",
+        "2026-W09-DET-MIA",
+        "2026-W09-LAR-WAS",
+        "2026-W09-NYG-PHI",
+        "2026-W09-NYJ-KC",
+        "2026-W09-HOU-LAC",
+        "2026-W09-LV-SF",
+        "2026-W09-ARI-SEA",
+        "2026-W09-GB-NE",
+        "2026-W09-TB-CHI",
+        "2026-W09-BUF-MIN"
+      ]
+    },
+    {
+      "week": 10,
+      "scheduled": 14,
+      "ledger_final": 14,
+      "highlight_status": "in_progress",
+      "highlight_final_count": 0,
+      "individual_game_coverage_verified": false,
+      "game_ids_requiring_individual_coverage": [
+        "2026-W10-WAS-NYG",
+        "2026-W10-NE-DET",
+        "2026-W10-BUF-NYJ",
+        "2026-W10-CAR-NO",
+        "2026-W10-HOU-CLE",
+        "2026-W10-JAX-TEN",
+        "2026-W10-KC-ATL",
+        "2026-W10-MIA-IND",
+        "2026-W10-MIN-GB",
+        "2026-W10-LAR-ARI",
+        "2026-W10-SEA-LV",
+        "2026-W10-SF-DAL",
+        "2026-W10-PIT-CIN",
+        "2026-W10-LAC-BAL"
+      ]
+    },
+    {
+      "week": 11,
+      "scheduled": 13,
+      "ledger_final": 13,
+      "highlight_status": "in_progress",
+      "highlight_final_count": 0,
+      "individual_game_coverage_verified": false,
+      "game_ids_requiring_individual_coverage": [
+        "2026-W11-IND-HOU",
+        "2026-W11-ARI-KC",
+        "2026-W11-BAL-CAR",
+        "2026-W11-JAX-NYG",
+        "2026-W11-MIA-BUF",
+        "2026-W11-NO-CHI",
+        "2026-W11-TB-DET",
+        "2026-W11-TEN-DAL",
+        "2026-W11-NYJ-LAC",
+        "2026-W11-LV-DEN",
+        "2026-W11-PIT-PHI",
+        "2026-W11-MIN-SF",
+        "2026-W11-CIN-WAS"
+      ]
+    },
+    {
+      "week": 12,
+      "scheduled": 16,
+      "ledger_final": 16,
+      "highlight_status": "in_progress",
+      "highlight_final_count": 0,
+      "individual_game_coverage_verified": false,
+      "game_ids_requiring_individual_coverage": [
+        "2026-W12-GB-LAR",
+        "2026-W12-CHI-DET",
+        "2026-W12-PHI-DAL",
+        "2026-W12-KC-BUF",
+        "2026-W12-DEN-PIT",
+        "2026-W12-ATL-MIN",
+        "2026-W12-BAL-HOU",
+        "2026-W12-LV-CLE",
+        "2026-W12-NO-CIN",
+        "2026-W12-NYG-IND",
+        "2026-W12-NYJ-MIA",
+        "2026-W12-TEN-JAX",
+        "2026-W12-SEA-SF",
+        "2026-W12-WAS-ARI",
+        "2026-W12-NE-LAC",
+        "2026-W12-CAR-TB"
+      ]
+    },
+    {
+      "week": 13,
+      "scheduled": 14,
+      "ledger_final": 14,
+      "highlight_status": "in_progress",
+      "highlight_final_count": 0,
+      "individual_game_coverage_verified": false,
+      "game_ids_requiring_individual_coverage": [
+        "2026-W13-KC-LAR",
+        "2026-W13-SF-NYG",
+        "2026-W13-CIN-CLE",
+        "2026-W13-DET-ATL",
+        "2026-W13-GB-NO",
+        "2026-W13-JAX-CHI",
+        "2026-W13-LAC-TB",
+        "2026-W13-WAS-TEN",
+        "2026-W13-MIA-DEN",
+        "2026-W13-PHI-ARI",
+        "2026-W13-BUF-NE",
+        "2026-W13-CAR-MIN",
+        "2026-W13-HOU-PIT",
+        "2026-W13-DAL-SEA"
+      ]
+    },
+    {
+      "week": 14,
+      "scheduled": 15,
+      "ledger_final": 15,
+      "highlight_status": "in_progress",
+      "highlight_final_count": 0,
+      "individual_game_coverage_verified": false,
+      "game_ids_requiring_individual_coverage": [
+        "2026-W14-MIN-NE",
+        "2026-W14-ATL-CLE",
+        "2026-W14-CHI-MIA",
+        "2026-W14-DEN-NYJ",
+        "2026-W14-HOU-WAS",
+        "2026-W14-IND-PHI",
+        "2026-W14-NO-CAR",
+        "2026-W14-TB-BAL",
+        "2026-W14-TEN-DET",
+        "2026-W14-LAC-LV",
+        "2026-W14-KC-CIN",
+        "2026-W14-LAR-SF",
+        "2026-W14-NYG-SEA",
+        "2026-W14-BUF-GB",
+        "2026-W14-PIT-JAX"
+      ]
+    }
+  ],
+  "source_attempts": [
+    {
+      "url": "https://api.github.com/repos/nflverse/nflverse-data/releases/assets/905401512",
+      "outcome": "Metadata confirms 2026 weekly CSV asset, 6449167 bytes, SHA256 digest e9ddd87e38252fd5d10b1337767b2afe0cd5bc592e3e7939e3accec88c310422; no CSV bytes returned."
+    },
+    {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+      "outcome": "GitHub connector 404, web open inaccessible; not parsed."
+    },
+    {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv",
+      "outcome": "GitHub connector 404; not parsed."
+    },
+    {
+      "url": "https://static.clubs.nfl.com/image/upload/chargers/o34ausog4iya8v64jdc5",
+      "outcome": "Official Elias cumulative tables explicitly through Sunday December 13, incomplete without Monday."
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1797323065/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+      "outcome": "Official Monday PIT-JAX game book located; not fully reconciled to individual tables."
+    },
+    {
+      "url": "https://www.pro-football-reference.com/years/2026/week_14.htm",
+      "outcome": "Independent corroboration of broad league leaders; insufficient alone for all positions and scopes."
+    }
+  ],
+  "live_json_verified": false,
+  "automation_changes": "Existing Tuesday and Rolling Game-Day prompts amended to require independently publishable stats closeout and WTO HC freshness validation, existing schedules unchanged.",
+  "next_action": "Acquire complete verified week- and position-bounded individual player dataset, verify asset digest and per-game coverage against ledger, reconcile official Elias + Monday game book, recover Week 14 positional and legacy snapshots, then exact Weeks 9–14 highlights and missing legacy scopes, stage and validate immutable history, publish independently and re-read main/live. Do not fabricate or relabel stale snapshots."
+}
