@@ -1009,7 +1009,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=165',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=166',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1494,27 +1494,28 @@ function gameTimeSummaryHtml(g,r,archive,research){
  if(x.archiveUsed)links.push('<a href="./wto-ex-week15-20261215.json" target="_blank" rel="noopener">Original Week 15 archive</a>');
  links.push('<a href="https://www.nfl.com/schedules/2026/by-week/reg-'+Number(g.week)+'" target="_blank" rel="noopener">NFL schedule</a>');
  links.push('<a href="./ff26-nfl-lines-2026.json" target="_blank" rel="noopener">Prior results ledger</a>');
+ const quick=typeof WTOUI.gameTimeQuickRead==='function'?WTOUI.gameTimeQuickRead(g,x):{winner:p?.winner||'Unverified',ats:'Unverified',total:'Unverified',form:'',history:h?.edge};
  const full=
  '<div class="game-time-score">'+(p?esc(g.away)+' '+esc(p.away)+'–'+esc(p.home)+' '+esc(g.home):'Projection not verified')+'</div>'+
  '<small>'+(p?esc(p.kind)+' · '+esc(stamp(p.asOf))+(p.confidence?' · '+esc(p.confidence)+' confidence':''):'No saved pregame score')+'</small>'+
  '<div>'+pair+' · '+esc(g.day||'')+' '+esc(g.time||'')+' ET</div><div>'+esc(venue||'Venue unverified')+' · '+esc(q?.tv||g.tv||'TV unverified')+'</div>'+
  '<div class="game-time-market">'+market+'</div><small>'+(m?esc(m.kind)+' · '+esc(m.provider||'Provider unverified')+' · '+esc(stamp(m.asOf)):'No verified pregame market snapshot')+'</small>'+
- '<div class="game-time-bottom"><b>WTO lean:</b> '+esc(p?.winner||'Unverified')+(p?.probability!=null?' · '+Math.round(p.probability*100)+'% model estimate (uncalibrated)':'')+
- '<div>Spread: '+esc(x.ats||researchedComparison?.directional_spread||'Not verified')+' · Total: '+esc(x.total||researchedComparison?.directional_total||'Not verified')+'</div></div>'+
+ '<div class="game-time-bottom"><b>Projected winner:</b> '+esc(quick.winner)+(p?.probability!=null?' · '+Math.round(p.probability*100)+'% model estimate (uncalibrated)':'')+
+ '<div>Projected ATS: '+esc(quick.ats)+' · Projected total: '+esc(quick.total)+'</div><small>Saved model assessment: ATS '+esc(x.ats||researchedComparison?.directional_spread||'Not verified')+' · Total '+esc(x.total||researchedComparison?.directional_total||'Not verified')+'</small></div>'+
  (h?'<div><b>History:</b> '+esc(h.last)+' · '+esc(q?.series||h.trend)+'. Edge: '+esc(h.edge)+(q?.series?' (regular season)':' (2021–25 archive)')+'</div>':'<div>History: verified archive unavailable.</div>')+
  '<div class="game-time-teams">'+x.teams.map(team).join('')+'</div>'+
  '<small>'+(q?'Research captured '+esc(stamp(q.captured_at))+'. ':'')+esc(q?.expert_read||'Expert disagreement not verified.')+' '+esc(q?.limitations||'Final inactive list and all-time series not verified here.')+' '+(x.started?'Saved inputs only; no live forecast.':'Market is a timestamped snapshot, not a live quote.')+'</small>'+
  '<details><summary>Sources &amp; recent results</summary>'+x.teams.map(t=>'<p><b>'+esc(t.team)+'</b>: '+esc(t.results.join(' · ')||'Not verified')+'</p>').join('')+(h?.venue?'<p>Hosted-meeting trend: '+esc(h.venue)+'</p>':'')+'<p>'+links.join(' · ')+'</p></details>';
- const quick=typeof WTOUI.gameTimeQuickRead==='function'?WTOUI.gameTimeQuickRead(g,x):{winner:p?.winner||'Unverified',ats:x.ats||'Unverified',total:x.total||'Unverified',form:'',history:h?.edge};
  const cell=(label,value)=>'<div><small>'+esc(label)+'</small><b>'+esc(value)+'</b></div>';
  const marketShort=m?esc(m.favorite)+' '+esc(signed(m.spread))+' · O/U '+esc(m.total):'Market unverified';
  return '<section class="game-time-summary" aria-label="Game time summary"><h3>GAME TIME SUMMARY</h3>'+
  '<div class="game-time-score">'+(p?esc(g.away)+' '+esc(p.away)+'–'+esc(p.home)+' '+esc(g.home):'Projection not verified')+'</div>'+
  '<div class="game-time-quick-meta">'+pair+' · '+esc(g.time||'TBD')+' ET'+(q?.tv?' · '+esc(q.tv):'')+'</div>'+
  '<div class="game-time-market">'+marketShort+'</div>'+
- '<div class="game-time-quick-picks">'+cell('Winner',quick.winner+(p?.probability!=null?' '+Math.round(p.probability*100)+'%':''))+cell('Spread lean',quick.ats)+cell('Total lean',quick.total)+'</div>'+
+ '<div class="game-time-quick-picks">'+cell('Projected winner',quick.winner+(p?.probability!=null&&quick.winner===p.winner?' '+Math.round(p.probability*100)+'%':''))+cell('Projected ATS',quick.ats)+cell('Projected total',quick.total)+'</div>'+
  (quick.form?'<div>'+esc(quick.form)+(quick.history?' · H2H: '+esc(quick.history):'')+'</div>':'')+
- '<small>'+(quick.slight?'Low confidence on spread/total · ':'')+(p?.probability!=null?'Uncalibrated model · ':'')+(q?'Final inactives pending. ':'')+(p?esc(p.kind)+' '+esc(stamp(p.asOf)):'No saved forecast')+(m?' · Market '+esc(stamp(m.asOf)):'')+'</small>'+
+ '<small>Score-based forecast, not graded picks.'+(quick.assessment?' Model assessment: '+esc(quick.assessment)+'.':'')+'</small>'+
+ '<small>'+(quick.slight?'Small score gap · ':'')+(p?.confidence?' '+esc(p.confidence)+' confidence · ':'')+(p?.probability!=null?'Uncalibrated model · ':'')+(q?'Final inactives pending. ':'')+(p?esc(p.kind)+' '+esc(stamp(p.asOf)):'No saved forecast')+(m?' · Market '+esc(stamp(m.asOf)):'')+'</small>'+
  '<details class="game-time-full"><summary>FULL GAME ANALYSIS</summary><div class="game-time-full-body">'+full+'</div></details></section>';
 
 }

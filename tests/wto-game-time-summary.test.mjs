@@ -62,12 +62,12 @@ test('quick read preserves low-confidence score directions without rewriting the
  assert.equal(x.ats,null);assert.equal(x.total,null);
  assert.match(read.form,/ATL 0–5.*WAS 4–1/);
 });
-test('quick read cannot turn stale or canonical no-edge comparisons into picks',()=>{
+test('quick read recomputes score directions against validated new line without rewriting canonical no-edge assessment',()=>{
  const mismatch={...game,favorite:'WAS',spread:-6,total:42,marketAsOf:'2026-12-19T22:00:00Z'};
  const x=summary(mismatch,[],null,archive,null,now,research);
- assert.equal(context.WTOUI.gameTimeQuickRead(mismatch,x).ats,'Unverified');
+ assert.equal(context.WTOUI.gameTimeQuickRead(mismatch,x).ats,'ATL +6 · slight');
  const read=context.WTOUI.gameTimeQuickRead(game,{...x,ats:'NO EDGE',total:'NO EDGE'});
- assert.equal(read.ats,'NO EDGE');assert.equal(read.total,'NO EDGE');
+ assert.equal(read.ats,'ATL +6 · slight');assert.equal(read.total,'Over 42 · slight');assert.equal(read.assessment,'ATS NO EDGE · Total NO EDGE');
 });
 test('quick card renders before closed full details and retains the original research content',()=>{
  const html=read('index.html');
@@ -82,4 +82,24 @@ test('quick card renders before closed full details and retains the original res
  assert.doesNotMatch(quick,/Upside:|Sources &amp; recent results/);
  assert.match(full,/FULL GAME ANALYSIS/);assert.match(full,/Bijan Robinson/);assert.match(full,/Sources &amp; recent results/);
  assert.match(full,/No material score gap/);assert.doesNotMatch(rendered,/<details class="game-time-full" open/);
+});
+
+test('Chicago Buffalo projected 28–25 produces ATS push and under 56.5, not NO EDGE',()=>{
+ const g={away:'CHI',home:'BUF'};
+ const x={projection:{away:25,home:28,winner:'BUF'},market:{favorite:'BUF',spread:-3,total:56.5},ats:'NO EDGE',total:'NO EDGE'};
+ const v=context.WTOUI.gameTimeQuickRead(g,x);
+ assert.equal(v.winner,'BUF');assert.equal(v.ats,'Push (BUF -3)');assert.equal(v.total,'Under 56.5');
+ assert.equal(v.assessment,'ATS NO EDGE · Total NO EDGE');
+});
+test('underdog wins outright, away favorite cover, total push and missing evidence',()=>{
+ const g={away:'CHI',home:'BUF'};
+ const x={projection:{away:24,home:20,winner:'CHI'},market:{favorite:'BUF',spread:-3,total:44}};
+ const a=context.WTOUI.gameTimeQuickRead(g,x);
+ assert.equal(a.winner,'CHI');assert.equal(a.ats,'CHI +3');assert.equal(a.total,'Push 44');
+ const b=context.WTOUI.gameTimeQuickRead(g,{...x,market:{favorite:'CHI',spread:-2,total:43}});
+ assert.equal(b.ats,'CHI -2 · slight');assert.equal(b.total,'Over 43 · slight');
+ const c=context.WTOUI.gameTimeQuickRead(g,{...x,market:null});
+ assert.equal(c.winner,'CHI');assert.equal(c.ats,'Unverified');assert.equal(c.total,'Unverified');
+ const d=context.WTOUI.gameTimeQuickRead(g,{market:x.market});
+ assert.equal(d.winner,'Unverified');assert.equal(d.ats,'Unverified');assert.equal(d.total,'Unverified');
 });
