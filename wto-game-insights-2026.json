@@ -1450,17 +1450,29 @@
             "projected_score": "GB 23–25 TB",
             "final_score": "GB 17–14 TB",
             "score_error": 17,
-            "summary": "Archived sportsbook close repairs the ATS result to GB. WTO's spread call was missed; overall evaluation: MISSED.",
-            "verified_at": "2026-10-11T10:10:24.478809+00:00"
+            "summary": "Outcome review: WTO projected GB 23–25 TB; final GB 17–14 TB. Reconciled to the recorded closing market (GB -2.5, total 38.5): ATS GB, UNDER. Winner missed, spread missed, total missed — MISSED.",
+            "verified_at": "2026-12-19T13:50:56.227Z",
+            "correction": {
+              "type": "canonical_ledger_reconciliation",
+              "reconciled_at": "2026-12-19T13:50:56.227Z",
+              "ledger_blob_sha": "35a9ae484a45a7a3462efb4f41ec46eb834fccfe",
+              "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872968",
+              "closing_line_type": "explicit_sportsbook_close",
+              "closing_market_as_of": null,
+              "closing_verified_at": "2026-10-11T10:08:37.440332+00:00",
+              "closing_favorite": "GB",
+              "closing_spread": -2.5,
+              "closing_total": 38.5
+            }
           },
           "postgame_review": {
-            "generated_at": "2026-10-06T12:32:31.173Z",
+            "generated_at": "2026-12-19T13:50:56.227Z",
             "analysis_type": "retrospective",
             "prediction_revision_id": "2026-W04-GB-TB-editorial-20260930T104600-0400",
             "bullets": {
-              "final": "GB 17–14 TB · ATS PUSH · UNDER",
+              "final": "GB 17–14 TB · ATS GB · UNDER",
               "why_winner_won": "Green Bay pressure stopped Tampa Bay’s final possession.",
-              "weakness_exposed": "Archived sportsbook close repairs the ATS result to GB. WTO's spread call was missed; overall evaluation: MISSED.",
+              "weakness_exposed": "Outcome review: WTO projected GB 23–25 TB; final GB 17–14 TB. Reconciled to the recorded closing market (GB -2.5, total 38.5): ATS GB, UNDER. Winner missed, spread missed, total missed — MISSED.",
               "carry_forward": "Recheck whether this matchup weakness persists against the next opponent; one result does not establish a trend."
             },
             "evidence": [
@@ -1468,8 +1480,25 @@
                 "label": "Verified game recap",
                 "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-4-what-we-learned-from-sunday-s-games",
                 "checked_at": "2026-10-06T12:32:31.173Z"
+              },
+              {
+                "label": "Recorded closing market (ledger reconciliation)",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872968",
+                "checked_at": "2026-12-19T13:50:56.227Z"
               }
-            ]
+            ],
+            "correction": {
+              "type": "canonical_ledger_reconciliation",
+              "reconciled_at": "2026-12-19T13:50:56.227Z",
+              "ledger_blob_sha": "35a9ae484a45a7a3462efb4f41ec46eb834fccfe",
+              "closing_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872968",
+              "closing_line_type": "explicit_sportsbook_close",
+              "closing_market_as_of": null,
+              "closing_verified_at": "2026-10-11T10:08:37.440332+00:00",
+              "closing_favorite": "GB",
+              "closing_spread": -2.5,
+              "closing_total": 38.5
+            }
           },
           "postgame_evaluation_snapshots": [
             {
@@ -1486,6 +1515,41 @@
               "score_error": 17,
               "summary": "GB won 14–17 after WTO projected TB 23–25. The straight-up call missed, the ATS call was not scored, and the Over lean missed. The final score differed from the projection by 17 combined team points.",
               "verified_at": "2026-10-06T12:32:31.173Z"
+            },
+            {
+              "verdict": "MISSED",
+              "winner_correct": false,
+              "ats_correct": false,
+              "total_correct": false,
+              "winner": "GB",
+              "ats_result": "GB",
+              "total_result": "UNDER",
+              "prediction_revision_id": "2026-W04-GB-TB-editorial-20260930T104600-0400",
+              "projected_score": "GB 23–25 TB",
+              "final_score": "GB 17–14 TB",
+              "score_error": 17,
+              "summary": "Archived sportsbook close repairs the ATS result to GB. WTO's spread call was missed; overall evaluation: MISSED.",
+              "verified_at": "2026-10-11T10:10:24.478809+00:00"
+            }
+          ],
+          "postgame_review_snapshots": [
+            {
+              "generated_at": "2026-10-06T12:32:31.173Z",
+              "analysis_type": "retrospective",
+              "prediction_revision_id": "2026-W04-GB-TB-editorial-20260930T104600-0400",
+              "bullets": {
+                "final": "GB 17–14 TB · ATS PUSH · UNDER",
+                "why_winner_won": "Green Bay pressure stopped Tampa Bay’s final possession.",
+                "weakness_exposed": "Archived sportsbook close repairs the ATS result to GB. WTO's spread call was missed; overall evaluation: MISSED.",
+                "carry_forward": "Recheck whether this matchup weakness persists against the next opponent; one result does not establish a trend."
+              },
+              "evidence": [
+                {
+                  "label": "Verified game recap",
+                  "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-4-what-we-learned-from-sunday-s-games",
+                  "checked_at": "2026-10-06T12:32:31.173Z"
+                }
+              ]
             }
           ]
         },
@@ -2042,26 +2106,38 @@
           "postgame_evaluation": {
             "verdict": "PARTIALLY ACCURATE",
             "winner_correct": true,
-            "ats_correct": true,
+            "ats_correct": false,
             "total_correct": false,
             "winner": "LAR",
-            "ats_result": "PHI",
+            "ats_result": "LAR",
             "total_result": "OVER",
             "prediction_revision_id": "2026-W04-LAR-PHI-editorial-20260930T104600-0400",
             "projected_score": "LAR 21–20 PHI",
             "final_score": "LAR 24–20 PHI",
             "score_error": 3,
-            "summary": "Archived sportsbook close repairs the ATS result to PHI. WTO's spread call was correct; overall evaluation: PARTIALLY ACCURATE.",
-            "verified_at": "2026-10-11T10:10:24.478809+00:00"
+            "summary": "Outcome review: WTO projected LAR 21–20 PHI; final LAR 24–20 PHI. Reconciled to the recorded closing market (LAR -3.5, total 43): ATS LAR, OVER. Winner hit, spread missed, total missed — PARTIALLY ACCURATE.",
+            "verified_at": "2026-12-19T13:50:56.227Z",
+            "correction": {
+              "type": "canonical_ledger_reconciliation",
+              "reconciled_at": "2026-12-19T13:50:56.227Z",
+              "ledger_blob_sha": "35a9ae484a45a7a3462efb4f41ec46eb834fccfe",
+              "closing_source_url": "https://parlaylab.app/nfl/los-angeles-rams-vs-philadelphia-eagles",
+              "closing_line_type": "timestamped_multi_book_consensus_close",
+              "closing_market_as_of": "2026-10-04T12:45:00-04:00",
+              "closing_verified_at": "2026-12-10",
+              "closing_favorite": "LAR",
+              "closing_spread": -3.5,
+              "closing_total": 43
+            }
           },
           "postgame_review": {
-            "generated_at": "2026-10-06T12:32:31.173Z",
+            "generated_at": "2026-12-19T13:50:56.227Z",
             "analysis_type": "retrospective",
             "prediction_revision_id": "2026-W04-LAR-PHI-editorial-20260930T104600-0400",
             "bullets": {
               "final": "LAR 24–20 PHI · ATS LAR · OVER",
               "why_winner_won": "Philadelphia went 0-for-12 on third down; Williams finished the comeback.",
-              "weakness_exposed": "Archived sportsbook close repairs the ATS result to PHI. WTO's spread call was correct; overall evaluation: PARTIALLY ACCURATE.",
+              "weakness_exposed": "Outcome review: WTO projected LAR 21–20 PHI; final LAR 24–20 PHI. Reconciled to the recorded closing market (LAR -3.5, total 43): ATS LAR, OVER. Winner hit, spread missed, total missed — PARTIALLY ACCURATE.",
               "carry_forward": "Recheck whether this matchup weakness persists against the next opponent; one result does not establish a trend."
             },
             "evidence": [
@@ -2069,8 +2145,25 @@
                 "label": "Verified game recap",
                 "url": "https://www.philadelphiaeagles.com/news/rams-vs-eagles-game-recap-october-4-2026-nfl-week-4-regular-season-jalen-hurts-matthew-stafford",
                 "checked_at": "2026-10-06T12:32:31.173Z"
+              },
+              {
+                "label": "Recorded closing market (ledger reconciliation)",
+                "url": "https://parlaylab.app/nfl/los-angeles-rams-vs-philadelphia-eagles",
+                "checked_at": "2026-12-19T13:50:56.227Z"
               }
-            ]
+            ],
+            "correction": {
+              "type": "canonical_ledger_reconciliation",
+              "reconciled_at": "2026-12-19T13:50:56.227Z",
+              "ledger_blob_sha": "35a9ae484a45a7a3462efb4f41ec46eb834fccfe",
+              "closing_source_url": "https://parlaylab.app/nfl/los-angeles-rams-vs-philadelphia-eagles",
+              "closing_line_type": "timestamped_multi_book_consensus_close",
+              "closing_market_as_of": "2026-10-04T12:45:00-04:00",
+              "closing_verified_at": "2026-12-10",
+              "closing_favorite": "LAR",
+              "closing_spread": -3.5,
+              "closing_total": 43
+            }
           },
           "postgame_evaluation_snapshots": [
             {
@@ -2087,6 +2180,41 @@
               "score_error": 3,
               "summary": "LAR won 20–24 after WTO projected LAR 21–20. The straight-up call hit, the PHI ATS lean missed, and the Under lean missed. The final score differed from the projection by 3 combined team points.",
               "verified_at": "2026-10-06T12:32:31.173Z"
+            },
+            {
+              "verdict": "PARTIALLY ACCURATE",
+              "winner_correct": true,
+              "ats_correct": true,
+              "total_correct": false,
+              "winner": "LAR",
+              "ats_result": "PHI",
+              "total_result": "OVER",
+              "prediction_revision_id": "2026-W04-LAR-PHI-editorial-20260930T104600-0400",
+              "projected_score": "LAR 21–20 PHI",
+              "final_score": "LAR 24–20 PHI",
+              "score_error": 3,
+              "summary": "Archived sportsbook close repairs the ATS result to PHI. WTO's spread call was correct; overall evaluation: PARTIALLY ACCURATE.",
+              "verified_at": "2026-10-11T10:10:24.478809+00:00"
+            }
+          ],
+          "postgame_review_snapshots": [
+            {
+              "generated_at": "2026-10-06T12:32:31.173Z",
+              "analysis_type": "retrospective",
+              "prediction_revision_id": "2026-W04-LAR-PHI-editorial-20260930T104600-0400",
+              "bullets": {
+                "final": "LAR 24–20 PHI · ATS LAR · OVER",
+                "why_winner_won": "Philadelphia went 0-for-12 on third down; Williams finished the comeback.",
+                "weakness_exposed": "Archived sportsbook close repairs the ATS result to PHI. WTO's spread call was correct; overall evaluation: PARTIALLY ACCURATE.",
+                "carry_forward": "Recheck whether this matchup weakness persists against the next opponent; one result does not establish a trend."
+              },
+              "evidence": [
+                {
+                  "label": "Verified game recap",
+                  "url": "https://www.philadelphiaeagles.com/news/rams-vs-eagles-game-recap-october-4-2026-nfl-week-4-regular-season-jalen-hurts-matthew-stafford",
+                  "checked_at": "2026-10-06T12:32:31.173Z"
+                }
+              ]
             }
           ]
         },
@@ -2939,22 +3067,34 @@
             "total_correct": null,
             "winner": "BAL",
             "ats_result": "TEN",
-            "total_result": "OVER",
+            "total_result": "UNDER",
             "prediction_revision_id": "2026-W04-TEN-BAL-editorial-20260930T104600-0400",
             "projected_score": "TEN 21–24 BAL",
             "final_score": "TEN 18–24 BAL",
             "score_error": 3,
-            "summary": "BAL won 24–18 after WTO projected BAL 21–24. The straight-up call hit, the TEN ATS lean hit, and the total call was not scored. The final score differed from the projection by 3 combined team points.",
-            "verified_at": "2026-10-06T12:32:31.173Z"
+            "summary": "Outcome review: WTO projected TEN 21–24 BAL; final TEN 18–24 BAL. Reconciled to the recorded closing market (BAL -11.5, total 42.5): ATS TEN, UNDER. Winner hit, spread hit, total NO EDGE / unscored — ACCURATE.",
+            "verified_at": "2026-12-19T13:50:56.227Z",
+            "correction": {
+              "type": "canonical_ledger_reconciliation",
+              "reconciled_at": "2026-12-19T13:50:56.227Z",
+              "ledger_blob_sha": "35a9ae484a45a7a3462efb4f41ec46eb834fccfe",
+              "closing_source_url": "https://parlaylab.app/nfl/tennessee-titans-vs-baltimore-ravens",
+              "closing_line_type": "timestamped_multi_book_consensus_close",
+              "closing_market_as_of": "2026-10-04T12:45:00-04:00",
+              "closing_verified_at": "2026-12-10",
+              "closing_favorite": "BAL",
+              "closing_spread": -11.5,
+              "closing_total": 42.5
+            }
           },
           "postgame_review": {
-            "generated_at": "2026-10-06T12:32:31.173Z",
+            "generated_at": "2026-12-19T13:50:56.227Z",
             "analysis_type": "retrospective",
             "prediction_revision_id": "2026-W04-TEN-BAL-editorial-20260930T104600-0400",
             "bullets": {
-              "final": "TEN 18–24 BAL · ATS TEN · OVER",
+              "final": "TEN 18–24 BAL · ATS TEN · UNDER",
               "why_winner_won": "Baltimore’s defense protected the lead after Jackson exited.",
-              "weakness_exposed": "Outcome review: WTO projected TEN 21–24 BAL; final TEN 18–24 BAL. Winner hit, spread hit, total NO EDGE / unscored — ACCURATE.",
+              "weakness_exposed": "Outcome review: WTO projected TEN 21–24 BAL; final TEN 18–24 BAL. Reconciled to the recorded closing market (BAL -11.5, total 42.5): ATS TEN, UNDER. Winner hit, spread hit, total NO EDGE / unscored — ACCURATE.",
               "carry_forward": "Recheck whether this matchup weakness persists against the next opponent; one result does not establish a trend."
             },
             "evidence": [
@@ -2962,9 +3102,63 @@
                 "label": "Verified game recap",
                 "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-4-what-we-learned-from-sunday-s-games",
                 "checked_at": "2026-10-06T12:32:31.173Z"
+              },
+              {
+                "label": "Recorded closing market (ledger reconciliation)",
+                "url": "https://parlaylab.app/nfl/tennessee-titans-vs-baltimore-ravens",
+                "checked_at": "2026-12-19T13:50:56.227Z"
               }
-            ]
-          }
+            ],
+            "correction": {
+              "type": "canonical_ledger_reconciliation",
+              "reconciled_at": "2026-12-19T13:50:56.227Z",
+              "ledger_blob_sha": "35a9ae484a45a7a3462efb4f41ec46eb834fccfe",
+              "closing_source_url": "https://parlaylab.app/nfl/tennessee-titans-vs-baltimore-ravens",
+              "closing_line_type": "timestamped_multi_book_consensus_close",
+              "closing_market_as_of": "2026-10-04T12:45:00-04:00",
+              "closing_verified_at": "2026-12-10",
+              "closing_favorite": "BAL",
+              "closing_spread": -11.5,
+              "closing_total": 42.5
+            }
+          },
+          "postgame_evaluation_snapshots": [
+            {
+              "verdict": "ACCURATE",
+              "winner_correct": true,
+              "ats_correct": true,
+              "total_correct": null,
+              "winner": "BAL",
+              "ats_result": "TEN",
+              "total_result": "OVER",
+              "prediction_revision_id": "2026-W04-TEN-BAL-editorial-20260930T104600-0400",
+              "projected_score": "TEN 21–24 BAL",
+              "final_score": "TEN 18–24 BAL",
+              "score_error": 3,
+              "summary": "BAL won 24–18 after WTO projected BAL 21–24. The straight-up call hit, the TEN ATS lean hit, and the total call was not scored. The final score differed from the projection by 3 combined team points.",
+              "verified_at": "2026-10-06T12:32:31.173Z"
+            }
+          ],
+          "postgame_review_snapshots": [
+            {
+              "generated_at": "2026-10-06T12:32:31.173Z",
+              "analysis_type": "retrospective",
+              "prediction_revision_id": "2026-W04-TEN-BAL-editorial-20260930T104600-0400",
+              "bullets": {
+                "final": "TEN 18–24 BAL · ATS TEN · OVER",
+                "why_winner_won": "Baltimore’s defense protected the lead after Jackson exited.",
+                "weakness_exposed": "Outcome review: WTO projected TEN 21–24 BAL; final TEN 18–24 BAL. Winner hit, spread hit, total NO EDGE / unscored — ACCURATE.",
+                "carry_forward": "Recheck whether this matchup weakness persists against the next opponent; one result does not establish a trend."
+              },
+              "evidence": [
+                {
+                  "label": "Verified game recap",
+                  "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-4-what-we-learned-from-sunday-s-games",
+                  "checked_at": "2026-10-06T12:32:31.173Z"
+                }
+              ]
+            }
+          ]
         },
         {
           "game_id": "2026-W04-MIA-MIN",
