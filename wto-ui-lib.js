@@ -184,5 +184,31 @@
       evidenceAsOf:r?.generated_at??null,archiveUsed:!!original,started:!(Number(now)<kickoff)};
   }
 
-  root.WTOUI={gameTimeSummary,latestMarket,marketOutcome,evaluatePredictionOutcome,selectOutcomeSummary,weatherView,compactRead,pickSummary,postgameBullets,scoringTrendAxis};
+  // The compact card exposes existing evidence, never substitutes a new forecast.
+  function gameTimeQuickRead(game, x){
+    const p=x?.projection,m=x?.market,q=x?.research;
+    const line=n=>n>0?'+'+n:String(n);
+    let ats=x?.ats||'Unverified',total=x?.total||'Unverified',slight=false;
+    const same=q&&p&&m&&p.kind==='Archived original baseline'&&p.asOf===q.projection_as_of
+      &&m.asOf===q.market?.as_of&&m.favorite===q.market.favorite&&m.spread===q.market.spread&&m.total===q.market.total;
+    // Only expose the score direction for the explicitly researched, matched baseline.
+    // The original "no material score gap" comparison stays unchanged in the full view.
+    if(same){
+      const fav=m.favorite,other=fav===game.away?game.home:game.away;
+      const margin=fav===game.away?p.away-p.home:p.home-p.away;
+      const gap=margin-Math.abs(m.spread),totalGap=p.away+p.home-m.total;
+      if(!x.ats&&q.directional_spread&&Number.isFinite(gap)&&Math.abs(gap)<=2){
+        ats=gap===0?'No edge':(gap>0?fav+' '+line(-Math.abs(m.spread)):other+' '+line(Math.abs(m.spread)))+' · slight';
+        slight=slight||gap!==0;
+      }
+      if(!x.total&&q.directional_total&&Number.isFinite(totalGap)&&Math.abs(totalGap)<=2){
+        total=totalGap===0?'No edge':(totalGap>0?'Over ':'Under ')+m.total+' · slight';
+        slight=slight||totalGap!==0;
+      }
+    }
+    const form=(x?.teams||[]).filter(t=>t.recent&&t.count).map(t=>t.team+' '+t.recent+' (last '+t.count+')').join(' · ');
+    return {winner:p?.winner||'Unverified',ats,total,slight,form,history:x?.history?.edge||null};
+  }
+
+  root.WTOUI={gameTimeQuickRead,gameTimeSummary,latestMarket,marketOutcome,evaluatePredictionOutcome,selectOutcomeSummary,weatherView,compactRead,pickSummary,postgameBullets,scoringTrendAxis};
 })(typeof globalThis!=='undefined'?globalThis:this);
