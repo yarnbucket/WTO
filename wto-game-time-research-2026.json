@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "games": [
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026-W15-ATL-WAS",
+      "away": "ATL",
+      "home": "WAS",
+      "kickoff": "2026-12-20T13:00:00-05:00",
+      "captured_at": "2026-12-19T23:20:00Z",
+      "venue": "Northwest Stadium",
+      "tv": "FOX",
+      "series": "WAS leads regular-season series 18–11–1; won 4 of last 5",
+      "market": {
+        "favorite": "WAS",
+        "spread": -5.5,
+        "total": 41.5,
+        "awayML": 210,
+        "homeML": -250,
+        "as_of": "2026-12-19T15:30:00Z",
+        "provider": "Covers article (published update; not native quote)",
+        "source_url": "https://www.covers.com/nfl/falcons-vs-commanders-prediction-picks-odds-dec-20-2026"
+      },
+      "team_reads": {
+        "ATL": {
+          "player_upside": "Bijan Robinson; WAS ranks 31st in pass yards allowed.",
+          "watch_out": "Six straight losses; turnover margin −13.",
+          "keys_to_compete": "Start fast, protect possession and mix Robinson with downfield passes."
+        },
+        "WAS": {
+          "player_upside": "Jayden Daniels' running; team ranks 8th in rushing yards.",
+          "watch_out": "Pass defense ranks 31st; third-down offense ranks 29th.",
+          "keys_to_compete": "Use the ground game, limit Robinson and win turnover margin."
+        }
+      },
+      "injuries": [
+        {
+          "team": "ATL",
+          "player": "Billy Bowman Jr.",
+          "reported_status": "Out",
+          "verified_at": "2026-12-19T23:20:00Z",
+          "source_url": "https://amp.nfl.com/news/nfl-week-15-injury-report-2026-season"
+        },
+        {
+          "team": "ATL",
+          "player": "LaCale London",
+          "reported_status": "Questionable",
+          "verified_at": "2026-12-19T23:20:00Z",
+          "source_url": "https://amp.nfl.com/news/nfl-week-15-injury-report-2026-season"
+        },
+        {
+          "team": "WAS",
+          "player": "Dyami Brown",
+          "reported_status": "Out",
+          "verified_at": "2026-12-19T23:20:00Z",
+          "source_url": "https://amp.nfl.com/news/nfl-week-15-injury-report-2026-season"
+        },
+        {
+          "team": "WAS",
+          "player": "Samuel Cosmi",
+          "reported_status": "Questionable",
+          "verified_at": "2026-12-19T23:20:00Z",
+          "source_url": "https://amp.nfl.com/news/nfl-week-15-injury-report-2026-season"
+        }
+      ],
+      "expert_read": "Spread disagreement: Covers ATL +5.5; BettingPros WAS −5.5. External Elo: WAS 68%.",
+      "directional_spread": "No material score gap (0.5 pt)",
+      "directional_total": "No material score gap (1.5 pts)",
+      "limitations": "Final inactives pending. AP/ESPN preview not independently located; NFL/team/FLM previews used. Market observation is not a live quote.",
+      "sources": [
+        {
+          "provider": "NFL capsule",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=11",
+          "checked_at": "2026-12-19T23:20:00Z"
+        },
+        {
+          "provider": "NFL injury report",
+          "url": "https://amp.nfl.com/news/nfl-week-15-injury-report-2026-season",
+          "checked_at": "2026-12-19T23:20:00Z"
+        },
+        {
+          "provider": "Covers",
+          "url": "https://www.covers.com/nfl/falcons-vs-commanders-prediction-picks-odds-dec-20-2026",
+          "checked_at": "2026-12-19T23:20:00Z"
+        },
+        {
+          "provider": "BettingPros",
+          "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-15-2026/",
+          "checked_at": "2026-12-19T23:20:00Z"
+        },
+        {
+          "provider": "Commanders preview",
+          "url": "https://www.commanders.com/news/three-keys-commanders-falcons-2026",
+          "checked_at": "2026-12-19T23:20:00Z"
+        },
+        {
+          "provider": "Field Level Media preview",
+          "url": "https://fieldlevelmedia.com/news/surging-commanders-know-they-cant-let-up-against-falcons/",
+          "checked_at": "2026-12-19T23:20:00Z"
+        },
+        {
+          "provider": "NFL Inside Elo",
+          "url": "https://nflinside.com/analysis/falcons-at-commanders-2026-week-15-preview",
+          "checked_at": "2026-12-19T23:20:00Z"
+        }
+      ],
+      "projection_as_of": "2026-12-15T19:46:50.284Z",
+      "form": {
+        "ATL": {
+          "record": "3–10",
+          "recent": "0–5",
+          "count": 5,
+          "points": "13.8",
+          "allowed": "28.8",
+          "results": [
+            "L 13–27 @ CLE",
+            "L 12–20 vs DET",
+            "L 14–28 @ MIN",
+            "L 13–35 vs KC",
+            "L 17–34 vs CIN"
+          ]
+        },
+        "WAS": {
+          "record": "6–6–1",
+          "recent": "4–1",
+          "count": 5,
+          "points": "23.0",
+          "allowed": "20.8",
+          "results": [
+            "W 22–19 vs HOU",
+            "L 20–27 @ TEN",
+            "W 27–17 @ ARI",
+            "W 22–20 vs CIN",
+            "W 24–21 @ NYG"
+          ]
+        }
+      }
+    }
+  ]
+}
