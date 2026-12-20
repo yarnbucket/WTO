@@ -48,3 +48,18 @@ test('weekly projection accuracy displays no percentage before graded results an
  assert.match(comparison,/W16/);assert.match(comparison,/W15/);assert.match(comparison,/100\.0%/);
  next.records.ats.win_pct=99;assert.equal(ctx.projectionAccuracyHtml(a),'');
 });
+test('challenge compares only pregame matched picks; Vegas has no totals direction',()=>{
+ const a=JSON.parse(fs.readFileSync(new URL('wto-projection-board-accuracy-2026.json',root),'utf8'));
+ const s=a.snapshots[0],r=s.games[0];
+ r.final={away_score:19,home_score:24};r.grades={winner:'WIN',ats:'WIN',total:'WIN'};
+ const base={season:2026,week:15,game_id:r.game_id,saved_at:'2026-12-19T22:00:00Z'};
+ const saved=[{...base,kind:'winner',side:'ATL'},{...base,kind:'spread',side:'ATL',line:6},{...base,kind:'total',side:'over',line:40.5}];
+ const rows=ctx.projectionChallengeRows(a,games,saved);
+ const w=rows[0].record;assert.equal(w.winner.vegas.wins,1);assert.equal(w.winner.wto.wins,1);assert.equal(w.winner.you.losses,1);
+ assert.equal(w.ats.vegas.losses,1);assert.equal(w.ats.wto.wins,1);assert.equal(w.ats.you.wins,1);
+ assert.equal(w.total.vegas.wins,0);assert.equal(w.total.you.wins,1);
+ assert.equal(rows.at(-1).record.ats.matched,1);
+ saved[1].line=7;assert.equal(ctx.projectionChallengeRows(a,games,saved)[0].record.ats.otherLine,1);
+ saved[0].saved_at='2026-12-20T23:00:00Z';assert.equal(ctx.projectionChallengeRows(a,games,saved)[0].record.winner.matched,0);
+ assert.match(ctx.projectionChallengeHtml(a,games,saved),/WTO VS. VEGAS VS. YOU/);
+});

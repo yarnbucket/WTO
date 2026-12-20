@@ -1026,10 +1026,57 @@ function projectionAccuracyHtml(archive){
  const rows=[...latest.values()].sort((a,b)=>b.week-a.week).map(s=>'<tr><td><b>W'+s.week+'</b><small>'+s.final_count+'/'+s.games_count+' final</small></td>'+['winner','ats','total'].map(k=>cell(s.records[k])).join('')+'</tr>').join('');
  return '<details class="sunday-projection-board" open><summary>WTO PROJECTION ACCURACY · WEEKLY</summary><p>Sunday games · Saved pregame calls</p><div class="sunday-board-scroll"><table><thead><tr><th>Week</th><th>Winner</th><th>ATS</th><th>Total</th></tr></thead><tbody>'+rows+'</tbody></table></div><p><small>W–L–P · Accuracy = wins ÷ (wins + losses). Pushes, no-picks and pending games excluded. Graded against the frozen board, not closing lines.</small></p></details>';
 }
+// Private device comparison: only timestamped MY PICKS entries on the frozen board.
+function projectionChallengeRows(archive,ledgerGames,saved){
+ const latest=new Map();
+ for(const snapshot of archive.snapshots)latest.set(snapshot.week,snapshot);
+ const gamesById=new Map(ledgerGames.map(g=>[g.id,g]));
+ const count=()=>({wins:0,losses:0,pushes:0,pending:0});
+ const metrics=['winner','ats','total'];
+ const fresh=()=>Object.fromEntries(metrics.map(k=>[k,{vegas:count(),wto:count(),you:count(),matched:0,otherLine:0}]));
+ const add=(r,grade)=>{const key={WIN:'wins',LOSS:'losses',PUSH:'pushes',PENDING:'pending'}[grade];if(key)r[key]++};
+ const outcome=delta=>delta===0?'PUSH':delta>0?'WIN':'LOSS';
+ const all=fresh(),rows=[];
+ for(const snapshot of [...latest.values()].sort((a,b)=>b.week-a.week)){
+  const record=fresh();
+  for(const row of snapshot.games||[]){
+   const game=gamesById.get(row.game_id),m=row.market;
+   if(!game||!m||![game.away,game.home].includes(m.favorite)||!Number.isFinite(m.spread)||!Number.isFinite(m.total))continue;
+   for(const metric of metrics){
+    if(!['WIN','LOSS','PUSH','PENDING'].includes(row.grades?.[metric]))continue;
+    const kind=metric==='ats'?'spread':metric;
+    const options=saved.filter(p=>p.season===snapshot.season&&Number(p.week)===snapshot.week&&p.game_id===row.game_id&&p.kind===kind&&Number.isFinite(Date.parse(p.saved_at))&&Date.parse(p.saved_at)<Date.parse(game.kickoff)&&((kind==='total'?['over','under']:[game.away,game.home]).includes(p.side))).sort((a,b)=>Date.parse(b.saved_at)-Date.parse(a.saved_at));
+    const p=options[0];if(!p)continue;
+    const line=kind==='spread'?(p.side===m.favorite?-Math.abs(m.spread):Math.abs(m.spread)):m.total;
+    if(kind!=='winner'&&(typeof p.line!=='number'||p.line!==line)){record[metric].otherLine++;all[metric].otherLine++;continue;}
+    const f=row.final;
+    let you='PENDING',vegas='PENDING';
+    if(f&&Number.isInteger(f.away_score)&&Number.isInteger(f.home_score)){
+     const a=f.away_score,h=f.home_score,margin=side=>side===game.away?a-h:h-a;
+     you=outcome(kind==='total'?(a+h-m.total)*(p.side==='over'?1:-1):margin(p.side)+(kind==='spread'?line:0));
+     if(kind!=='total')vegas=outcome(margin(m.favorite)+(kind==='spread'?-Math.abs(m.spread):0));
+    }
+    for(const target of [record,all]){
+     const r=target[metric];r.matched++;add(r.wto,row.grades[metric]);add(r.you,you);if(kind!=='total')add(r.vegas,vegas);
+    }
+   }
+  }
+  rows.push({label:'W'+snapshot.week,record});
+ }
+ return [...rows,{label:'Total',record:all}];
+}
+function projectionChallengeHtml(archive,ledgerGames,saved){
+ const rows=projectionChallengeRows(archive,ledgerGames,saved);
+ const cell=r=>'<td><b>'+(r.wins+r.losses?(100*r.wins/(r.wins+r.losses)).toFixed(1)+'%':'—')+'</b><small>'+r.wins+'–'+r.losses+'–'+r.pushes+'</small>'+(r.pending?'<small>'+r.pending+' pending</small>':'')+'</td>';
+ const labels={winner:'Winner',ats:'ATS',total:'O/U'};
+ return '<details class="sunday-projection-board" open><summary>WTO VS. VEGAS VS. YOU</summary><p>Matched Sunday calls · W–L–P</p><div class="sunday-board-scroll"><table><thead><tr><th>Week / Type</th><th>Vegas</th><th>WTO</th><th>My Picks</th></tr></thead><tbody>'+rows.map(({label,record})=>Object.keys(labels).map(k=>{const r=record[k];return '<tr><td><b>'+label+' '+labels[k]+'</b><small>'+r.matched+' matched'+(r.otherLine?' · '+r.otherLine+' other line':'')+'</small></td>'+(k==='total'?'<td>—</td>':cell(r.vegas))+cell(r.wto)+cell(r.you)+'</tr>'}).join('')).join('')+'</tbody></table></div><p><small>Vegas = market favorite to win or cover. No Vegas O/U direction. Only saved pregame MY PICKS with matching spread/total count; no-picks and pushes excluded from percentages. Personal picks remain on this device.</small></p></details>';
+}
 function renderProjectionAccuracy(){
  const node=document.getElementById('projectionAccuracy');
  if(!node)return;
- const html=projectionAccuracyHtml(projectionAccuracyArchive);
+ const accuracy=projectionAccuracyHtml(projectionAccuracyArchive);
+ let saved=[];try{const raw=JSON.parse(localStorage.getItem('wto-weekly-slip-2026')||'[]');if(Array.isArray(raw))saved=raw.filter(p=>p&&typeof p==='object');}catch(_){}
+ const html=accuracy?accuracy+projectionChallengeHtml(projectionAccuracyArchive,Object.values(data).flat(),saved):'';
  node.hidden=!html;
  if(node.dataset.rendered!==html){node.innerHTML=html;node.dataset.rendered=html;}
 }
@@ -1098,7 +1145,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=168',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=169',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();
@@ -1239,7 +1286,7 @@ function toggleFavorite(t){favorites=isFavorite(t)?favorites.filter(x=>x!==t):[.
 function isLocked(g){return !g.kickoff||Date.now()>=new Date(g.kickoff).getTime()}
 function gameWinner(g){if(g.status!=='final'||g.awayScore==null||g.homeScore==null||g.awayScore===g.homeScore)return null;return g.awayScore>g.homeScore?g.away:g.home}
 function pickGrade(g){const winner=gameWinner(g);return winner&&picks[g.id]?(picks[g.id]===winner?'win':'loss'):null}
-function updateRecords(){if(performanceOpen)renderChart();if(teamPerformanceOpen)renderTeamChart()}
+function updateRecords(){renderProjectionAccuracy();if(performanceOpen)renderChart();if(teamPerformanceOpen)renderTeamChart()}
 function advancedGrade(g,type){if(g.status!=='final'||!advancedPicks[g.id]?.[type])return null;const result=type==='ats'?resolvedAts(g):resolvedTotalResult(g);if(!result)return null;if(String(result).toLowerCase()==='push')return 'push';return String(result).toLowerCase()===String(advancedPicks[g.id][type]).toLowerCase()?'win':'loss'}
 function toggleChartLine(k){chartVisible[k]=!chartVisible[k];renderChart()}
 function chartPct(r){const wins=r.wins??r.w,losses=r.losses??r.l,n=wins+losses;return n?Math.round(wins/n*100):null}

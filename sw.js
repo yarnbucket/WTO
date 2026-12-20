@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v168-weekly-projection-accuracy';
+const CACHE = 'wto-shell-v169-projection-challenge';
 
 const SHELL = [
   './',
