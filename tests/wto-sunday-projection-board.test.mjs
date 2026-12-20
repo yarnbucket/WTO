@@ -63,3 +63,20 @@ test('challenge compares only pregame matched picks; Vegas has no totals directi
  saved[0].saved_at='2026-12-20T23:00:00Z';assert.equal(ctx.projectionChallengeRows(a,games,saved)[0].record.winner.matched,0);
  assert.match(ctx.projectionChallengeHtml(a,games,saved),/WTO VS. VEGAS VS. YOU/);
 });
+
+test('projection accuracy is hidden by default, toggle persists and preserves other local data',()=>{
+ const a=JSON.parse(fs.readFileSync(new URL('wto-projection-board-accuracy-2026.json',root),'utf8'));
+ const settings=new Map([['wto-weekly-slip-2026','[]']]);
+ const node={hidden:true,innerHTML:'',dataset:{}};
+ const button={pressed:null,classList:{toggle(key,on){button.on=on}},setAttribute(k,v){button.pressed=v}};
+ const local={safeText:ctx.safeText,localStorage:{getItem:k=>settings.get(k)??null,setItem:(k,v)=>settings.set(k,v)},document:{getElementById:id=>id==='projectionAccuracy'?node:id==='projectionAccuracySwitch'?button:null},data:{15:games}};
+ vm.createContext(local);vm.runInContext(html.slice(html.indexOf('let sundayProjectionBoard=null;'),html.indexOf('function renderExecutive(')),local);
+ local.a=a;vm.runInContext('projectionAccuracyArchive=a',local);
+ local.renderProjectionAccuracy();assert.equal(node.hidden,true);assert.equal(node.innerHTML,'');
+ local.syncProjectionAccuracySetting();assert.equal(button.pressed,'false');
+ local.toggleProjectionAccuracy();assert.equal(settings.get('wto-show-projection-accuracy'),'1');assert.equal(button.pressed,'true');assert.equal(node.hidden,false);assert.match(node.innerHTML,/WTO VS. VEGAS VS. YOU/);assert.match(node.innerHTML,/WTO PROJECTION ACCURACY/);
+ local.toggleProjectionAccuracy();assert.equal(node.hidden,true);assert.equal(button.pressed,'false');assert.equal(settings.get('wto-weekly-slip-2026'),'[]');assert.equal(settings.get('wto-show-projection-accuracy'),'0');
+ vm.runInContext('projectionAccuracyOptIn=null',local);assert.equal(local.projectionAccuracyEnabled(),false);
+ settings.set('wto-show-projection-accuracy','1');assert.equal(local.projectionAccuracyEnabled(),true);
+ assert.match(html,/id="projectionAccuracySwitch"/);assert.match(html,/syncSettings\(\);syncProjectionAccuracySetting\(\);/);
+});
