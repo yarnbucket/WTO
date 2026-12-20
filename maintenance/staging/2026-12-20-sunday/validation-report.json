@@ -1,0 +1,29 @@
+{
+  "base_commit": "83b654d1a395e239ac92b75ca392ec834ad7aa10",
+  "generated_at": "2026-12-20T11:06:20Z",
+  "proposed_changed_files": [
+    "ff26-nfl-lines-2026.json",
+    "wto-game-insights-2026.json"
+  ],
+  "immutable_board": "wto-sunday-projections-week15-20261219.json",
+  "board_changed": false,
+  "accuracy_archive_changed": false,
+  "checks": [
+    "JSON parsed for both candidate files",
+    "12/12 Sunday schedule rows matched official ledger IDs, teams and kickoffs",
+    "12/12 current full-game market snapshots contain signed spreads, totals, all four prices, provider and retrieval timestamp",
+    "12/12 frozen independent projections copied without score changes",
+    "12/12 forecast locks precede official kickoff",
+    "All 209 existing finals, scores and canonical grades unchanged",
+    "Team-betting integrity pass: 209 finals, 209 ATS/O-U grades, 418 team-games, 32 teams",
+    "Frozen board SHA-256 matches initialized accuracy archive",
+    "Projection accuracy remains pending: 0 finals, 10 winner calls plus 2 no-picks, 12 ATS and 12 total calls"
+  ],
+  "unresolved_optional_fields": [
+    "official 90-minute inactive lists (not yet published)",
+    "sportsbook native quote timestamps",
+    "complete contemporaneous player props",
+    "NWS API blocked with HTTP 403; weather report uses best available retrieval and leaves wind/gust/precip unavailable"
+  ],
+  "publish_decision": "validated_for_authorized_data_refresh"
+}
