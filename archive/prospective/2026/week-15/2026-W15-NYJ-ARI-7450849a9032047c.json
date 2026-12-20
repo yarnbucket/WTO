@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "7450849a9032047c3d5a05966f269a6341f7b35de9ed689fa451d60dd8da2b4d",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "a2b9a072fc4e81a614193b46313681c2591392229211a088ca565560041d4169",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-20T20:12:28.248Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-NYJ-ARI",
+          "away": "NYJ",
+          "home": "ARI",
+          "kickoff": "2026-12-20T16:05:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-NYJ-ARI-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "NYJ",
+            "win_probability": 0.606,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "NYJ",
+            "spread": -3.5,
+            "total": 43.5
+          }
+        }
+      ]
+    }
+  }
+}
