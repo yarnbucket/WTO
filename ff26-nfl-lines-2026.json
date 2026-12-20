@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-20T11:06:20Z",
+  "updated_at": "2026-12-20T19:46:57.809Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -74922,9 +74922,9 @@
           "schedule_detail": "Sat, December 19th at 5:00 PM EST",
           "away": "SEA",
           "home": "PHI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 25,
+          "home_score": 17,
           "market_favorite": "SEA",
           "market_spread": -11.5,
           "market_total": 39.5,
@@ -74935,10 +74935,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "SEA",
+          "ats_winner": "PHI",
+          "total_result": "over",
+          "combined_points": 42,
           "market_snapshots": [
             {
               "favorite": "SEA",
@@ -74994,6 +74994,32 @@
                 "away_spread_price"
               ],
               "source_field_note": "Aggregator hourly observation; native bookmaker quote timestamp and away spread price not exposed. No cross-source price mixing; not closing."
+            },
+            {
+              "favorite": "SEA",
+              "favorite_spread": -11.5,
+              "total": 40.5,
+              "away_spread": -11.5,
+              "home_spread": 11.5,
+              "away_spread_price": -108,
+              "home_spread_price": -111,
+              "over_price": -109,
+              "under_price": -110,
+              "away_moneyline": -720,
+              "home_moneyline": 517,
+              "provider": "DraftKings via Kings Playbook archive",
+              "source_url": "https://www.kingsplaybook.org/nfl/game/2543-seattle-seahawks-at-philadelphia-eagles",
+              "corroboration_urls": [
+                "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125"
+              ],
+              "captured_at": "2026-12-19T21:46:00Z",
+              "spread_captured_at": "2026-12-19T21:46:00Z",
+              "total_captured_at": "2026-12-19T21:46:00Z",
+              "provider_timestamp": null,
+              "imported_at": "2026-12-20T19:46:57.556Z",
+              "market_scope": "full_game",
+              "line_type": "market_snapshot",
+              "label": "Archived last pregame board (not a certified close)"
             }
           ],
           "season_type": "REG",
@@ -75104,7 +75130,68 @@
             }
           ],
           "price_provider": "DraftKings via AgentBets (The Odds API)",
-          "market_as_of": "2026-12-19T16:00:00Z"
+          "market_as_of": "2026-12-19T16:00:00Z",
+          "verified_at": "2026-12-20T19:46:57.556Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://static.www.nfl.com/image/upload/v1797728427/gamecenter/ac414151-4feb-11f1-abca-2c54536568a9.pdf",
+              "verified_at": "2026-12-20T19:46:57.556Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125",
+              "verified_at": "2026-12-20T19:46:57.556Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://static.www.nfl.com/image/upload/v1797728427/gamecenter/ac414151-4feb-11f1-abca-2c54536568a9.pdf",
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125"
+            ],
+            "verified_at": "2026-12-20T19:46:57.556Z",
+            "available_metrics": {
+              "SEA_first_downs": 21,
+              "SEA_net_yards": 332,
+              "SEA_net_passing_yards": 204,
+              "SEA_net_rushing_yards": 128,
+              "SEA_turnovers": 0,
+              "SEA_time_of_possession": "32:15",
+              "SEA_penalties": 3,
+              "SEA_penalty_yards": 20,
+              "PHI_first_downs": 18,
+              "PHI_net_yards": 363,
+              "PHI_net_passing_yards": 231,
+              "PHI_net_rushing_yards": 132,
+              "PHI_turnovers": 1,
+              "PHI_time_of_possession": "27:45",
+              "PHI_penalties": 6,
+              "PHI_penalty_yards": 30
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "closing_unavailable": {
+            "reason": "Late archived bookmaker snapshot is last verified pregame evidence, not a source-explicit certified close.",
+            "checked_at": "2026-12-20T19:46:57.556Z",
+            "attempted_source_urls": [
+              "https://www.kingsplaybook.org/nfl/game/2543-seattle-seahawks-at-philadelphia-eagles",
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125"
+            ]
+          },
+          "grading_favorite": "SEA",
+          "grading_spread": -11.5,
+          "grading_total": 40.5,
+          "grading_provider": "DraftKings via Kings Playbook archive",
+          "grading_market_as_of": "2026-12-19T21:46:00Z",
+          "grading_verified_at": "2026-12-20T19:46:57.809Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://www.kingsplaybook.org/nfl/game/2543-seattle-seahawks-at-philadelphia-eagles"
         },
         {
           "game_id": "2026-W15-CHI-BUF",
@@ -75113,9 +75200,9 @@
           "schedule_detail": "Sat, December 19th at 8:20 PM EST",
           "away": "CHI",
           "home": "BUF",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 28,
+          "home_score": 34,
           "market_favorite": "BUF",
           "market_spread": -3,
           "market_total": 56.5,
@@ -75126,10 +75213,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "BUF",
+          "ats_winner": "BUF",
+          "total_result": "over",
+          "combined_points": 62,
           "market_snapshots": [
             {
               "favorite": "BUF",
@@ -75185,6 +75272,29 @@
                 "away_spread_price"
               ],
               "source_field_note": "Aggregator hourly observation; native bookmaker quote timestamp and away spread price not exposed. No cross-source price mixing; not closing."
+            },
+            {
+              "favorite": "BUF",
+              "favorite_spread": -3,
+              "total": 56.5,
+              "away_spread": 3,
+              "home_spread": -3,
+              "away_spread_price": 100,
+              "home_spread_price": -120,
+              "over_price": -105,
+              "under_price": -114,
+              "away_moneyline": 149,
+              "home_moneyline": -178,
+              "provider": "DraftKings via Kings Playbook archive",
+              "source_url": "https://www.kingsplaybook.org/nfl/game/2544-chicago-bears-at-buffalo-bills",
+              "captured_at": "2026-12-20T01:02:00Z",
+              "spread_captured_at": "2026-12-20T01:02:00Z",
+              "total_captured_at": "2026-12-20T01:02:00Z",
+              "provider_timestamp": null,
+              "imported_at": "2026-12-20T19:46:57.556Z",
+              "market_scope": "full_game",
+              "line_type": "market_snapshot",
+              "label": "Archived last pregame board (not a certified close)"
             }
           ],
           "season_type": "REG",
@@ -75295,7 +75405,68 @@
             }
           ],
           "price_provider": "DraftKings via AgentBets (The Odds API)",
-          "market_as_of": "2026-12-19T16:00:00Z"
+          "market_as_of": "2026-12-19T16:00:00Z",
+          "verified_at": "2026-12-20T19:46:57.556Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://static.www.nfl.com/image/upload/v1797755120/gamecenter/ac603d57-4feb-11f1-abca-2c54536568a9.pdf",
+              "verified_at": "2026-12-20T19:46:57.556Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873126",
+              "verified_at": "2026-12-20T19:46:57.556Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL",
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://static.www.nfl.com/image/upload/v1797755120/gamecenter/ac603d57-4feb-11f1-abca-2c54536568a9.pdf",
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873126"
+            ],
+            "verified_at": "2026-12-20T19:46:57.556Z",
+            "available_metrics": {
+              "CHI_first_downs": 27,
+              "CHI_net_yards": 465,
+              "CHI_net_passing_yards": 350,
+              "CHI_net_rushing_yards": 115,
+              "CHI_turnovers": 0,
+              "CHI_time_of_possession": "30:56",
+              "CHI_penalties": 4,
+              "CHI_penalty_yards": 25,
+              "BUF_first_downs": 21,
+              "BUF_net_yards": 444,
+              "BUF_net_passing_yards": 275,
+              "BUF_net_rushing_yards": 169,
+              "BUF_turnovers": 1,
+              "BUF_time_of_possession": "29:04",
+              "BUF_penalties": 7,
+              "BUF_penalty_yards": 65
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "closing_unavailable": {
+            "reason": "Late archived bookmaker snapshot is last verified pregame evidence, not a source-explicit certified close.",
+            "checked_at": "2026-12-20T19:46:57.556Z",
+            "attempted_source_urls": [
+              "https://www.kingsplaybook.org/nfl/game/2544-chicago-bears-at-buffalo-bills",
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873126"
+            ]
+          },
+          "grading_favorite": "BUF",
+          "grading_spread": -3,
+          "grading_total": 56.5,
+          "grading_provider": "DraftKings via Kings Playbook archive",
+          "grading_market_as_of": "2026-12-20T01:02:00Z",
+          "grading_verified_at": "2026-12-20T19:46:57.809Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://www.kingsplaybook.org/nfl/game/2544-chicago-bears-at-buffalo-bills"
         },
         {
           "game_id": "2026-W15-ATL-WAS",
