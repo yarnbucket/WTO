@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-20T19:46:57.809Z",
+  "updated_at": "2026-12-21T19:46:29.157Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -75475,9 +75475,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "ATL",
           "home": "WAS",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 22,
+          "home_score": 21,
           "market_favorite": "WAS",
           "market_spread": -5.5,
           "market_total": 41.5,
@@ -75488,10 +75488,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "ATL",
+          "ats_winner": "ATL",
+          "total_result": "over",
+          "combined_points": 43,
           "market_snapshots": [
             {
               "favorite": "WAS",
@@ -75625,7 +75625,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873127",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873127"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "ATL_first_downs": 19,
+              "ATL_net_yards": 400,
+              "ATL_net_passing_yards": 297,
+              "ATL_net_rushing_yards": 103,
+              "ATL_turnovers": 2,
+              "ATL_time_of_possession": "34:13",
+              "ATL_penalties": 6,
+              "ATL_penalty_yards": 45,
+              "WAS_first_downs": 12,
+              "WAS_net_yards": 277,
+              "WAS_net_passing_yards": 197,
+              "WAS_net_rushing_yards": 80,
+              "WAS_turnovers": 3,
+              "WAS_time_of_possession": "25:47",
+              "WAS_penalties": 5,
+              "WAS_penalty_yards": 32
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "WAS",
+          "grading_spread": -5.5,
+          "grading_total": 41.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-BAL-PIT",
@@ -75634,9 +75685,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "BAL",
           "home": "PIT",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 13,
+          "home_score": 13,
           "market_favorite": "PIT",
           "market_spread": -2.5,
           "market_total": 40.5,
@@ -75647,10 +75698,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "TIE",
+          "ats_winner": "BAL",
+          "total_result": "under",
+          "combined_points": 26,
           "market_snapshots": [
             {
               "favorite": "PIT",
@@ -75784,7 +75835,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873128",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873128"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "BAL_first_downs": 13,
+              "BAL_net_yards": 235,
+              "BAL_net_passing_yards": 163,
+              "BAL_net_rushing_yards": 72,
+              "BAL_turnovers": 1,
+              "BAL_time_of_possession": "31:09",
+              "BAL_penalties": 10,
+              "BAL_penalty_yards": 75,
+              "PIT_first_downs": 18,
+              "PIT_net_yards": 278,
+              "PIT_net_passing_yards": 200,
+              "PIT_net_rushing_yards": 78,
+              "PIT_turnovers": 2,
+              "PIT_time_of_possession": "38:51",
+              "PIT_penalties": 5,
+              "PIT_penalty_yards": 50
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "PIT",
+          "grading_spread": -2.5,
+          "grading_total": 40.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-CIN-CAR",
@@ -75793,9 +75895,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "CIN",
           "home": "CAR",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 20,
+          "home_score": 45,
           "market_favorite": "CIN",
           "market_spread": -3.5,
           "market_total": 55.5,
@@ -75806,10 +75908,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "CAR",
+          "ats_winner": "CAR",
+          "total_result": "over",
+          "combined_points": 65,
           "market_snapshots": [
             {
               "favorite": "CIN",
@@ -75943,7 +76045,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873129",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873129"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "CIN_first_downs": 21,
+              "CIN_net_yards": 369,
+              "CIN_net_passing_yards": 263,
+              "CIN_net_rushing_yards": 106,
+              "CIN_turnovers": 1,
+              "CIN_time_of_possession": "27:06",
+              "CIN_penalties": 7,
+              "CIN_penalty_yards": 44,
+              "CAR_first_downs": 24,
+              "CAR_net_yards": 500,
+              "CAR_net_passing_yards": 347,
+              "CAR_net_rushing_yards": 153,
+              "CAR_turnovers": 0,
+              "CAR_time_of_possession": "32:54",
+              "CAR_penalties": 3,
+              "CAR_penalty_yards": 24
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "CIN",
+          "grading_spread": -3.5,
+          "grading_total": 55.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-CLE-NYG",
@@ -75952,9 +76105,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "CLE",
           "home": "NYG",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 13,
+          "home_score": 21,
           "market_favorite": "NYG",
           "market_spread": -2.5,
           "market_total": 41.5,
@@ -75965,10 +76118,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "NYG",
+          "ats_winner": "NYG",
+          "total_result": "under",
+          "combined_points": 34,
           "market_snapshots": [
             {
               "favorite": "NYG",
@@ -76102,7 +76255,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873130",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873130"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "CLE_first_downs": 21,
+              "CLE_net_yards": 291,
+              "CLE_net_passing_yards": 193,
+              "CLE_net_rushing_yards": 98,
+              "CLE_turnovers": 3,
+              "CLE_time_of_possession": "30:07",
+              "CLE_penalties": 8,
+              "CLE_penalty_yards": 71,
+              "NYG_first_downs": 16,
+              "NYG_net_yards": 289,
+              "NYG_net_passing_yards": 126,
+              "NYG_net_rushing_yards": 163,
+              "NYG_turnovers": 0,
+              "NYG_time_of_possession": "29:53",
+              "NYG_penalties": 6,
+              "NYG_penalty_yards": 74
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "NYG",
+          "grading_spread": -2.5,
+          "grading_total": 41.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-IND-TEN",
@@ -76111,9 +76315,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "IND",
           "home": "TEN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 14,
+          "home_score": 20,
           "market_favorite": "IND",
           "market_spread": -1.5,
           "market_total": 47.5,
@@ -76124,10 +76328,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "TEN",
+          "ats_winner": "TEN",
+          "total_result": "under",
+          "combined_points": 34,
           "market_snapshots": [
             {
               "favorite": "IND",
@@ -76261,7 +76465,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873131",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873131"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "IND_first_downs": 14,
+              "IND_net_yards": 256,
+              "IND_net_passing_yards": 135,
+              "IND_net_rushing_yards": 121,
+              "IND_turnovers": 1,
+              "IND_time_of_possession": "26:56",
+              "IND_penalties": 5,
+              "IND_penalty_yards": 30,
+              "TEN_first_downs": 23,
+              "TEN_net_yards": 365,
+              "TEN_net_passing_yards": 214,
+              "TEN_net_rushing_yards": 151,
+              "TEN_turnovers": 0,
+              "TEN_time_of_possession": "33:04",
+              "TEN_penalties": 6,
+              "TEN_penalty_yards": 62
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "IND",
+          "grading_spread": -1.5,
+          "grading_total": 47.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-JAX-HOU",
@@ -76270,9 +76525,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "JAX",
           "home": "HOU",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 16,
+          "home_score": 10,
           "market_favorite": "HOU",
           "market_spread": -4.5,
           "market_total": 40.5,
@@ -76283,10 +76538,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "JAX",
+          "ats_winner": "JAX",
+          "total_result": "under",
+          "combined_points": 26,
           "market_snapshots": [
             {
               "favorite": "HOU",
@@ -76420,7 +76675,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873132",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873132"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "JAX_first_downs": 14,
+              "JAX_net_yards": 233,
+              "JAX_net_passing_yards": 72,
+              "JAX_net_rushing_yards": 161,
+              "JAX_turnovers": 1,
+              "JAX_time_of_possession": "34:29",
+              "JAX_penalties": 4,
+              "JAX_penalty_yards": 40,
+              "HOU_first_downs": 12,
+              "HOU_net_yards": 248,
+              "HOU_net_passing_yards": 219,
+              "HOU_net_rushing_yards": 29,
+              "HOU_turnovers": 3,
+              "HOU_time_of_possession": "25:31",
+              "HOU_penalties": 3,
+              "HOU_penalty_yards": 35
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "HOU",
+          "grading_spread": -4.5,
+          "grading_total": 40.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-MIA-GB",
@@ -76429,9 +76735,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "MIA",
           "home": "GB",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 7,
+          "home_score": 28,
           "market_favorite": "GB",
           "market_spread": -13.5,
           "market_total": 43.5,
@@ -76442,10 +76748,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "GB",
+          "ats_winner": "GB",
+          "total_result": "under",
+          "combined_points": 35,
           "market_snapshots": [
             {
               "favorite": "GB",
@@ -76579,7 +76885,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873133",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873133"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "MIA_first_downs": 9,
+              "MIA_net_yards": 161,
+              "MIA_net_passing_yards": 80,
+              "MIA_net_rushing_yards": 81,
+              "MIA_turnovers": 0,
+              "MIA_time_of_possession": "21:53",
+              "MIA_penalties": 3,
+              "MIA_penalty_yards": 20,
+              "GB_first_downs": 26,
+              "GB_net_yards": 380,
+              "GB_net_passing_yards": 217,
+              "GB_net_rushing_yards": 163,
+              "GB_turnovers": 0,
+              "GB_time_of_possession": "38:07",
+              "GB_penalties": 4,
+              "GB_penalty_yards": 40
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "GB",
+          "grading_spread": -13.5,
+          "grading_total": 43.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-NO-TB",
@@ -76588,9 +76945,9 @@
           "schedule_detail": "Sun, December 20th at 1:00 PM EST",
           "away": "NO",
           "home": "TB",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 32,
+          "home_score": 20,
           "market_favorite": "TB",
           "market_spread": -7,
           "market_total": 42.5,
@@ -76601,10 +76958,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "NO",
+          "ats_winner": "NO",
+          "total_result": "over",
+          "combined_points": 52,
           "market_snapshots": [
             {
               "favorite": "TB",
@@ -76738,7 +77095,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873134",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873134"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "NO_first_downs": 18,
+              "NO_net_yards": 346,
+              "NO_net_passing_yards": 223,
+              "NO_net_rushing_yards": 123,
+              "NO_turnovers": 1,
+              "NO_time_of_possession": "30:25",
+              "NO_penalties": 7,
+              "NO_penalty_yards": 76,
+              "TB_first_downs": 21,
+              "TB_net_yards": 290,
+              "TB_net_passing_yards": 151,
+              "TB_net_rushing_yards": 139,
+              "TB_turnovers": 5,
+              "TB_time_of_possession": "29:35",
+              "TB_penalties": 4,
+              "TB_penalty_yards": 25
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "TB",
+          "grading_spread": -7,
+          "grading_total": 42.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-NYJ-ARI",
@@ -76747,9 +77155,9 @@
           "schedule_detail": "Sun, December 20th at 4:05 PM EST",
           "away": "NYJ",
           "home": "ARI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 35,
+          "home_score": 14,
           "market_favorite": "NYJ",
           "market_spread": -4.5,
           "market_total": 42.5,
@@ -76760,10 +77168,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "NYJ",
+          "ats_winner": "NYJ",
+          "total_result": "over",
+          "combined_points": 49,
           "market_snapshots": [
             {
               "favorite": "NYJ",
@@ -76897,7 +77305,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873135",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873135"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "NYJ_first_downs": 25,
+              "NYJ_net_yards": 415,
+              "NYJ_net_passing_yards": 288,
+              "NYJ_net_rushing_yards": 127,
+              "NYJ_turnovers": 3,
+              "NYJ_time_of_possession": "35:51",
+              "NYJ_penalties": 5,
+              "NYJ_penalty_yards": 39,
+              "ARI_first_downs": 16,
+              "ARI_net_yards": 361,
+              "ARI_net_passing_yards": 286,
+              "ARI_net_rushing_yards": 75,
+              "ARI_turnovers": 3,
+              "ARI_time_of_possession": "24:09",
+              "ARI_penalties": 8,
+              "ARI_penalty_yards": 80
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "NYJ",
+          "grading_spread": -4.5,
+          "grading_total": 42.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-DAL-LAR",
@@ -76906,9 +77365,9 @@
           "schedule_detail": "Sun, December 20th at 4:25 PM EST",
           "away": "DAL",
           "home": "LAR",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 23,
+          "home_score": 30,
           "market_favorite": "LAR",
           "market_spread": -3.5,
           "market_total": 51.5,
@@ -76919,10 +77378,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "LAR",
+          "ats_winner": "LAR",
+          "total_result": "over",
+          "combined_points": 53,
           "market_snapshots": [
             {
               "favorite": "LAR",
@@ -77056,7 +77515,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873136",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873136"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "DAL_first_downs": 18,
+              "DAL_net_yards": 276,
+              "DAL_net_passing_yards": 161,
+              "DAL_net_rushing_yards": 115,
+              "DAL_turnovers": 1,
+              "DAL_time_of_possession": "23:05",
+              "DAL_penalties": 7,
+              "DAL_penalty_yards": 83,
+              "LAR_first_downs": 32,
+              "LAR_net_yards": 370,
+              "LAR_net_passing_yards": 180,
+              "LAR_net_rushing_yards": 190,
+              "LAR_turnovers": 0,
+              "LAR_time_of_possession": "36:55",
+              "LAR_penalties": 4,
+              "LAR_penalty_yards": 36
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "LAR",
+          "grading_spread": -3.5,
+          "grading_total": 51.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-DEN-LV",
@@ -77065,9 +77575,9 @@
           "schedule_detail": "Sun, December 20th at 4:25 PM EST",
           "away": "DEN",
           "home": "LV",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 31,
+          "home_score": 30,
           "market_favorite": "DEN",
           "market_spread": -7,
           "market_total": 45.5,
@@ -77078,10 +77588,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "DEN",
+          "ats_winner": "LV",
+          "total_result": "over",
+          "combined_points": 61,
           "market_snapshots": [
             {
               "favorite": "DEN",
@@ -77215,7 +77725,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873137",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873137"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "DEN_first_downs": 24,
+              "DEN_net_yards": 398,
+              "DEN_net_passing_yards": 326,
+              "DEN_net_rushing_yards": 72,
+              "DEN_turnovers": 2,
+              "DEN_time_of_possession": "28:27",
+              "DEN_penalties": 6,
+              "DEN_penalty_yards": 46,
+              "LV_first_downs": 19,
+              "LV_net_yards": 382,
+              "LV_net_passing_yards": 204,
+              "LV_net_rushing_yards": 178,
+              "LV_turnovers": 1,
+              "LV_time_of_possession": "31:33",
+              "LV_penalties": 5,
+              "LV_penalty_yards": 38
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "DEN",
+          "grading_spread": -7,
+          "grading_total": 45.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-DET-MIN",
@@ -77224,9 +77785,9 @@
           "schedule_detail": "Sun, December 20th at 8:20 PM EST",
           "away": "DET",
           "home": "MIN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 27,
+          "home_score": 24,
           "market_favorite": "MIN",
           "market_spread": -4.5,
           "market_total": 44.5,
@@ -77237,10 +77798,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "DET",
+          "ats_winner": "DET",
+          "total_result": "over",
+          "combined_points": 51,
           "market_snapshots": [
             {
               "favorite": "MIN",
@@ -77374,7 +77935,58 @@
             }
           ],
           "market_provider": "DraftKings Sportsbook",
-          "market_verified_at": "2026-12-20T11:06:20Z"
+          "market_verified_at": "2026-12-20T11:06:20Z",
+          "verified_at": "2026-12-21T19:46:28.904Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873138",
+              "verified_at": "2026-12-21T19:46:28.904Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873138"
+            ],
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "available_metrics": {
+              "DET_first_downs": 14,
+              "DET_net_yards": 293,
+              "DET_net_passing_yards": 158,
+              "DET_net_rushing_yards": 135,
+              "DET_turnovers": 0,
+              "DET_time_of_possession": "29:26",
+              "DET_penalties": 3,
+              "DET_penalty_yards": 18,
+              "MIN_first_downs": 23,
+              "MIN_net_yards": 278,
+              "MIN_net_passing_yards": 202,
+              "MIN_net_rushing_yards": 76,
+              "MIN_turnovers": 2,
+              "MIN_time_of_possession": "30:34",
+              "MIN_penalties": 4,
+              "MIN_penalty_yards": 40
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "MIN",
+          "grading_spread": -4.5,
+          "grading_total": 44.5,
+          "grading_provider": "DraftKings Sportsbook",
+          "grading_market_as_of": "2026-12-20T11:06:20Z",
+          "grading_verified_at": "2026-12-21T19:46:29.157Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://sportsbook.draftkings.com/leagues/football/nfl"
         },
         {
           "game_id": "2026-W15-NE-KC",
@@ -77386,13 +77998,13 @@
           "status": "scheduled",
           "away_score": null,
           "home_score": null,
-          "market_favorite": null,
-          "market_spread": null,
-          "market_total": null,
-          "away_spread_price": null,
-          "home_spread_price": null,
-          "over_price": null,
-          "under_price": null,
+          "market_favorite": "KC",
+          "market_spread": -10.5,
+          "market_total": 36.5,
+          "away_spread_price": -109,
+          "home_spread_price": -110,
+          "over_price": -113,
+          "under_price": -106,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -77400,7 +78012,56 @@
           "ats_winner": null,
           "total_result": null,
           "combined_points": null,
-          "market_snapshots": [],
+          "market_snapshots": [
+            {
+              "favorite": "KC",
+              "total": 38.5,
+              "away_spread": 10.5,
+              "home_spread": -10.5,
+              "away_moneyline": 443,
+              "home_moneyline": -594,
+              "away_spread_price": -109,
+              "home_spread_price": -110,
+              "over_price": -112,
+              "under_price": -107,
+              "favorite_spread": -10.5,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+              "captured_at": "2026-12-15T19:46:46.038Z",
+              "retrieved_at": "2026-12-15T19:46:46.038Z",
+              "spread_captured_at": "2026-12-15T19:46:46.038Z",
+              "total_captured_at": "2026-12-15T19:46:46.038Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Original pregame forecast reference",
+              "evidence_url": "https://github.com/yarnbucket/WTO/blob/f79ff9d/wto-ex-week15-20261215.json",
+              "imported_at": "2026-12-21T19:46:28.904Z"
+            },
+            {
+              "favorite": "KC",
+              "favorite_spread": -10.5,
+              "total": 36.5,
+              "away_spread": 10.5,
+              "home_spread": -10.5,
+              "away_spread_price": -109,
+              "home_spread_price": -110,
+              "over_price": -113,
+              "under_price": -106,
+              "away_moneyline": 453,
+              "home_moneyline": -610,
+              "provider": "DraftKings via ESPN",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+              "captured_at": "2026-12-21T19:46:01.448Z",
+              "retrieved_at": "2026-12-21T19:46:01.448Z",
+              "spread_captured_at": "2026-12-21T19:46:01.448Z",
+              "total_captured_at": "2026-12-21T19:46:01.448Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Monday pregame reference; not closing"
+            }
+          ],
           "season_type": "REG",
           "source_note": "Official regular-season matchup populated; scores and betting markets will be added only when verified.",
           "schedule_provider": "NFL / ESPN schedule feed",
@@ -77507,7 +78168,12 @@
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
             }
-          ]
+          ],
+          "away_moneyline": 453,
+          "home_moneyline": -610,
+          "market_as_of": "2026-12-21T19:46:01.448Z",
+          "price_timestamp": "2026-12-21T19:46:01.448Z",
+          "price_provider": "DraftKings via ESPN"
         }
       ]
     },

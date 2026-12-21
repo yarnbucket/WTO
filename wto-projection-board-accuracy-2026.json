@@ -269,6 +269,467 @@
           }
         }
       ]
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "scope": "Sunday slate",
+      "date": "2026-12-20",
+      "board_path": "wto-sunday-projections-week15-20261219.json",
+      "board_sha256": "3f5a546ab3c958774dd6ea2553d08aad8da834b341aa06ac9247bcd74e102e84",
+      "board_captured_at": "2026-12-19T23:47:00Z",
+      "graded_at": "2026-12-21T19:46:29.531Z",
+      "final_count": 12,
+      "games_count": 12,
+      "records": {
+        "winner": {
+          "wins": 5,
+          "losses": 4,
+          "pushes": 1,
+          "no_picks": 2,
+          "pending": 0,
+          "win_pct": 55.6
+        },
+        "ats": {
+          "wins": 4,
+          "losses": 8,
+          "pushes": 0,
+          "no_picks": 0,
+          "pending": 0,
+          "win_pct": 33.3
+        },
+        "total": {
+          "wins": 7,
+          "losses": 5,
+          "pushes": 0,
+          "no_picks": 0,
+          "pending": 0,
+          "win_pct": 58.3
+        }
+      },
+      "games": [
+        {
+          "game_id": "2026-W15-ATL-WAS",
+          "calls": {
+            "winner": "WAS",
+            "ats": "ATL +6",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "WAS",
+            "spread": -6,
+            "total": 40.5
+          },
+          "final": {
+            "away_score": 22,
+            "home_score": 21,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873127",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "LOSS",
+            "ats": "WIN",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W15-BAL-PIT",
+          "calls": {
+            "winner": "PIT",
+            "ats": "PIT -3",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "PIT",
+            "spread": -3,
+            "total": 39.5
+          },
+          "final": {
+            "away_score": 13,
+            "home_score": 13,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873128",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "PUSH",
+            "ats": "LOSS",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W15-CIN-CAR",
+          "calls": {
+            "winner": "CIN",
+            "ats": "CIN -3.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "CIN",
+            "spread": -3.5,
+            "total": 54.5
+          },
+          "final": {
+            "away_score": 20,
+            "home_score": 45,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873129",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "LOSS",
+            "ats": "LOSS",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W15-CLE-NYG",
+          "calls": {
+            "winner": null,
+            "ats": "CLE +2.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "NYG",
+            "spread": -2.5,
+            "total": 39.5
+          },
+          "final": {
+            "away_score": 13,
+            "home_score": 21,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873130",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "NO PICK",
+            "ats": "LOSS",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W15-IND-TEN",
+          "calls": {
+            "winner": "IND",
+            "ats": "IND +1.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "TEN",
+            "spread": -1.5,
+            "total": 47.5
+          },
+          "final": {
+            "away_score": 14,
+            "home_score": 20,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873131",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "LOSS",
+            "ats": "LOSS",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W15-JAX-HOU",
+          "calls": {
+            "winner": "JAX",
+            "ats": "JAX -3",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "JAX",
+            "spread": -3,
+            "total": 47.5
+          },
+          "final": {
+            "away_score": 16,
+            "home_score": 10,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873132",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "WIN",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W15-MIA-GB",
+          "calls": {
+            "winner": "GB",
+            "ats": "MIA +13.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "GB",
+            "spread": -13.5,
+            "total": 42.5
+          },
+          "final": {
+            "away_score": 7,
+            "home_score": 28,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873133",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "LOSS",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W15-NO-TB",
+          "calls": {
+            "winner": "TB",
+            "ats": "TB -6.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "TB",
+            "spread": -6.5,
+            "total": 44.5
+          },
+          "final": {
+            "away_score": 32,
+            "home_score": 20,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873134",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "LOSS",
+            "ats": "LOSS",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W15-NYJ-ARI",
+          "calls": {
+            "winner": "NYJ",
+            "ats": "ARI +3.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "NYJ",
+            "spread": -3.5,
+            "total": 44.5
+          },
+          "final": {
+            "away_score": 35,
+            "home_score": 14,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873135",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "LOSS",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W15-DAL-LAR",
+          "calls": {
+            "winner": "LAR",
+            "ats": "LAR -3.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "LAR",
+            "spread": -3.5,
+            "total": 51.5
+          },
+          "final": {
+            "away_score": 23,
+            "home_score": 30,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873136",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "WIN",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W15-DEN-LV",
+          "calls": {
+            "winner": "DEN",
+            "ats": "DEN -5.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "DEN",
+            "spread": -5.5,
+            "total": 44.5
+          },
+          "final": {
+            "away_score": 31,
+            "home_score": 30,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873137",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "LOSS",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W15-DET-MIN",
+          "calls": {
+            "winner": null,
+            "ats": "DET +3.5",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "MIN",
+            "spread": -3.5,
+            "total": 46.5
+          },
+          "final": {
+            "away_score": 27,
+            "home_score": 24,
+            "verified_at": "2026-12-21T19:46:28.904Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              },
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873138",
+                "verified_at": "2026-12-21T19:46:28.904Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "NO PICK",
+            "ats": "WIN",
+            "total": "LOSS"
+          }
+        }
+      ],
+      "revision_reason": "New verified finals"
     }
   ]
 }
