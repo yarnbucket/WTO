@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-21T19:46:29.157Z",
+  "updated_at": "2026-12-22T19:47:51.375Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -74665,7 +74665,7 @@
     },
     {
       "week": 15,
-      "status": "scheduled",
+      "status": "final",
       "populated_at": "2026-09-22T06:01:56-04:00",
       "games": [
         {
@@ -77995,9 +77995,9 @@
           "schedule_detail": "Mon, December 21st at 8:15 PM EST",
           "away": "NE",
           "home": "KC",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 23,
+          "home_score": 20,
           "market_favorite": "KC",
           "market_spread": -10.5,
           "market_total": 36.5,
@@ -78008,10 +78008,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "NE",
+          "ats_winner": "NE",
+          "total_result": "over",
+          "combined_points": 43,
           "market_snapshots": [
             {
               "favorite": "KC",
@@ -78060,6 +78060,29 @@
               "line_type": "market_snapshot",
               "market_scope": "full_game",
               "label": "Monday pregame reference; not closing"
+            },
+            {
+              "favorite": "KC",
+              "favorite_spread": -10.5,
+              "total": 36.5,
+              "away_spread": 10.5,
+              "home_spread": -10.5,
+              "away_spread_price": -109,
+              "home_spread_price": -110,
+              "over_price": -124,
+              "under_price": 103,
+              "away_moneyline": 468,
+              "home_moneyline": -640,
+              "provider": "DraftKings via Kings Playbook",
+              "source_url": "https://www.kingsplaybook.org/nfl/game/2557-new-england-patriots-at-kansas-city-chiefs",
+              "captured_at": "2026-12-22T00:02:00Z",
+              "spread_captured_at": "2026-12-22T00:02:00Z",
+              "total_captured_at": "2026-12-22T00:02:00Z",
+              "provider_timestamp": "2026-12-22T00:02:00Z",
+              "imported_at": "2026-12-22T19:47:51.208Z",
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Archived sportsbook quote explicitly labeled Dec 21 6:02 PM CT; not certified closing."
             }
           ],
           "season_type": "REG",
@@ -78173,7 +78196,62 @@
           "home_moneyline": -610,
           "market_as_of": "2026-12-21T19:46:01.448Z",
           "price_timestamp": "2026-12-21T19:46:01.448Z",
-          "price_provider": "DraftKings via ESPN"
+          "price_provider": "DraftKings via ESPN",
+          "verified_at": "2026-12-22T19:47:51.208Z",
+          "result_sources": [
+            {
+              "provider": "NFL gamebook",
+              "url": "https://static.www.nfl.com/image/upload/v1797927921/gamecenter/ac7f6aff-4feb-11f1-abca-2c54536568a9.pdf#page=4",
+              "verified_at": "2026-12-22T19:47:51.208Z"
+            },
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873139",
+              "verified_at": "2026-12-22T19:47:51.208Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "NFL gamebook",
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://static.www.nfl.com/image/upload/v1797927921/gamecenter/ac7f6aff-4feb-11f1-abca-2c54536568a9.pdf#page=4",
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873139"
+            ],
+            "verified_at": "2026-12-22T19:47:51.208Z",
+            "available_metrics": {
+              "NE_first_downs": 21,
+              "NE_net_yards": 336,
+              "NE_net_passing_yards": 219,
+              "NE_net_rushing_yards": 117,
+              "NE_turnovers": 1,
+              "NE_time_of_possession": "31:15",
+              "NE_penalties": 7,
+              "NE_penalty_yards": 55,
+              "KC_first_downs": 19,
+              "KC_net_yards": 265,
+              "KC_net_passing_yards": 104,
+              "KC_net_rushing_yards": 161,
+              "KC_turnovers": 0,
+              "KC_time_of_possession": "28:45",
+              "KC_penalties": 3,
+              "KC_penalty_yards": 25,
+              "NE_gross_passing_yards": 255,
+              "KC_gross_passing_yards": 109
+            },
+            "unavailable_fields": [
+              "player_stats"
+            ]
+          },
+          "grading_favorite": "KC",
+          "grading_spread": -10.5,
+          "grading_total": 36.5,
+          "grading_provider": "DraftKings via Kings Playbook",
+          "grading_market_as_of": "2026-12-22T00:02:00Z",
+          "grading_verified_at": "2026-12-22T19:47:51.375Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://www.kingsplaybook.org/nfl/game/2557-new-england-patriots-at-kansas-city-chiefs"
         }
       ]
     },
@@ -80452,9 +80530,9 @@
         },
         {
           "game_id": "2026-W17-DEN-NE",
-          "kickoff_et": "2027-01-03T00:00:00-05:00",
-          "kickoff_time_tbd": true,
-          "schedule_detail": "1/3 - TBD",
+          "kickoff_et": "2027-01-03T20:20:00-05:00",
+          "kickoff_time_tbd": false,
+          "schedule_detail": "Sun, January 3rd at 8:20 PM EST",
           "away": "DEN",
           "home": "NE",
           "status": "scheduled",
@@ -80477,9 +80555,9 @@
           "market_snapshots": [],
           "season_type": "REG",
           "source_note": "Official matchup populated; NFL date/time remains subject to flex scheduling and is displayed as TBD until announced.",
-          "schedule_provider": "NFL / ESPN schedule feed",
-          "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots",
-          "schedule_verified_at": "2026-09-22T06:01:56-04:00",
+          "schedule_provider": "NFL official Week 17 flex release",
+          "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-week-17-schedule--broncos-patriots-to-sunday-night",
+          "schedule_verified_at": "2026-12-22T19:47:51.208Z",
           "schedule_game_id": "401873157",
           "opening_unavailable": {
             "game_id": "2026-W17-DEN-NE",
@@ -80585,9 +80663,9 @@
         },
         {
           "game_id": "2026-W17-KC-LAC",
-          "kickoff_et": "2027-01-03T00:00:00-05:00",
-          "kickoff_time_tbd": true,
-          "schedule_detail": "1/3 - TBD",
+          "kickoff_et": "2027-01-02T20:00:00-05:00",
+          "kickoff_time_tbd": false,
+          "schedule_detail": "Sat, January 2nd at 8:00 PM EST",
           "away": "KC",
           "home": "LAC",
           "status": "scheduled",
@@ -80610,9 +80688,9 @@
           "market_snapshots": [],
           "season_type": "REG",
           "source_note": "Official matchup populated; NFL date/time remains subject to flex scheduling and is displayed as TBD until announced.",
-          "schedule_provider": "NFL / ESPN schedule feed",
-          "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers",
-          "schedule_verified_at": "2026-09-22T06:01:56-04:00",
+          "schedule_provider": "NFL official Week 17 flex release",
+          "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-week-17-schedule--broncos-patriots-to-sunday-night",
+          "schedule_verified_at": "2026-12-22T19:47:51.208Z",
           "schedule_game_id": "401873158",
           "opening_unavailable": {
             "game_id": "2026-W17-KC-LAC",
@@ -80718,9 +80796,9 @@
         },
         {
           "game_id": "2026-W17-LAR-TB",
-          "kickoff_et": "2027-01-03T00:00:00-05:00",
-          "kickoff_time_tbd": true,
-          "schedule_detail": "1/3 - TBD",
+          "kickoff_et": "2027-01-03T13:00:00-05:00",
+          "kickoff_time_tbd": false,
+          "schedule_detail": "Sun, January 3rd at 1:00 PM EST",
           "away": "LAR",
           "home": "TB",
           "status": "scheduled",
@@ -80743,9 +80821,9 @@
           "market_snapshots": [],
           "season_type": "REG",
           "source_note": "Official matchup populated; NFL date/time remains subject to flex scheduling and is displayed as TBD until announced.",
-          "schedule_provider": "NFL / ESPN schedule feed",
-          "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers",
-          "schedule_verified_at": "2026-09-22T06:01:56-04:00",
+          "schedule_provider": "NFL official Week 17 flex release",
+          "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-week-17-schedule--broncos-patriots-to-sunday-night",
+          "schedule_verified_at": "2026-12-22T19:47:51.208Z",
           "schedule_game_id": "401873159",
           "opening_unavailable": {
             "game_id": "2026-W17-LAR-TB",
@@ -80851,9 +80929,9 @@
         },
         {
           "game_id": "2026-W17-WAS-JAX",
-          "kickoff_et": "2027-01-03T00:00:00-05:00",
-          "kickoff_time_tbd": true,
-          "schedule_detail": "1/3 - TBD",
+          "kickoff_et": "2027-01-02T16:30:00-05:00",
+          "kickoff_time_tbd": false,
+          "schedule_detail": "Sat, January 2nd at 4:30 PM EST",
           "away": "WAS",
           "home": "JAX",
           "status": "scheduled",
@@ -80876,9 +80954,9 @@
           "market_snapshots": [],
           "season_type": "REG",
           "source_note": "Official matchup populated; NFL date/time remains subject to flex scheduling and is displayed as TBD until announced.",
-          "schedule_provider": "NFL / ESPN schedule feed",
-          "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars",
-          "schedule_verified_at": "2026-09-22T06:01:56-04:00",
+          "schedule_provider": "NFL official Week 17 flex release",
+          "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-week-17-schedule--broncos-patriots-to-sunday-night",
+          "schedule_verified_at": "2026-12-22T19:47:51.208Z",
           "schedule_game_id": "401873160",
           "opening_unavailable": {
             "game_id": "2026-W17-WAS-JAX",
@@ -82181,9 +82259,9 @@
         },
         {
           "game_id": "2026-W17-PHI-SF",
-          "kickoff_et": "2027-01-03T20:20:00-05:00",
+          "kickoff_et": "2027-01-03T16:25:00-05:00",
           "kickoff_time_tbd": false,
-          "schedule_detail": "Sun, January 3rd at 8:20 PM EST",
+          "schedule_detail": "Sun, January 3rd at 4:25 PM EST",
           "away": "PHI",
           "home": "SF",
           "status": "scheduled",
@@ -82206,9 +82284,9 @@
           "market_snapshots": [],
           "season_type": "REG",
           "source_note": "Official regular-season matchup populated; scores and betting markets will be added only when verified.",
-          "schedule_provider": "NFL / ESPN schedule feed",
-          "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers",
-          "schedule_verified_at": "2026-09-22T06:01:56-04:00",
+          "schedule_provider": "NFL official Week 17 flex release",
+          "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-week-17-schedule--broncos-patriots-to-sunday-night",
+          "schedule_verified_at": "2026-12-22T19:47:51.208Z",
           "schedule_game_id": "401873170",
           "opening_unavailable": {
             "game_id": "2026-W17-PHI-SF",

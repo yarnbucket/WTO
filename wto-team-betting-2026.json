@@ -3,7 +3,7 @@
   "season": 2026,
   "title": "WTO Team Betting Tracker",
   "source_of_truth": "ff26-nfl-lines-2026.json",
-  "generated_at": "2026-12-21T19:46:29.157Z",
+  "generated_at": "2026-12-22T19:47:51.375Z",
   "methodology": {
     "ats": "Grade against the same complete recorded closing pair or last verified pregame snapshot as INFO. Favorite spreads are negative; pushes excluded from percentages; pick’em games excluded from favorite/underdog splits.",
     "totals": "The game Over/Under result is applied equally to both participating teams.",
@@ -10366,17 +10366,17 @@
       "name": "Kansas City Chiefs",
       "straight_up": {
         "wins": 9,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "ats": {
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "pushes": 1
       },
       "favorite_ats": {
         "wins": 6,
-        "losses": 3,
+        "losses": 4,
         "pushes": 0
       },
       "underdog_ats": {
@@ -10386,7 +10386,7 @@
       },
       "home_ats": {
         "wins": 4,
-        "losses": 1,
+        "losses": 2,
         "pushes": 0
       },
       "away_ats": {
@@ -10395,13 +10395,13 @@
         "pushes": 1
       },
       "totals": {
-        "overs": 6,
+        "overs": 7,
         "unders": 7,
         "pushes": 0
       },
-      "points_for": 318,
-      "points_against": 216,
-      "final_games": 13,
+      "points_for": 338,
+      "points_against": 239,
+      "final_games": 14,
       "games": [
         {
           "game_id": "2026-W01-DEN-KC",
@@ -11000,10 +11000,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W15-NE-KC",
+          "kickoff_et": "2026-12-21T20:15:00-05:00",
+          "status": "final",
+          "opening_favorite": null,
+          "opening_spread": null,
+          "opening_total": null,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "KC",
+          "grading_spread": -10.5,
+          "grading_total": 36.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-22T00:02:00Z",
+          "combined_points": 43,
+          "total_result": "over",
+          "verified_at": "2026-12-22T19:47:51.208Z",
+          "week": 15,
+          "opponent": "NE",
+          "venue": "home",
+          "score_for": 20,
+          "score_against": 23,
+          "straight_up_result": "loss",
+          "market_role": "favorite",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": null,
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": 6.5,
+            "final_outcome": "KC 20, NE 23; loss; over",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": null,
+            "opening_source_url": null,
+            "opening_verified_at": null,
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 24.5,
-      "average_points_against": 16.6
+      "average_points_for": 24.1,
+      "average_points_against": 17.1
     },
     "LV": {
       "team": "LV",
@@ -14459,12 +14505,12 @@
       "team": "NE",
       "name": "New England Patriots",
       "straight_up": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0
       },
       "ats": {
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "pushes": 1
       },
@@ -14474,7 +14520,7 @@
         "pushes": 0
       },
       "underdog_ats": {
-        "wins": 3,
+        "wins": 4,
         "losses": 3,
         "pushes": 1
       },
@@ -14484,18 +14530,18 @@
         "pushes": 0
       },
       "away_ats": {
-        "wins": 2,
+        "wins": 3,
         "losses": 4,
         "pushes": 1
       },
       "totals": {
-        "overs": 8,
+        "overs": 9,
         "unders": 5,
         "pushes": 0
       },
-      "points_for": 291,
-      "points_against": 286,
-      "final_games": 13,
+      "points_for": 314,
+      "points_against": 306,
+      "final_games": 14,
       "games": [
         {
           "game_id": "2026-W01-NE-SEA",
@@ -15094,10 +15140,56 @@
             "opening_verified_at": "2026-12-03T16:58:58.567651+00:00",
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W15-NE-KC",
+          "kickoff_et": "2026-12-21T20:15:00-05:00",
+          "status": "final",
+          "opening_favorite": null,
+          "opening_spread": null,
+          "opening_total": null,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "KC",
+          "grading_spread": -10.5,
+          "grading_total": 36.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-22T00:02:00Z",
+          "combined_points": 43,
+          "total_result": "over",
+          "verified_at": "2026-12-22T19:47:51.208Z",
+          "week": 15,
+          "opponent": "KC",
+          "venue": "away",
+          "score_for": 23,
+          "score_against": 20,
+          "straight_up_result": "win",
+          "market_role": "underdog",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": null,
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": 6.5,
+            "final_outcome": "NE 23, KC 20; win; over",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": null,
+            "opening_source_url": null,
+            "opening_verified_at": null,
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
       "average_points_for": 22.4,
-      "average_points_against": 22
+      "average_points_against": 21.9
     },
     "NO": {
       "team": "NO",
