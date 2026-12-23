@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "20c91ee5a3145979fc00ec30ba3a6332bef13f9da90ad5ba129b7d3f0a250dbd",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "a56129ed22cc7369a3050175fa1728e650ec3d79efecd623cb292e75e11097ad",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-CHI-BUF",
+          "away": "CHI",
+          "home": "BUF",
+          "kickoff": "2026-12-19T20:20:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-CHI-BUF-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "BUF",
+            "win_probability": 0.606,
+            "confidence_grade": "UNRATED",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "BUF",
+            "spread": -2.5,
+            "total": 56.5
+          }
+        }
+      ]
+    }
+  }
+}

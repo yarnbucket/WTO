@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "191c638292b5ec67f0488cd67ebf2f30dce97b58cefcf9c9f7695e6e07ed8d99",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "4ad7baf9fa6b2c154a9d08b9a55203bcd2d10af8107e52153e78fdb5db91cc5a",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-JAX-HOU",
+          "away": "JAX",
+          "home": "HOU",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-JAX-HOU-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "JAX",
+            "win_probability": 0.702,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "HOU",
+            "spread": -3.5,
+            "total": 42.5
+          }
+        }
+      ]
+    }
+  }
+}

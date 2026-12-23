@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_sha256": "089078b2be30ef534110559dc514e2a0e92c632cb20c121835240330ea5b1efb",
+  "lock": {
+    "schema_version": 1,
+    "sha256": "4afbd815d685ee31440390020ad13d58857857bd547fea6c067ef82ae1e24a92",
+    "snapshot": {
+      "schema_version": 1,
+      "season": 2026,
+      "week": 15,
+      "captured_at": "2026-12-15T19:47:20.863Z",
+      "model_version": "wto-points-recovered-baseline-v1",
+      "games": [
+        {
+          "game_id": "2026-W15-NO-TB",
+          "away": "NO",
+          "home": "TB",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "projection_generated_at": "2026-12-15T19:46:50.284Z",
+          "projection_revision_id": "2026-W15-NO-TB-baseline-recovery-2026-12-15T19:46:50.284Z",
+          "market_as_of": "2026-12-15T19:46:46.038Z",
+          "projection": {
+            "winner": "TB",
+            "win_probability": 0.731,
+            "confidence_grade": "A",
+            "confidence_policy_id": "wto-prospective-probability-bands-v1"
+          },
+          "market": {
+            "favorite": "TB",
+            "spread": -6.5,
+            "total": 42.5
+          }
+        }
+      ]
+    }
+  }
+}
