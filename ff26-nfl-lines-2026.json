@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-27T11:05:19.143Z",
+  "updated_at": "2026-12-27T14:58:07.509+00:00",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -78277,9 +78277,9 @@
           "home_spread_price": -106,
           "over_price": -110,
           "under_price": -109,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "HOU",
+          "closing_spread": -6.5,
+          "closing_total": 35.5,
           "straight_up_winner": "HOU",
           "ats_winner": "PHI",
           "total_result": "under",
@@ -78610,15 +78610,6 @@
             ]
           },
           "went_to_overtime": false,
-          "closing_unavailable": {
-            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
-            "checked_at": "2026-12-27T11:02:24.199Z",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
-              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
-              "https://www.actionnetwork.com/nfl/game-odds"
-            ]
-          },
           "grading_favorite": "HOU",
           "grading_spread": -6.5,
           "grading_total": 35.5,
@@ -78626,7 +78617,60 @@
           "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
           "grading_verified_at": "2026-12-27T11:05:19.143Z",
           "grading_line_type": "latest_verified_pregame_snapshot",
-          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16",
+          "closing_provider": "BETTR Edge US sportsbook consensus",
+          "closing_source_url": "https://www.bettredge.com/line-movement/nfl/houston-texans-vs-philadelphia-eagles-2026-12-24",
+          "closing_market_timestamp": null,
+          "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+          "closing_line_type": "archived_consensus_close",
+          "closing_away_spread_price": -108,
+          "closing_home_spread_price": -111,
+          "closing_over_price": -105,
+          "closing_under_price": -114,
+          "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff and LineSmart independently matches the numbers.",
+          "closing_verification_snapshots": [
+            {
+              "closing_favorite": "HOU",
+              "closing_spread": -6.5,
+              "closing_total": 35.5,
+              "closing_provider": "BETTR Edge US sportsbook consensus",
+              "closing_source_url": "https://www.bettredge.com/line-movement/nfl/houston-texans-vs-philadelphia-eagles-2026-12-24",
+              "closing_market_timestamp": null,
+              "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+              "closing_line_type": "archived_consensus_close",
+              "closing_away_spread_price": -108,
+              "closing_home_spread_price": -111,
+              "closing_over_price": -105,
+              "closing_under_price": -114,
+              "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff and LineSmart independently matches the numbers.",
+              "corroboration_urls": [
+                "https://linesmart.app/nfl/results/2026-12/"
+              ],
+              "scope": "full_game"
+            }
+          ],
+          "closing_followups": [
+            {
+              "checked_at": "2026-12-27T14:58:07.509+00:00",
+              "attempted_sources": [
+                "https://www.bettredge.com/line-movement/nfl/houston-texans-vs-philadelphia-eagles-2026-12-24",
+                "https://linesmart.app/nfl/results/2026-12/"
+              ],
+              "selected_reason": "BETTR explicitly defines consensus at kickoff and LineSmart independently matches the numbers.",
+              "previous_attempt": {
+                "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+                "checked_at": "2026-12-27T11:02:24.199Z",
+                "attempted_source_urls": [
+                  "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
+                  "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+                  "https://www.actionnetwork.com/nfl/game-odds"
+                ]
+              },
+              "unavailable_fields": [
+                "closing_market_timestamp"
+              ]
+            }
+          ]
         },
         {
           "game_id": "2026-W16-GB-CHI",
@@ -78645,9 +78689,9 @@
           "home_spread_price": -101,
           "over_price": -104,
           "under_price": -115,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CHI",
+          "closing_spread": -3.5,
+          "closing_total": 47.5,
           "straight_up_winner": "CHI",
           "ats_winner": "GB",
           "total_result": "under",
@@ -78978,15 +79022,6 @@
             ]
           },
           "went_to_overtime": false,
-          "closing_unavailable": {
-            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
-            "checked_at": "2026-12-27T11:02:24.383Z",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
-              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
-              "https://www.actionnetwork.com/nfl/game-odds"
-            ]
-          },
           "grading_favorite": "CHI",
           "grading_spread": -3.5,
           "grading_total": 48.5,
@@ -78994,7 +79029,64 @@
           "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
           "grading_verified_at": "2026-12-27T11:05:19.143Z",
           "grading_line_type": "latest_verified_pregame_snapshot",
-          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16",
+          "closing_provider": "DraftKings via Sports Tool",
+          "closing_source_url": "https://www.thesportstool.com/nfl/packers-bears-2026-12-25",
+          "closing_market_timestamp": null,
+          "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+          "closing_line_type": "archived_sportsbook_close",
+          "closing_away_spread_price": -116,
+          "closing_home_spread_price": -103,
+          "closing_over_price": -114,
+          "closing_under_price": -105,
+          "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. Sports Tool identifies its frozen pregame DraftKings prices; The Odds Gap independently agrees on both numbers but has different total ticks. Keep prices from Sports Tool only.",
+          "closing_verification_snapshots": [
+            {
+              "closing_favorite": "CHI",
+              "closing_spread": -3.5,
+              "closing_total": 47.5,
+              "closing_provider": "DraftKings via Sports Tool",
+              "closing_source_url": "https://www.thesportstool.com/nfl/packers-bears-2026-12-25",
+              "closing_market_timestamp": null,
+              "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+              "closing_line_type": "archived_sportsbook_close",
+              "closing_away_spread_price": -116,
+              "closing_home_spread_price": -103,
+              "closing_over_price": -114,
+              "closing_under_price": -105,
+              "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. Sports Tool identifies its frozen pregame DraftKings prices; The Odds Gap independently agrees on both numbers but has different total ticks. Keep prices from Sports Tool only.",
+              "corroboration_urls": [
+                "https://linesmart.app/nfl/results/2026-12/",
+                "https://theoddsgap.com/odds/nfl/green-bay-packers-vs-chicago-bears/2026-12-25",
+                "https://wagerbird.com/markets/nfl/green-bay-packers-at-chicago-bears-total-2026-12-25-39038"
+              ],
+              "scope": "full_game"
+            }
+          ],
+          "closing_followups": [
+            {
+              "checked_at": "2026-12-27T14:58:07.509+00:00",
+              "attempted_sources": [
+                "https://www.thesportstool.com/nfl/packers-bears-2026-12-25",
+                "https://linesmart.app/nfl/results/2026-12/",
+                "https://theoddsgap.com/odds/nfl/green-bay-packers-vs-chicago-bears/2026-12-25",
+                "https://wagerbird.com/markets/nfl/green-bay-packers-at-chicago-bears-total-2026-12-25-39038"
+              ],
+              "selected_reason": "Sports Tool identifies its frozen pregame DraftKings prices; The Odds Gap independently agrees on both numbers but has different total ticks. Keep prices from Sports Tool only.",
+              "previous_attempt": {
+                "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+                "checked_at": "2026-12-27T11:02:24.383Z",
+                "attempted_source_urls": [
+                  "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
+                  "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+                  "https://www.actionnetwork.com/nfl/game-odds"
+                ]
+              },
+              "unavailable_fields": [
+                "closing_market_timestamp"
+              ]
+            }
+          ]
         },
         {
           "game_id": "2026-W16-BUF-DEN",
@@ -79013,9 +79105,9 @@
           "home_spread_price": -102,
           "over_price": -108,
           "under_price": -111,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "BUF",
+          "closing_spread": -3,
+          "closing_total": 53.5,
           "straight_up_winner": "BUF",
           "ats_winner": "BUF",
           "total_result": "under",
@@ -79346,15 +79438,6 @@
             ]
           },
           "went_to_overtime": false,
-          "closing_unavailable": {
-            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
-            "checked_at": "2026-12-27T11:02:24.447Z",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
-              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
-              "https://www.actionnetwork.com/nfl/game-odds"
-            ]
-          },
           "grading_favorite": "BUF",
           "grading_spread": -3,
           "grading_total": 52.5,
@@ -79362,7 +79445,62 @@
           "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
           "grading_verified_at": "2026-12-27T11:05:19.143Z",
           "grading_line_type": "latest_verified_pregame_snapshot",
-          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16",
+          "closing_provider": "DraftKings via The Odds Gap",
+          "closing_source_url": "https://theoddsgap.com/odds/nfl/buffalo-bills-vs-denver-broncos/2026-12-25",
+          "closing_market_timestamp": null,
+          "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+          "closing_line_type": "archived_sportsbook_close",
+          "closing_away_spread_price": -113,
+          "closing_home_spread_price": -106,
+          "closing_over_price": -105,
+          "closing_under_price": -114,
+          "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. Closing number confirmed by BETTR and LineSmart; use only the DraftKings row for the four prices. The archive-level scan time is not a native quote timestamp.",
+          "closing_verification_snapshots": [
+            {
+              "closing_favorite": "BUF",
+              "closing_spread": -3,
+              "closing_total": 53.5,
+              "closing_provider": "DraftKings via The Odds Gap",
+              "closing_source_url": "https://theoddsgap.com/odds/nfl/buffalo-bills-vs-denver-broncos/2026-12-25",
+              "closing_market_timestamp": null,
+              "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+              "closing_line_type": "archived_sportsbook_close",
+              "closing_away_spread_price": -113,
+              "closing_home_spread_price": -106,
+              "closing_over_price": -105,
+              "closing_under_price": -114,
+              "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. Closing number confirmed by BETTR and LineSmart; use only the DraftKings row for the four prices. The archive-level scan time is not a native quote timestamp.",
+              "corroboration_urls": [
+                "https://linesmart.app/nfl/results/2026-12/",
+                "https://www.bettredge.com/line-movement/nfl/buffalo-bills-vs-denver-broncos-2026-12-25"
+              ],
+              "scope": "full_game"
+            }
+          ],
+          "closing_followups": [
+            {
+              "checked_at": "2026-12-27T14:58:07.509+00:00",
+              "attempted_sources": [
+                "https://theoddsgap.com/odds/nfl/buffalo-bills-vs-denver-broncos/2026-12-25",
+                "https://linesmart.app/nfl/results/2026-12/",
+                "https://www.bettredge.com/line-movement/nfl/buffalo-bills-vs-denver-broncos-2026-12-25"
+              ],
+              "selected_reason": "Closing number confirmed by BETTR and LineSmart; use only the DraftKings row for the four prices. The archive-level scan time is not a native quote timestamp.",
+              "previous_attempt": {
+                "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+                "checked_at": "2026-12-27T11:02:24.447Z",
+                "attempted_source_urls": [
+                  "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+                  "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+                  "https://www.actionnetwork.com/nfl/game-odds"
+                ]
+              },
+              "unavailable_fields": [
+                "closing_market_timestamp"
+              ]
+            }
+          ]
         },
         {
           "game_id": "2026-W16-LAR-SEA",
@@ -79381,9 +79519,9 @@
           "home_spread_price": -110,
           "over_price": -114,
           "under_price": -105,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "SEA",
+          "closing_spread": -3.5,
+          "closing_total": 38.5,
           "straight_up_winner": "SEA",
           "ats_winner": "SEA",
           "total_result": "under",
@@ -79714,15 +79852,6 @@
             ]
           },
           "went_to_overtime": false,
-          "closing_unavailable": {
-            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
-            "checked_at": "2026-12-27T11:02:24.247Z",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
-              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
-              "https://www.actionnetwork.com/nfl/game-odds"
-            ]
-          },
           "grading_favorite": "SEA",
           "grading_spread": -3.5,
           "grading_total": 38.5,
@@ -79730,7 +79859,60 @@
           "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
           "grading_verified_at": "2026-12-27T11:05:19.143Z",
           "grading_line_type": "latest_verified_pregame_snapshot",
-          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16",
+          "closing_provider": "DraftKings via The Odds Gap",
+          "closing_source_url": "https://theoddsgap.com/odds/nfl/los-angeles-rams-vs-seattle-seahawks/2026-12-25",
+          "closing_market_timestamp": null,
+          "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+          "closing_line_type": "archived_sportsbook_close",
+          "closing_away_spread_price": -102,
+          "closing_home_spread_price": -118,
+          "closing_over_price": -105,
+          "closing_under_price": -114,
+          "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. LineSmart and multiple closing books agree on SEA -3.5/38.5; separate BetMGM close was SEA -4/38, and ESPN’s archive showed SEA -3.5/37.5. Use only the selected DraftKings row for prices.",
+          "closing_verification_snapshots": [
+            {
+              "closing_favorite": "SEA",
+              "closing_spread": -3.5,
+              "closing_total": 38.5,
+              "closing_provider": "DraftKings via The Odds Gap",
+              "closing_source_url": "https://theoddsgap.com/odds/nfl/los-angeles-rams-vs-seattle-seahawks/2026-12-25",
+              "closing_market_timestamp": null,
+              "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+              "closing_line_type": "archived_sportsbook_close",
+              "closing_away_spread_price": -102,
+              "closing_home_spread_price": -118,
+              "closing_over_price": -105,
+              "closing_under_price": -114,
+              "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. LineSmart and multiple closing books agree on SEA -3.5/38.5; separate BetMGM close was SEA -4/38, and ESPN’s archive showed SEA -3.5/37.5. Use only the selected DraftKings row for prices.",
+              "corroboration_urls": [
+                "https://linesmart.app/nfl/results/2026-12/"
+              ],
+              "scope": "full_game"
+            }
+          ],
+          "closing_followups": [
+            {
+              "checked_at": "2026-12-27T14:58:07.509+00:00",
+              "attempted_sources": [
+                "https://theoddsgap.com/odds/nfl/los-angeles-rams-vs-seattle-seahawks/2026-12-25",
+                "https://linesmart.app/nfl/results/2026-12/"
+              ],
+              "selected_reason": "LineSmart and multiple closing books agree on SEA -3.5/38.5; separate BetMGM close was SEA -4/38, and ESPN’s archive showed SEA -3.5/37.5. Use only the selected DraftKings row for prices.",
+              "previous_attempt": {
+                "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+                "checked_at": "2026-12-27T11:02:24.247Z",
+                "attempted_source_urls": [
+                  "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+                  "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+                  "https://www.actionnetwork.com/nfl/game-odds"
+                ]
+              },
+              "unavailable_fields": [
+                "closing_market_timestamp"
+              ]
+            }
+          ]
         },
         {
           "game_id": "2026-W16-CAR-PIT",
@@ -79944,9 +80126,9 @@
           "home_spread_price": -108,
           "over_price": -119,
           "under_price": -101,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "CIN",
+          "closing_spread": -9.5,
+          "closing_total": 53.5,
           "straight_up_winner": "CIN",
           "ats_winner": "CIN",
           "total_result": "over",
@@ -80277,15 +80459,6 @@
             ]
           },
           "went_to_overtime": false,
-          "closing_unavailable": {
-            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
-            "checked_at": "2026-12-27T11:02:30.591Z",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
-              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
-              "https://www.actionnetwork.com/nfl/game-odds"
-            ]
-          },
           "grading_favorite": "CIN",
           "grading_spread": -7.5,
           "grading_total": 53.5,
@@ -80293,7 +80466,60 @@
           "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
           "grading_verified_at": "2026-12-27T11:05:19.143Z",
           "grading_line_type": "latest_verified_pregame_snapshot",
-          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16",
+          "closing_provider": "BETTR Edge US sportsbook consensus",
+          "closing_source_url": "https://www.bettredge.com/line-movement/nfl/cincinnati-bengals-vs-indianapolis-colts-2026-12-26",
+          "closing_market_timestamp": null,
+          "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+          "closing_line_type": "archived_consensus_close",
+          "closing_away_spread_price": -112,
+          "closing_home_spread_price": -108,
+          "closing_over_price": -110,
+          "closing_under_price": -110,
+          "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff; separate Pinnacle close was CIN -10/53.5 and ESPN DraftKings showed CIN -8.5/53.5. No averaging.",
+          "closing_verification_snapshots": [
+            {
+              "closing_favorite": "CIN",
+              "closing_spread": -9.5,
+              "closing_total": 53.5,
+              "closing_provider": "BETTR Edge US sportsbook consensus",
+              "closing_source_url": "https://www.bettredge.com/line-movement/nfl/cincinnati-bengals-vs-indianapolis-colts-2026-12-26",
+              "closing_market_timestamp": null,
+              "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+              "closing_line_type": "archived_consensus_close",
+              "closing_away_spread_price": -112,
+              "closing_home_spread_price": -108,
+              "closing_over_price": -110,
+              "closing_under_price": -110,
+              "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff; separate Pinnacle close was CIN -10/53.5 and ESPN DraftKings showed CIN -8.5/53.5. No averaging.",
+              "corroboration_urls": [
+                "https://cypherodds.com/game/cincinnati-bengals-at-indianapolis-colts-2026-12-26"
+              ],
+              "scope": "full_game"
+            }
+          ],
+          "closing_followups": [
+            {
+              "checked_at": "2026-12-27T14:58:07.509+00:00",
+              "attempted_sources": [
+                "https://www.bettredge.com/line-movement/nfl/cincinnati-bengals-vs-indianapolis-colts-2026-12-26",
+                "https://cypherodds.com/game/cincinnati-bengals-at-indianapolis-colts-2026-12-26"
+              ],
+              "selected_reason": "BETTR explicitly defines consensus at kickoff; separate Pinnacle close was CIN -10/53.5 and ESPN DraftKings showed CIN -8.5/53.5. No averaging.",
+              "previous_attempt": {
+                "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+                "checked_at": "2026-12-27T11:02:30.591Z",
+                "attempted_source_urls": [
+                  "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+                  "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+                  "https://www.actionnetwork.com/nfl/game-odds"
+                ]
+              },
+              "unavailable_fields": [
+                "closing_market_timestamp"
+              ]
+            }
+          ]
         },
         {
           "game_id": "2026-W16-TB-ATL",
@@ -80507,9 +80733,9 @@
           "home_spread_price": -112,
           "over_price": -113,
           "under_price": -107,
-          "closing_favorite": null,
-          "closing_spread": null,
-          "closing_total": null,
+          "closing_favorite": "MIN",
+          "closing_spread": -7,
+          "closing_total": 41.5,
           "straight_up_winner": "WAS",
           "ats_winner": "WAS",
           "total_result": "under",
@@ -80840,15 +81066,6 @@
             ]
           },
           "went_to_overtime": false,
-          "closing_unavailable": {
-            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
-            "checked_at": "2026-12-27T11:02:30.571Z",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
-              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
-              "https://www.actionnetwork.com/nfl/game-odds"
-            ]
-          },
           "grading_favorite": "MIN",
           "grading_spread": -7,
           "grading_total": 42.5,
@@ -80856,7 +81073,60 @@
           "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
           "grading_verified_at": "2026-12-27T11:05:19.143Z",
           "grading_line_type": "latest_verified_pregame_snapshot",
-          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16",
+          "closing_provider": "BETTR Edge US sportsbook consensus",
+          "closing_source_url": "https://www.bettredge.com/line-movement/nfl/washington-commanders-vs-minnesota-vikings-2026-12-26",
+          "closing_market_timestamp": null,
+          "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+          "closing_line_type": "archived_consensus_close",
+          "closing_away_spread_price": -105,
+          "closing_home_spread_price": -115,
+          "closing_over_price": -110,
+          "closing_under_price": -108,
+          "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff; an earlier DraftKings reading independently matches both numbers, while ESPN’s separate DraftKings archive showed 42.5. No prices mixed.",
+          "closing_verification_snapshots": [
+            {
+              "closing_favorite": "MIN",
+              "closing_spread": -7,
+              "closing_total": 41.5,
+              "closing_provider": "BETTR Edge US sportsbook consensus",
+              "closing_source_url": "https://www.bettredge.com/line-movement/nfl/washington-commanders-vs-minnesota-vikings-2026-12-26",
+              "closing_market_timestamp": null,
+              "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+              "closing_line_type": "archived_consensus_close",
+              "closing_away_spread_price": -105,
+              "closing_home_spread_price": -115,
+              "closing_over_price": -110,
+              "closing_under_price": -108,
+              "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff; an earlier DraftKings reading independently matches both numbers, while ESPN’s separate DraftKings archive showed 42.5. No prices mixed.",
+              "corroboration_urls": [
+                "https://dorworth.com/sports/lines/nfl?date=2026-12-26&state=new-york"
+              ],
+              "scope": "full_game"
+            }
+          ],
+          "closing_followups": [
+            {
+              "checked_at": "2026-12-27T14:58:07.509+00:00",
+              "attempted_sources": [
+                "https://www.bettredge.com/line-movement/nfl/washington-commanders-vs-minnesota-vikings-2026-12-26",
+                "https://dorworth.com/sports/lines/nfl?date=2026-12-26&state=new-york"
+              ],
+              "selected_reason": "BETTR explicitly defines consensus at kickoff; an earlier DraftKings reading independently matches both numbers, while ESPN’s separate DraftKings archive showed 42.5. No prices mixed.",
+              "previous_attempt": {
+                "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+                "checked_at": "2026-12-27T11:02:30.571Z",
+                "attempted_source_urls": [
+                  "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+                  "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+                  "https://www.actionnetwork.com/nfl/game-odds"
+                ]
+              },
+              "unavailable_fields": [
+                "closing_market_timestamp"
+              ]
+            }
+          ]
         },
         {
           "game_id": "2026-W16-ARI-NO",

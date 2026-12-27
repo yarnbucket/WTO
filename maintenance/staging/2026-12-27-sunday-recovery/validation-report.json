@@ -1,0 +1,134 @@
+{
+  "base_commit": "1e8260fe62c196cc5bfb9591500bc582cd3141a9",
+  "checked_at": "2026-12-27T14:58:07.509+00:00",
+  "changes": [
+    {
+      "game_id": "2026-W16-HOU-PHI",
+      "ats_winner": "PHI",
+      "total_result": "under",
+      "closing": {
+        "closing_favorite": "HOU",
+        "closing_spread": -6.5,
+        "closing_total": 35.5,
+        "closing_provider": "BETTR Edge US sportsbook consensus",
+        "closing_source_url": "https://www.bettredge.com/line-movement/nfl/houston-texans-vs-philadelphia-eagles-2026-12-24",
+        "closing_market_timestamp": null,
+        "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+        "closing_line_type": "archived_consensus_close",
+        "closing_away_spread_price": -108,
+        "closing_home_spread_price": -111,
+        "closing_over_price": -105,
+        "closing_under_price": -114,
+        "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff and LineSmart independently matches the numbers."
+      }
+    },
+    {
+      "game_id": "2026-W16-GB-CHI",
+      "ats_winner": "GB",
+      "total_result": "under",
+      "closing": {
+        "closing_favorite": "CHI",
+        "closing_spread": -3.5,
+        "closing_total": 47.5,
+        "closing_provider": "DraftKings via Sports Tool",
+        "closing_source_url": "https://www.thesportstool.com/nfl/packers-bears-2026-12-25",
+        "closing_market_timestamp": null,
+        "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+        "closing_line_type": "archived_sportsbook_close",
+        "closing_away_spread_price": -116,
+        "closing_home_spread_price": -103,
+        "closing_over_price": -114,
+        "closing_under_price": -105,
+        "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. Sports Tool identifies its frozen pregame DraftKings prices; The Odds Gap independently agrees on both numbers but has different total ticks. Keep prices from Sports Tool only."
+      }
+    },
+    {
+      "game_id": "2026-W16-BUF-DEN",
+      "ats_winner": "BUF",
+      "total_result": "under",
+      "closing": {
+        "closing_favorite": "BUF",
+        "closing_spread": -3,
+        "closing_total": 53.5,
+        "closing_provider": "DraftKings via The Odds Gap",
+        "closing_source_url": "https://theoddsgap.com/odds/nfl/buffalo-bills-vs-denver-broncos/2026-12-25",
+        "closing_market_timestamp": null,
+        "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+        "closing_line_type": "archived_sportsbook_close",
+        "closing_away_spread_price": -113,
+        "closing_home_spread_price": -106,
+        "closing_over_price": -105,
+        "closing_under_price": -114,
+        "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. Closing number confirmed by BETTR and LineSmart; use only the DraftKings row for the four prices. The archive-level scan time is not a native quote timestamp."
+      }
+    },
+    {
+      "game_id": "2026-W16-LAR-SEA",
+      "ats_winner": "SEA",
+      "total_result": "under",
+      "closing": {
+        "closing_favorite": "SEA",
+        "closing_spread": -3.5,
+        "closing_total": 38.5,
+        "closing_provider": "DraftKings via The Odds Gap",
+        "closing_source_url": "https://theoddsgap.com/odds/nfl/los-angeles-rams-vs-seattle-seahawks/2026-12-25",
+        "closing_market_timestamp": null,
+        "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+        "closing_line_type": "archived_sportsbook_close",
+        "closing_away_spread_price": -102,
+        "closing_home_spread_price": -118,
+        "closing_over_price": -105,
+        "closing_under_price": -114,
+        "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. LineSmart and multiple closing books agree on SEA -3.5/38.5; separate BetMGM close was SEA -4/38, and ESPN’s archive showed SEA -3.5/37.5. Use only the selected DraftKings row for prices."
+      }
+    },
+    {
+      "game_id": "2026-W16-CIN-IND",
+      "ats_winner": "CIN",
+      "total_result": "over",
+      "closing": {
+        "closing_favorite": "CIN",
+        "closing_spread": -9.5,
+        "closing_total": 53.5,
+        "closing_provider": "BETTR Edge US sportsbook consensus",
+        "closing_source_url": "https://www.bettredge.com/line-movement/nfl/cincinnati-bengals-vs-indianapolis-colts-2026-12-26",
+        "closing_market_timestamp": null,
+        "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+        "closing_line_type": "archived_consensus_close",
+        "closing_away_spread_price": -112,
+        "closing_home_spread_price": -108,
+        "closing_over_price": -110,
+        "closing_under_price": -110,
+        "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff; separate Pinnacle close was CIN -10/53.5 and ESPN DraftKings showed CIN -8.5/53.5. No averaging."
+      }
+    },
+    {
+      "game_id": "2026-W16-WAS-MIN",
+      "ats_winner": "WAS",
+      "total_result": "under",
+      "closing": {
+        "closing_favorite": "MIN",
+        "closing_spread": -7,
+        "closing_total": 41.5,
+        "closing_provider": "BETTR Edge US sportsbook consensus",
+        "closing_source_url": "https://www.bettredge.com/line-movement/nfl/washington-commanders-vs-minnesota-vikings-2026-12-26",
+        "closing_market_timestamp": null,
+        "closing_verified_at": "2026-12-27T14:58:07.509+00:00",
+        "closing_line_type": "archived_consensus_close",
+        "closing_away_spread_price": -105,
+        "closing_home_spread_price": -115,
+        "closing_over_price": -110,
+        "closing_under_price": -108,
+        "closing_price_note": "Exact individual bookmaker quote timestamp unavailable. BETTR explicitly defines consensus at kickoff; an earlier DraftKings reading independently matches both numbers, while ESPN’s separate DraftKings archive showed 42.5. No prices mixed."
+      }
+    }
+  ],
+  "remaining_final_opening_pairs_missing": 31,
+  "remaining_final_closing_pairs_missing": 31,
+  "validation": [
+    "Six newly verified explicitly archived closing pairs. No score or grade outcomes changed.",
+    "Preserved all pregame snapshots and frozen Sunday board; all nine Sunday locks and market captures already present.",
+    "The team tracker was regenerated with the staged ledger and read-only integrity validation passed.",
+    "Week 16 accuracy archive unchanged: all Sunday games still pending."
+  ]
+}
