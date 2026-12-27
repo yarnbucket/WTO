@@ -730,6 +730,271 @@
         }
       ],
       "revision_reason": "New verified finals"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "scope": "Sunday slate",
+      "date": "2026-12-27",
+      "board_path": "wto-sunday-projections-week16-20261227.json",
+      "board_sha256": "80cb9e6423a776cf9d6e481630e3a04d0e97255449652dec3a2bc362ba4b22d0",
+      "board_captured_at": "2026-12-27T11:05:18.254Z",
+      "graded_at": "2026-12-27T11:05:19.604Z",
+      "final_count": 0,
+      "games_count": 9,
+      "records": {
+        "winner": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "no_picks": 2,
+          "pending": 7,
+          "win_pct": null
+        },
+        "ats": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "no_picks": 1,
+          "pending": 8,
+          "win_pct": null
+        },
+        "total": {
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "no_picks": 0,
+          "pending": 9,
+          "win_pct": null
+        }
+      },
+      "games": [
+        {
+          "game_id": "2026-W16-ARI-NO",
+          "calls": {
+            "winner": "NO",
+            "ats": "PUSH",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "NO",
+            "spread": -7,
+            "total": 44.5,
+            "away_spread_price": -105,
+            "home_spread_price": -114,
+            "over_price": -113,
+            "under_price": -106,
+            "away_moneyline": 278,
+            "home_moneyline": -346
+          },
+          "final": null,
+          "grades": {
+            "winner": "PENDING",
+            "ats": "NO PICK",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-CAR-PIT",
+          "calls": {
+            "winner": null,
+            "ats": "PIT +2.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "CAR",
+            "spread": -2.5,
+            "total": 42.5,
+            "away_spread_price": -118,
+            "home_spread_price": -101,
+            "over_price": -119,
+            "under_price": -101,
+            "away_moneyline": -150,
+            "home_moneyline": 127
+          },
+          "final": null,
+          "grades": {
+            "winner": "NO PICK",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-CLE-BAL",
+          "calls": {
+            "winner": "CLE",
+            "ats": "CLE +3",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "BAL",
+            "spread": -3,
+            "total": 41.5,
+            "away_spread_price": -110,
+            "home_spread_price": -110,
+            "over_price": -111,
+            "under_price": -108,
+            "away_moneyline": 131,
+            "home_moneyline": -155
+          },
+          "final": null,
+          "grades": {
+            "winner": "PENDING",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-LAC-MIA",
+          "calls": {
+            "winner": null,
+            "ats": "MIA +4.5",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "LAC",
+            "spread": -4.5,
+            "total": 42.5,
+            "away_spread_price": -105,
+            "home_spread_price": -114,
+            "over_price": -105,
+            "under_price": -114,
+            "away_moneyline": -210,
+            "home_moneyline": 175
+          },
+          "final": null,
+          "grades": {
+            "winner": "NO PICK",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-NE-NYJ",
+          "calls": {
+            "winner": "NE",
+            "ats": "NE +2.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "NYJ",
+            "spread": -2.5,
+            "total": 40.5,
+            "away_spread_price": -106,
+            "home_spread_price": -113,
+            "over_price": -114,
+            "under_price": -105,
+            "away_moneyline": 118,
+            "home_moneyline": -139
+          },
+          "final": null,
+          "grades": {
+            "winner": "PENDING",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-TB-ATL",
+          "calls": {
+            "winner": "TB",
+            "ats": "ATL +3.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "TB",
+            "spread": -3.5,
+            "total": 40.5,
+            "away_spread_price": -104,
+            "home_spread_price": -115,
+            "over_price": -117,
+            "under_price": -102,
+            "away_moneyline": -181,
+            "home_moneyline": 152
+          },
+          "final": null,
+          "grades": {
+            "winner": "PENDING",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-TEN-LV",
+          "calls": {
+            "winner": "LV",
+            "ats": "LV -3",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "LV",
+            "spread": -3,
+            "total": 51.5,
+            "away_spread_price": -112,
+            "home_spread_price": -107,
+            "over_price": -118,
+            "under_price": -102,
+            "away_moneyline": 133,
+            "home_moneyline": -157
+          },
+          "final": null,
+          "grades": {
+            "winner": "PENDING",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-SF-KC",
+          "calls": {
+            "winner": "SF",
+            "ats": "KC +3",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "SF",
+            "spread": -3,
+            "total": 46.5,
+            "away_spread_price": -102,
+            "home_spread_price": -118,
+            "over_price": -119,
+            "under_price": -101,
+            "away_moneyline": -156,
+            "home_moneyline": 132
+          },
+          "final": null,
+          "grades": {
+            "winner": "PENDING",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        },
+        {
+          "game_id": "2026-W16-JAX-DAL",
+          "calls": {
+            "winner": "JAX",
+            "ats": "JAX -3.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "JAX",
+            "spread": -3.5,
+            "total": 54.5,
+            "away_spread_price": -101,
+            "home_spread_price": -118,
+            "over_price": -111,
+            "under_price": -108,
+            "away_moneyline": -182,
+            "home_moneyline": 153
+          },
+          "final": null,
+          "grades": {
+            "winner": "PENDING",
+            "ats": "PENDING",
+            "total": "PENDING"
+          }
+        }
+      ]
     }
   ]
 }

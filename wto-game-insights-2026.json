@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "season": 2026,
   "model_version": "week4-trial-v1",
-  "updated_at": "2026-12-20T11:06:20Z",
+  "updated_at": "2026-12-27T11:05:18.254Z",
   "methodology": {
     "projection": "Opponent-adjusted independent offensive/defensive scoring rates with two-game shrinkage; market is only compared afterward. Unresolved material personnel uncertainty holds betting calls.",
     "market_use": "Market is comparison only, never a projection input.",
@@ -99097,6 +99097,1872 @@
             "target": "about_90_minutes_before_official_kickoff",
             "hard_cutoff": "official_kickoff",
             "note": "Original December 15 model scores preserved; Saturday market comparison locked early, final inactive list pending."
+          }
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "status": "partial",
+      "games": [
+        {
+          "game_id": "2026-W16-CAR-PIT",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-CAR-PIT-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 24,
+                "home_score": 24,
+                "projected_total": 48,
+                "projected_margin": 0,
+                "winner": "TIE",
+                "winner_side": null,
+                "raw_lean": "PIT",
+                "raw_scores": {
+                  "away": 23.633519345238092,
+                  "home": 24.34066220238095
+                },
+                "win_probability": 0.5,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-27T11:05:18.254Z",
+                "original_revision_id": "2026-W16-CAR-PIT-sunday-baseline-2026-12-27T11:05:18.254Z",
+                "status": "first_supported_sunday_forecast",
+                "probability_note": "Neutral baseline side comparison for a rounded tie; there is no official winner pick or estimate of tie probability."
+              },
+              "market_comparison": {
+                "favorite": "CAR",
+                "spread": -2.5,
+                "total": 42.5,
+                "away_spread_price": -118,
+                "home_spread_price": -101,
+                "over_price": -119,
+                "under_price": -101,
+                "away_moneyline": -150,
+                "home_moneyline": 127,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "PIT",
+                "total_lean": "OVER",
+                "spread_edge_points": -2.5,
+                "total_edge_points": 5.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "CAR": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Carolina has to protect the edge if Ekwonu cannot play; Horn is out.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "PIT": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Will Howard makes his first NFL start without Mason Rudolph and Pat Freiermuth available.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "CAR",
+                  "position": "CB",
+                  "player": "Jaycee Horn",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "CAR",
+                  "position": "TE",
+                  "player": "Darren Waller",
+                  "reported_status": "Doubtful",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "CAR",
+                  "position": "OT",
+                  "player": "Ikem Ekwonu",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "PIT",
+                  "position": "QB",
+                  "player": "Mason Rudolph",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "PIT",
+                  "position": "TE",
+                  "player": "Pat Freiermuth",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "PIT",
+                  "position": "G",
+                  "player": "Mason McCormick",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "Carolina has to protect the edge if Ekwonu cannot play; Horn is out. Will Howard makes his first NFL start without Mason Rudolph and Pat Freiermuth available. Prediction: tie at rounded scores; no official winner pick.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "Pittsburgh Steelers",
+                  "url": "https://www.steelers.com/news/steelers-to-start-will-howard-at-qb-vs-carolina",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 23.633519345238092,
+                  "home": 24.34066220238095
+                },
+                "input_cutoff": "2026-12-27T11:05:18.254Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T13:00:00-05:00",
+            "revision_id": "2026-W16-CAR-PIT-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-TB-ATL",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-TB-ATL-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline_lock",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 23,
+                "home_score": 20,
+                "projected_total": 43,
+                "projected_margin": 3,
+                "winner": "TB",
+                "winner_side": "AWAY",
+                "raw_lean": "TB",
+                "raw_scores": {
+                  "away": 23.071614583333332,
+                  "home": 20.02578125
+                },
+                "win_probability": 0.606,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-23T19:47:27.974Z",
+                "original_revision_id": "2026-W16-TB-ATL-baseline-recovery-2026-12-23T19:47:27.974Z",
+                "status": "original_verified_reproduction"
+              },
+              "market_comparison": {
+                "favorite": "TB",
+                "spread": -3.5,
+                "total": 40.5,
+                "away_spread_price": -104,
+                "home_spread_price": -115,
+                "over_price": -117,
+                "under_price": -102,
+                "away_moneyline": -181,
+                "home_moneyline": 152,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "ATL",
+                "total_lean": "OVER",
+                "spread_edge_points": -0.5,
+                "total_edge_points": 2.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "TB": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Tampa Bay must replace Bucky Irving and protect its quarterback if Justin Skule cannot go.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "ATL": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Atlanta is switching to Daniel Jones; Bijan Robinson and Drake London are out.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "TB",
+                  "position": "RB",
+                  "player": "Bucky Irving",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "TB",
+                  "position": "S",
+                  "player": "Antoine Winfield Jr.",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "TB",
+                  "position": "OT",
+                  "player": "Justin Skule",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "ATL",
+                  "position": "RB",
+                  "player": "Bijan Robinson",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "ATL",
+                  "position": "WR",
+                  "player": "Drake London",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "Tampa Bay must replace Bucky Irving and protect its quarterback if Justin Skule cannot go. Atlanta is switching to Daniel Jones; Bijan Robinson and Drake London are out. Prediction: TB to win.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 23.071614583333332,
+                  "home": 20.02578125
+                },
+                "input_cutoff": "2026-12-23T19:47:27.974Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T13:00:00-05:00",
+            "revision_id": "2026-W16-TB-ATL-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-ARI-NO",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-ARI-NO-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline_lock",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 22,
+                "home_score": 29,
+                "projected_total": 51,
+                "projected_margin": 7,
+                "winner": "NO",
+                "winner_side": "HOME",
+                "raw_lean": "NO",
+                "raw_scores": {
+                  "away": 22.30018601190476,
+                  "home": 29.11923363095238
+                },
+                "win_probability": 0.731,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-23T19:47:27.974Z",
+                "original_revision_id": "2026-W16-ARI-NO-baseline-recovery-2026-12-23T19:47:27.974Z",
+                "status": "original_verified_reproduction"
+              },
+              "market_comparison": {
+                "favorite": "NO",
+                "spread": -7.0,
+                "total": 44.5,
+                "away_spread_price": -105,
+                "home_spread_price": -114,
+                "over_price": -113,
+                "under_price": -106,
+                "away_moneyline": 278,
+                "home_moneyline": -346,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "NO EDGE",
+                "total_lean": "OVER",
+                "spread_edge_points": 0.0,
+                "total_edge_points": 6.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "ARI": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Arizona has less quarterback depth with Kedon Slovis ruled out.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "NO": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "New Orleans has to run its offense without Tyler Shough.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "ARI",
+                  "position": "QB",
+                  "player": "Kedon Slovis",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "ARI",
+                  "position": "S",
+                  "player": "Andrew Wingard",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NO",
+                  "position": "QB",
+                  "player": "Tyler Shough",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NO",
+                  "position": "CB",
+                  "player": "Martin Emerson",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "Arizona has less quarterback depth with Kedon Slovis ruled out. New Orleans has to run its offense without Tyler Shough. Prediction: NO to win.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 22.30018601190476,
+                  "home": 29.11923363095238
+                },
+                "input_cutoff": "2026-12-23T19:47:27.974Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T13:00:00-05:00",
+            "revision_id": "2026-W16-ARI-NO-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-CLE-BAL",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-CLE-BAL-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline_lock",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 21,
+                "home_score": 20,
+                "projected_total": 41,
+                "projected_margin": 1,
+                "winner": "CLE",
+                "winner_side": "AWAY",
+                "raw_lean": "CLE",
+                "raw_scores": {
+                  "away": 21.21209077380952,
+                  "home": 19.993043154761903
+                },
+                "win_probability": 0.536,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-23T19:47:27.974Z",
+                "original_revision_id": "2026-W16-CLE-BAL-baseline-recovery-2026-12-23T19:47:27.974Z",
+                "status": "original_verified_reproduction"
+              },
+              "market_comparison": {
+                "favorite": "BAL",
+                "spread": -3.0,
+                "total": 41.5,
+                "away_spread_price": -110,
+                "home_spread_price": -110,
+                "over_price": -111,
+                "under_price": -108,
+                "away_moneyline": 131,
+                "home_moneyline": -155,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "CLE",
+                "total_lean": "UNDER",
+                "spread_edge_points": -4.0,
+                "total_edge_points": -0.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "CLE": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Cleveland can test a Baltimore secondary missing Nate Wiggins.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "BAL": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Baltimore has to cover without Wiggins; Humphrey and Hamilton are still questionable.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "CLE",
+                  "position": "DT",
+                  "player": "Mike Hall",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "CLE",
+                  "position": "CB",
+                  "player": "Tyson Campbell",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "CLE",
+                  "position": "OT",
+                  "player": "Tytus Howard",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "BAL",
+                  "position": "CB",
+                  "player": "Nate Wiggins",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "BAL",
+                  "position": "OLB",
+                  "player": "Mike Green",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "BAL",
+                  "position": "CB",
+                  "player": "Marlon Humphrey",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "BAL",
+                  "position": "S",
+                  "player": "Kyle Hamilton",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "Cleveland can test a Baltimore secondary missing Nate Wiggins. Baltimore has to cover without Wiggins; Humphrey and Hamilton are still questionable. Prediction: CLE to win.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 21.21209077380952,
+                  "home": 19.993043154761903
+                },
+                "input_cutoff": "2026-12-23T19:47:27.974Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T13:00:00-05:00",
+            "revision_id": "2026-W16-CLE-BAL-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-LAC-MIA",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-LAC-MIA-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 20,
+                "home_score": 20,
+                "projected_total": 40,
+                "projected_margin": 0,
+                "winner": "TIE",
+                "winner_side": null,
+                "raw_lean": "LAC",
+                "raw_scores": {
+                  "away": 20.148400297619045,
+                  "home": 19.53411458333333
+                },
+                "win_probability": 0.5,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-27T11:05:18.254Z",
+                "original_revision_id": "2026-W16-LAC-MIA-sunday-baseline-2026-12-27T11:05:18.254Z",
+                "status": "first_supported_sunday_forecast",
+                "probability_note": "Neutral baseline side comparison for a rounded tie; there is no official winner pick or estimate of tie probability."
+              },
+              "market_comparison": {
+                "favorite": "LAC",
+                "spread": -4.5,
+                "total": 42.5,
+                "away_spread_price": -105,
+                "home_spread_price": -114,
+                "over_price": -105,
+                "under_price": -114,
+                "away_moneyline": -210,
+                "home_moneyline": 175,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "MIA",
+                "total_lean": "UNDER",
+                "spread_edge_points": -4.5,
+                "total_edge_points": -2.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "LAC": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "The Chargers have to replace Tre Harris and Isaiah World.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "MIA": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Miami must protect the inside of its offensive line without Jonah Savaiinaea.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "LAC",
+                  "position": "WR",
+                  "player": "Tre Harris",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "LAC",
+                  "position": "OT",
+                  "player": "Isaiah World",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "LAC",
+                  "position": "LB",
+                  "player": "Daiyan Henley",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "LAC",
+                  "position": "RB",
+                  "player": "Kimani Vidal",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "LAC",
+                  "position": "TE",
+                  "player": "David Njoku",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "MIA",
+                  "position": "G",
+                  "player": "Jonah Savaiinaea",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "MIA",
+                  "position": "CB",
+                  "player": "Julius Brents",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "The Chargers have to replace Tre Harris and Isaiah World. Miami must protect the inside of its offensive line without Jonah Savaiinaea. Prediction: tie at rounded scores; no official winner pick.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 20.148400297619045,
+                  "home": 19.53411458333333
+                },
+                "input_cutoff": "2026-12-27T11:05:18.254Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T13:00:00-05:00",
+            "revision_id": "2026-W16-LAC-MIA-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-NE-NYJ",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-NE-NYJ-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline_lock",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 23,
+                "home_score": 20,
+                "projected_total": 43,
+                "projected_margin": 3,
+                "winner": "NE",
+                "winner_side": "AWAY",
+                "raw_lean": "NE",
+                "raw_scores": {
+                  "away": 23.17161458333333,
+                  "home": 20.49125744047619
+                },
+                "win_probability": 0.606,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-23T19:47:27.974Z",
+                "original_revision_id": "2026-W16-NE-NYJ-baseline-recovery-2026-12-23T19:47:27.974Z",
+                "status": "original_verified_reproduction"
+              },
+              "market_comparison": {
+                "favorite": "NYJ",
+                "spread": -2.5,
+                "total": 40.5,
+                "away_spread_price": -106,
+                "home_spread_price": -113,
+                "over_price": -114,
+                "under_price": -105,
+                "away_moneyline": 118,
+                "home_moneyline": -139,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "NE",
+                "total_lean": "OVER",
+                "spread_edge_points": -5.5,
+                "total_edge_points": 2.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "NE": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "New England’s quarterback and backfield plans are uncertain: Maye and Henderson are out.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "NYJ": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "The Jets are short at guard with Cooper out and Parham doubtful.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "NE",
+                  "position": "QB",
+                  "player": "Drake Maye",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NE",
+                  "position": "QB",
+                  "player": "Tommy DeVito",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NE",
+                  "position": "RB",
+                  "player": "TreVeyon Henderson",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NE",
+                  "position": "RB",
+                  "player": "Rhamondre Stevenson",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NE",
+                  "position": "CB",
+                  "player": "Christian Gonzalez",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NYJ",
+                  "position": "G",
+                  "player": "Anez Cooper",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NYJ",
+                  "position": "G",
+                  "player": "Dylan Parham",
+                  "reported_status": "Doubtful",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "NYJ",
+                  "position": "LB",
+                  "player": "David Bailey",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "New England’s quarterback and backfield plans are uncertain: Maye and Henderson are out. The Jets are short at guard with Cooper out and Parham doubtful. Prediction: NE to win.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 23.17161458333333,
+                  "home": 20.49125744047619
+                },
+                "input_cutoff": "2026-12-23T19:47:27.974Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T13:00:00-05:00",
+            "revision_id": "2026-W16-NE-NYJ-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-TEN-LV",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-TEN-LV-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline_lock",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 26,
+                "home_score": 30,
+                "projected_total": 56,
+                "projected_margin": 4,
+                "winner": "LV",
+                "winner_side": "HOME",
+                "raw_lean": "LV",
+                "raw_scores": {
+                  "away": 26.060900297619046,
+                  "home": 29.641257440476192
+                },
+                "win_probability": 0.639,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-23T19:47:27.974Z",
+                "original_revision_id": "2026-W16-TEN-LV-baseline-recovery-2026-12-23T19:47:27.974Z",
+                "status": "original_verified_reproduction"
+              },
+              "market_comparison": {
+                "favorite": "LV",
+                "spread": -3.0,
+                "total": 51.5,
+                "away_spread_price": -112,
+                "home_spread_price": -107,
+                "over_price": -118,
+                "under_price": -102,
+                "away_moneyline": 133,
+                "home_moneyline": -157,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "LV",
+                "total_lean": "OVER",
+                "spread_edge_points": 1.0,
+                "total_edge_points": 4.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "TEN": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Tennessee must replace Carnell Tate and account for Crosby if he plays.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "LV": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Las Vegas has to replace Michael Mayer and Jeremy Chinn.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "TEN",
+                  "position": "WR",
+                  "player": "Carnell Tate",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "TEN",
+                  "position": "DL",
+                  "player": "John Franklin-Myers",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "LV",
+                  "position": "TE",
+                  "player": "Michael Mayer",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "LV",
+                  "position": "S",
+                  "player": "Jeremy Chinn",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "LV",
+                  "position": "DE",
+                  "player": "Maxx Crosby",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "Tennessee must replace Carnell Tate and account for Crosby if he plays. Las Vegas has to replace Michael Mayer and Jeremy Chinn. Prediction: LV to win.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 26.060900297619046,
+                  "home": 29.641257440476192
+                },
+                "input_cutoff": "2026-12-23T19:47:27.974Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T16:05:00-05:00",
+            "revision_id": "2026-W16-TEN-LV-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-SF-KC",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-SF-KC-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline_lock",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 24,
+                "home_score": 22,
+                "projected_total": 46,
+                "projected_margin": 2,
+                "winner": "SF",
+                "winner_side": "AWAY",
+                "raw_lean": "SF",
+                "raw_scores": {
+                  "away": 23.995424107142856,
+                  "home": 22.20435267857143
+                },
+                "win_probability": 0.571,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-23T19:47:27.974Z",
+                "original_revision_id": "2026-W16-SF-KC-baseline-recovery-2026-12-23T19:47:27.974Z",
+                "status": "original_verified_reproduction"
+              },
+              "market_comparison": {
+                "favorite": "SF",
+                "spread": -3.0,
+                "total": 46.5,
+                "away_spread_price": -102,
+                "home_spread_price": -118,
+                "over_price": -119,
+                "under_price": -101,
+                "away_moneyline": -156,
+                "home_moneyline": 132,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "KC",
+                "total_lean": "UNDER",
+                "spread_edge_points": -1.0,
+                "total_edge_points": -0.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "SF": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "San Francisco must move the ball without Mike Evans, Deebo Samuel and Dominick Puni.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "KC": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Kansas City’s protection has an open question at center with Creed Humphrey questionable.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "SF",
+                  "position": "WR",
+                  "player": "Mike Evans",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "SF",
+                  "position": "WR",
+                  "player": "Deebo Samuel",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "SF",
+                  "position": "G",
+                  "player": "Dominick Puni",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "SF",
+                  "position": "CB",
+                  "player": "Deommodore Lenoir",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "KC",
+                  "position": "C",
+                  "player": "Creed Humphrey",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "KC",
+                  "position": "DT",
+                  "player": "Omarr Norman-Lott",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "San Francisco must move the ball without Mike Evans, Deebo Samuel and Dominick Puni. Kansas City’s protection has an open question at center with Creed Humphrey questionable. Prediction: SF to win.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 23.995424107142856,
+                  "home": 22.20435267857143
+                },
+                "input_cutoff": "2026-12-23T19:47:27.974Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T16:25:00-05:00",
+            "revision_id": "2026-W16-SF-KC-sunday-lock-2026-12-27T11:05:18.254Z"
+          }
+        },
+        {
+          "game_id": "2026-W16-JAX-DAL",
+          "revisions": [
+            {
+              "revision_id": "2026-W16-JAX-DAL-sunday-lock-2026-12-27T11:05:18.254Z",
+              "revision_type": "sunday_baseline_lock",
+              "generated_at": "2026-12-27T11:05:18.254Z",
+              "verified_at": "2026-12-27T11:05:18.254Z",
+              "confidence": "LOW",
+              "verification_status": "conditional_best_available",
+              "independent_projection": {
+                "away_score": 32,
+                "home_score": 24,
+                "projected_total": 56,
+                "projected_margin": 8,
+                "winner": "JAX",
+                "winner_side": "AWAY",
+                "raw_lean": "JAX",
+                "raw_scores": {
+                  "away": 32.216257440476184,
+                  "home": 23.656733630952377
+                },
+                "win_probability": 0.75,
+                "estimate_label": "Conditional best-available baseline",
+                "original_generated_at": "2026-12-23T19:47:27.974Z",
+                "original_revision_id": "2026-W16-JAX-DAL-baseline-recovery-2026-12-23T19:47:27.974Z",
+                "status": "original_verified_reproduction"
+              },
+              "market_comparison": {
+                "favorite": "JAX",
+                "spread": -3.5,
+                "total": 54.5,
+                "away_spread_price": -101,
+                "home_spread_price": -118,
+                "over_price": -111,
+                "under_price": -108,
+                "away_moneyline": -182,
+                "home_moneyline": 153,
+                "provider": "DraftKings via ESPN",
+                "market_as_of": "2026-12-27T11:01:54.482677722Z",
+                "ats_lean": "JAX",
+                "total_lean": "OVER",
+                "spread_edge_points": 4.5,
+                "total_edge_points": 1.5,
+                "call_type": "directional_model_comparison_not_calibrated_value"
+              },
+              "team_reads": {
+                "JAX": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Jacksonville’s receiving and guard depth depend in part on Hunter and Faalele.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                },
+                "DAL": {
+                  "player_upside": "Individual upside has not been verified for this saved forecast.",
+                  "keys_to_compete": "Dallas must account for Jacksonville’s backfield, with its own defensive line depth still uncertain.",
+                  "watch_out": "Final Sunday inactives were not available at the morning check."
+                }
+              },
+              "injuries": [
+                {
+                  "team": "JAX",
+                  "position": "WR",
+                  "player": "Travis Hunter",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "JAX",
+                  "position": "G",
+                  "player": "Daniel Faalele",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "JAX",
+                  "position": "RB",
+                  "player": "LeQuint Allen",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "DAL",
+                  "position": "WR",
+                  "player": "Camden Brown",
+                  "reported_status": "Out",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "team": "DAL",
+                  "position": "DE",
+                  "player": "Otito Ogbonnia",
+                  "reported_status": "Questionable",
+                  "impact": "Availability or roster depth flagged; no numerical adjustment.",
+                  "report_type": "official_game_status",
+                  "source_url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "verified_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "editorial_read": "Jacksonville’s receiving and guard depth depend in part on Hunter and Faalele. Dallas must account for Jacksonville’s backfield, with its own defensive line depth still uncertain. Prediction: JAX to win.",
+              "sources": [
+                {
+                  "provider": "NFL",
+                  "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "NFL schedule",
+                  "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "DraftKings via ESPN",
+                  "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+                  "checked_at": "2026-12-27T11:01:54.482677722Z"
+                },
+                {
+                  "provider": "FantasyPros",
+                  "url": "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "ESPN player news",
+                  "url": "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                },
+                {
+                  "provider": "WTO model inputs",
+                  "url": "https://github.com/yarnbucket/WTO/blob/a2b3bb5af92fc884cf9523c4864540ae37886669/ff26-nfl-lines-2026.json",
+                  "checked_at": "2026-12-27T11:05:18.254Z"
+                }
+              ],
+              "model_audit": {
+                "version": "wto-points-recovered-baseline-v1",
+                "through_week": 15,
+                "training_final_count": 224,
+                "market_used_as_input": false,
+                "injury_point_adjustment": 0,
+                "raw_scores": {
+                  "away": 32.216257440476184,
+                  "home": 23.656733630952377
+                },
+                "input_cutoff": "2026-12-23T19:47:27.974Z",
+                "input_ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669"
+              },
+              "unavailable_fields": [
+                {
+                  "field": "quarterback",
+                  "reason": "A complete corroborated starter and backup status record for both clubs was not established."
+                },
+                {
+                  "field": "official_90_minute_inactives",
+                  "reason": "Not yet released."
+                },
+                {
+                  "field": "native_sportsbook_quote_timestamp",
+                  "reason": "ESPN provides retrieval time only."
+                },
+                {
+                  "field": "matchup_ratings",
+                  "reason": "No complete matched-window efficiency rankings were validated."
+                },
+                {
+                  "field": "calibrated_ATS_or_total_probabilities",
+                  "reason": "The board compares points and does not estimate calibrated market outcomes."
+                }
+              ],
+              "factor_summary": {
+                "weather": {
+                  "forecast_stage": "unavailable",
+                  "effect": "neutral",
+                  "detail": "Kickoff conditions reported separately under link-only policy; no forecast data used or saved here."
+                },
+                "home_field": "Standard approved home-field term; no separate travel or injury point adjustment.",
+                "primary_risk": "Official game designations checked; Sunday inactives pending."
+              }
+            }
+          ],
+          "matchup_evidence_snapshots": [],
+          "forecast_lock": {
+            "status": "valid_pre_kickoff_lock",
+            "locked_at": "2026-12-27T11:05:18.254Z",
+            "official_kickoff": "2026-12-27T20:20:00-05:00",
+            "revision_id": "2026-W16-JAX-DAL-sunday-lock-2026-12-27T11:05:18.254Z"
           }
         }
       ]

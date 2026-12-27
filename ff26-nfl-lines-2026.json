@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-24T17:02:18.901731+00:00",
+  "updated_at": "2026-12-27T11:05:19.143Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -78267,9 +78267,9 @@
           "schedule_detail": "Thu, December 24th at 8:15 PM EST",
           "away": "HOU",
           "home": "PHI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 17,
+          "home_score": 13,
           "market_favorite": "HOU",
           "market_spread": -6.5,
           "market_total": 35.5,
@@ -78280,10 +78280,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "HOU",
+          "ats_winner": "PHI",
+          "total_result": "under",
+          "combined_points": 30,
           "market_snapshots": [
             {
               "favorite": "HOU",
@@ -78314,23 +78314,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873140",
-          "opening_unavailable": {
-            "game_id": "2026-W16-HOU-PHI",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -78413,11 +78396,237 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "PHI",
+              "opening_spread": -2.5,
+              "opening_total": 41.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:02:24.199Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:02:24.199Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "price_timestamp": "2026-12-24T17:02:18.901731+00:00",
+          "opening_favorite": "PHI",
+          "opening_spread": -2.5,
+          "opening_total": 41.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:02:24.199Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110,
+          "verified_at": "2026-12-27T11:02:24.199Z",
+          "result_sources": [
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
+              "verified_at": "2026-12-27T11:02:24.199Z"
+            },
+            {
+              "provider": "Sports Illustrated",
+              "url": "https://www.si.com/nfl/schedule",
+              "verified_at": "2026-12-27T11:02:24.199Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140"
+            ],
+            "verified_at": "2026-12-27T11:02:24.199Z",
+            "available_metrics": {
+              "HOU": {
+                "firstDowns": "17",
+                "thirdDownEff": "6-17",
+                "fourthDownEff": "0-0",
+                "totalYards": "256",
+                "netPassingYards": "114",
+                "yardsPerPass": "4.1",
+                "sacksYardsLost": "0-0",
+                "rushingYards": "142",
+                "rushingAttempts": "37",
+                "yardsPerRushAttempt": "3.8",
+                "redZoneAttempts": "1-1",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "33:15"
+              },
+              "PHI": {
+                "firstDowns": "13",
+                "thirdDownEff": "2-14",
+                "fourthDownEff": "1-2",
+                "totalYards": "217",
+                "netPassingYards": "101",
+                "yardsPerPass": "3.5",
+                "sacksYardsLost": "3-18",
+                "rushingYards": "116",
+                "rushingAttempts": "28",
+                "yardsPerRushAttempt": "4.1",
+                "redZoneAttempts": "1-2",
+                "turnovers": "1",
+                "fumblesLost": "1",
+                "possessionTime": "26:45"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Tanner McKee",
+                "stat": "14/26, 119 YDS"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Tank Bigsby",
+                "stat": "12 CAR, 69 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "DeVonta Smith",
+                "stat": "3 REC, 44 YDS"
+              },
+              {
+                "category": "passingYards",
+                "player": "C.J. Stroud",
+                "stat": "16/28, 114 YDS, 2 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Woody Marks",
+                "stat": "17 CAR, 68 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Marvin Harrison Jr.",
+                "stat": "6 REC, 66 YDS, 1 TD"
+              }
+            ],
+            "away": {
+              "first_downs": 17,
+              "total_yards": 256,
+              "passing_yards": 114,
+              "rushing_yards": 142,
+              "turnovers": 0,
+              "possession_time": "33:15"
+            },
+            "home": {
+              "first_downs": 13,
+              "total_yards": 217,
+              "passing_yards": 101,
+              "rushing_yards": 116,
+              "turnovers": 1,
+              "possession_time": "26:45"
+            }
+          },
+          "postgame_summary": "Houston converted six third downs while Philadelphia converted two, and C.J. Stroud’s late touchdown pass to Marvin Harrison Jr. put Houston ahead. The saved Dec. 23 WTO baseline called HOU 25–18; it got the winner right.",
+          "postgame_evidence": {
+            "provider": "ESPN",
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140"
+            ],
+            "verified_at": "2026-12-27T11:02:24.199Z",
+            "metrics": {
+              "HOU": {
+                "firstDowns": "17",
+                "thirdDownEff": "6-17",
+                "fourthDownEff": "0-0",
+                "totalYards": "256",
+                "netPassingYards": "114",
+                "yardsPerPass": "4.1",
+                "sacksYardsLost": "0-0",
+                "rushingYards": "142",
+                "rushingAttempts": "37",
+                "yardsPerRushAttempt": "3.8",
+                "redZoneAttempts": "1-1",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "33:15"
+              },
+              "PHI": {
+                "firstDowns": "13",
+                "thirdDownEff": "2-14",
+                "fourthDownEff": "1-2",
+                "totalYards": "217",
+                "netPassingYards": "101",
+                "yardsPerPass": "3.5",
+                "sacksYardsLost": "3-18",
+                "rushingYards": "116",
+                "rushingAttempts": "28",
+                "yardsPerRushAttempt": "4.1",
+                "redZoneAttempts": "1-2",
+                "turnovers": "1",
+                "fumblesLost": "1",
+                "possessionTime": "26:45"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Tanner McKee",
+                "stat": "14/26, 119 YDS"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Tank Bigsby",
+                "stat": "12 CAR, 69 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "DeVonta Smith",
+                "stat": "3 REC, 44 YDS"
+              },
+              {
+                "category": "passingYards",
+                "player": "C.J. Stroud",
+                "stat": "16/28, 114 YDS, 2 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Woody Marks",
+                "stat": "17 CAR, 68 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Marvin Harrison Jr.",
+                "stat": "6 REC, 66 YDS, 1 TD"
+              }
+            ]
+          },
+          "went_to_overtime": false,
+          "closing_unavailable": {
+            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+            "checked_at": "2026-12-27T11:02:24.199Z",
+            "attempted_source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
+              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+              "https://www.actionnetwork.com/nfl/game-odds"
+            ]
+          },
+          "grading_favorite": "HOU",
+          "grading_spread": -6.5,
+          "grading_total": 35.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "grading_verified_at": "2026-12-27T11:05:19.143Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
         },
         {
           "game_id": "2026-W16-GB-CHI",
@@ -78426,9 +78635,9 @@
           "schedule_detail": "Fri, December 25th at 1:00 PM EST",
           "away": "GB",
           "home": "CHI",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 19,
+          "home_score": 21,
           "market_favorite": "CHI",
           "market_spread": -3.5,
           "market_total": 48.5,
@@ -78439,10 +78648,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "CHI",
+          "ats_winner": "GB",
+          "total_result": "under",
+          "combined_points": 40,
           "market_snapshots": [
             {
               "favorite": "CHI",
@@ -78473,23 +78682,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873141",
-          "opening_unavailable": {
-            "game_id": "2026-W16-GB-CHI",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -78572,11 +78764,237 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "CHI",
+              "opening_spread": -1.5,
+              "opening_total": 47.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:02:24.383Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -115,
+              "opening_home_spread_price": -105,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:02:24.383Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "price_timestamp": "2026-12-24T17:02:18.901731+00:00",
+          "opening_favorite": "CHI",
+          "opening_spread": -1.5,
+          "opening_total": 47.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:02:24.383Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -115,
+          "opening_home_spread_price": -105,
+          "opening_over_price": -110,
+          "opening_under_price": -110,
+          "verified_at": "2026-12-27T11:02:24.383Z",
+          "result_sources": [
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
+              "verified_at": "2026-12-27T11:02:24.383Z"
+            },
+            {
+              "provider": "Sports Illustrated",
+              "url": "https://www.si.com/nfl/schedule",
+              "verified_at": "2026-12-27T11:02:24.383Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141"
+            ],
+            "verified_at": "2026-12-27T11:02:24.383Z",
+            "available_metrics": {
+              "GB": {
+                "firstDowns": "19",
+                "thirdDownEff": "6-11",
+                "fourthDownEff": "0-0",
+                "totalYards": "297",
+                "netPassingYards": "264",
+                "yardsPerPass": "6.6",
+                "sacksYardsLost": "2-15",
+                "rushingYards": "33",
+                "rushingAttempts": "17",
+                "yardsPerRushAttempt": "1.9",
+                "redZoneAttempts": "1-3",
+                "turnovers": "2",
+                "fumblesLost": "0",
+                "possessionTime": "23:41"
+              },
+              "CHI": {
+                "firstDowns": "21",
+                "thirdDownEff": "5-14",
+                "fourthDownEff": "4-4",
+                "totalYards": "230",
+                "netPassingYards": "107",
+                "yardsPerPass": "3.5",
+                "sacksYardsLost": "3-13",
+                "rushingYards": "123",
+                "rushingAttempts": "37",
+                "yardsPerRushAttempt": "3.3",
+                "redZoneAttempts": "3-3",
+                "turnovers": "1",
+                "fumblesLost": "1",
+                "possessionTime": "36:19"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Caleb Williams",
+                "stat": "17/28, 120 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "D'Andre Swift",
+                "stat": "19 CAR, 63 YDS, 2 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Luther Burden III",
+                "stat": "3 REC, 22 YDS"
+              },
+              {
+                "category": "passingYards",
+                "player": "Jordan Love",
+                "stat": "21/37, 270 YDS, 2 TD, 2 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Josh Jacobs",
+                "stat": "16 CAR, 29 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Savion Williams",
+                "stat": "6 REC, 105 YDS, 1 TD"
+              }
+            ],
+            "away": {
+              "first_downs": 19,
+              "total_yards": 297,
+              "passing_yards": 264,
+              "rushing_yards": 33,
+              "turnovers": 2,
+              "possession_time": "23:41"
+            },
+            "home": {
+              "first_downs": 21,
+              "total_yards": 230,
+              "passing_yards": 107,
+              "rushing_yards": 123,
+              "turnovers": 1,
+              "possession_time": "36:19"
+            }
+          },
+          "postgame_summary": "Chicago scored touchdowns on all three red-zone trips; Green Bay scored one on three trips and lost the turnover battle 2–1. The saved Dec. 23 WTO baseline called CHI 27–22; it got the winner right.",
+          "postgame_evidence": {
+            "provider": "ESPN",
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141"
+            ],
+            "verified_at": "2026-12-27T11:02:24.383Z",
+            "metrics": {
+              "GB": {
+                "firstDowns": "19",
+                "thirdDownEff": "6-11",
+                "fourthDownEff": "0-0",
+                "totalYards": "297",
+                "netPassingYards": "264",
+                "yardsPerPass": "6.6",
+                "sacksYardsLost": "2-15",
+                "rushingYards": "33",
+                "rushingAttempts": "17",
+                "yardsPerRushAttempt": "1.9",
+                "redZoneAttempts": "1-3",
+                "turnovers": "2",
+                "fumblesLost": "0",
+                "possessionTime": "23:41"
+              },
+              "CHI": {
+                "firstDowns": "21",
+                "thirdDownEff": "5-14",
+                "fourthDownEff": "4-4",
+                "totalYards": "230",
+                "netPassingYards": "107",
+                "yardsPerPass": "3.5",
+                "sacksYardsLost": "3-13",
+                "rushingYards": "123",
+                "rushingAttempts": "37",
+                "yardsPerRushAttempt": "3.3",
+                "redZoneAttempts": "3-3",
+                "turnovers": "1",
+                "fumblesLost": "1",
+                "possessionTime": "36:19"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Caleb Williams",
+                "stat": "17/28, 120 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "D'Andre Swift",
+                "stat": "19 CAR, 63 YDS, 2 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Luther Burden III",
+                "stat": "3 REC, 22 YDS"
+              },
+              {
+                "category": "passingYards",
+                "player": "Jordan Love",
+                "stat": "21/37, 270 YDS, 2 TD, 2 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Josh Jacobs",
+                "stat": "16 CAR, 29 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Savion Williams",
+                "stat": "6 REC, 105 YDS, 1 TD"
+              }
+            ]
+          },
+          "went_to_overtime": false,
+          "closing_unavailable": {
+            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+            "checked_at": "2026-12-27T11:02:24.383Z",
+            "attempted_source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
+              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+              "https://www.actionnetwork.com/nfl/game-odds"
+            ]
+          },
+          "grading_favorite": "CHI",
+          "grading_spread": -3.5,
+          "grading_total": 48.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "grading_verified_at": "2026-12-27T11:05:19.143Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
         },
         {
           "game_id": "2026-W16-BUF-DEN",
@@ -78585,9 +79003,9 @@
           "schedule_detail": "Fri, December 25th at 4:30 PM EST",
           "away": "BUF",
           "home": "DEN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 24,
+          "home_score": 20,
           "market_favorite": "BUF",
           "market_spread": -3,
           "market_total": 52.5,
@@ -78598,10 +79016,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "BUF",
+          "ats_winner": "BUF",
+          "total_result": "under",
+          "combined_points": 44,
           "market_snapshots": [
             {
               "favorite": "BUF",
@@ -78632,23 +79050,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873142",
-          "opening_unavailable": {
-            "game_id": "2026-W16-BUF-DEN",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -78731,11 +79132,237 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "BUF",
+              "opening_spread": -1.5,
+              "opening_total": 46.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:02:24.447Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:02:24.447Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "price_timestamp": "2026-12-24T17:02:18.901731+00:00",
+          "opening_favorite": "BUF",
+          "opening_spread": -1.5,
+          "opening_total": 46.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:02:24.447Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110,
+          "verified_at": "2026-12-27T11:02:24.447Z",
+          "result_sources": [
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+              "verified_at": "2026-12-27T11:02:24.447Z"
+            },
+            {
+              "provider": "Sports Illustrated",
+              "url": "https://www.si.com/nfl/schedule",
+              "verified_at": "2026-12-27T11:02:24.447Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142"
+            ],
+            "verified_at": "2026-12-27T11:02:24.447Z",
+            "available_metrics": {
+              "BUF": {
+                "firstDowns": "22",
+                "thirdDownEff": "8-13",
+                "fourthDownEff": "1-1",
+                "totalYards": "362",
+                "netPassingYards": "280",
+                "yardsPerPass": "6.5",
+                "sacksYardsLost": "4-11",
+                "rushingYards": "82",
+                "rushingAttempts": "22",
+                "yardsPerRushAttempt": "3.7",
+                "redZoneAttempts": "2-3",
+                "turnovers": "2",
+                "fumblesLost": "2",
+                "possessionTime": "30:46"
+              },
+              "DEN": {
+                "firstDowns": "21",
+                "thirdDownEff": "5-14",
+                "fourthDownEff": "2-2",
+                "totalYards": "377",
+                "netPassingYards": "311",
+                "yardsPerPass": "6.8",
+                "sacksYardsLost": "0-0",
+                "rushingYards": "66",
+                "rushingAttempts": "20",
+                "yardsPerRushAttempt": "3.3",
+                "redZoneAttempts": "1-4",
+                "turnovers": "1",
+                "fumblesLost": "1",
+                "possessionTime": "29:14"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Bo Nix",
+                "stat": "28/46, 311 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "RJ Harvey",
+                "stat": "8 CAR, 33 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Pat Bryant",
+                "stat": "10 REC, 131 YDS, 1 TD"
+              },
+              {
+                "category": "passingYards",
+                "player": "Josh Allen",
+                "stat": "26/39, 291 YDS, 3 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "James Cook III",
+                "stat": "16 CAR, 56 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Khalil Shakir",
+                "stat": "7 REC, 103 YDS, 1 TD"
+              }
+            ],
+            "away": {
+              "first_downs": 22,
+              "total_yards": 362,
+              "passing_yards": 280,
+              "rushing_yards": 82,
+              "turnovers": 2,
+              "possession_time": "30:46"
+            },
+            "home": {
+              "first_downs": 21,
+              "total_yards": 377,
+              "passing_yards": 311,
+              "rushing_yards": 66,
+              "turnovers": 1,
+              "possession_time": "29:14"
+            }
+          },
+          "postgame_summary": "Buffalo converted eight of 13 third downs, and Josh Allen’s late 46-yard touchdown flipped the lead. The saved Dec. 23 WTO baseline called BUF 28–24; it got the winner right.",
+          "postgame_evidence": {
+            "provider": "ESPN",
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142"
+            ],
+            "verified_at": "2026-12-27T11:02:24.447Z",
+            "metrics": {
+              "BUF": {
+                "firstDowns": "22",
+                "thirdDownEff": "8-13",
+                "fourthDownEff": "1-1",
+                "totalYards": "362",
+                "netPassingYards": "280",
+                "yardsPerPass": "6.5",
+                "sacksYardsLost": "4-11",
+                "rushingYards": "82",
+                "rushingAttempts": "22",
+                "yardsPerRushAttempt": "3.7",
+                "redZoneAttempts": "2-3",
+                "turnovers": "2",
+                "fumblesLost": "2",
+                "possessionTime": "30:46"
+              },
+              "DEN": {
+                "firstDowns": "21",
+                "thirdDownEff": "5-14",
+                "fourthDownEff": "2-2",
+                "totalYards": "377",
+                "netPassingYards": "311",
+                "yardsPerPass": "6.8",
+                "sacksYardsLost": "0-0",
+                "rushingYards": "66",
+                "rushingAttempts": "20",
+                "yardsPerRushAttempt": "3.3",
+                "redZoneAttempts": "1-4",
+                "turnovers": "1",
+                "fumblesLost": "1",
+                "possessionTime": "29:14"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Bo Nix",
+                "stat": "28/46, 311 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "RJ Harvey",
+                "stat": "8 CAR, 33 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Pat Bryant",
+                "stat": "10 REC, 131 YDS, 1 TD"
+              },
+              {
+                "category": "passingYards",
+                "player": "Josh Allen",
+                "stat": "26/39, 291 YDS, 3 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "James Cook III",
+                "stat": "16 CAR, 56 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Khalil Shakir",
+                "stat": "7 REC, 103 YDS, 1 TD"
+              }
+            ]
+          },
+          "went_to_overtime": false,
+          "closing_unavailable": {
+            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+            "checked_at": "2026-12-27T11:02:24.447Z",
+            "attempted_source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+              "https://www.actionnetwork.com/nfl/game-odds"
+            ]
+          },
+          "grading_favorite": "BUF",
+          "grading_spread": -3,
+          "grading_total": 52.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "grading_verified_at": "2026-12-27T11:05:19.143Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
         },
         {
           "game_id": "2026-W16-LAR-SEA",
@@ -78744,9 +79371,9 @@
           "schedule_detail": "Fri, December 25th at 8:15 PM EST",
           "away": "LAR",
           "home": "SEA",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 13,
+          "home_score": 20,
           "market_favorite": "SEA",
           "market_spread": -3.5,
           "market_total": 38.5,
@@ -78757,10 +79384,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "SEA",
+          "ats_winner": "SEA",
+          "total_result": "under",
+          "combined_points": 33,
           "market_snapshots": [
             {
               "favorite": "SEA",
@@ -78791,23 +79418,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873143",
-          "opening_unavailable": {
-            "game_id": "2026-W16-LAR-SEA",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -78890,11 +79500,237 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "SEA",
+              "opening_spread": -1.5,
+              "opening_total": 47.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:02:24.247Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -115,
+              "opening_home_spread_price": -105,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:02:24.247Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "price_timestamp": "2026-12-24T17:02:18.901731+00:00",
+          "opening_favorite": "SEA",
+          "opening_spread": -1.5,
+          "opening_total": 47.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:02:24.247Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -115,
+          "opening_home_spread_price": -105,
+          "opening_over_price": -110,
+          "opening_under_price": -110,
+          "verified_at": "2026-12-27T11:02:24.247Z",
+          "result_sources": [
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+              "verified_at": "2026-12-27T11:02:24.247Z"
+            },
+            {
+              "provider": "Sports Illustrated",
+              "url": "https://www.si.com/nfl/schedule",
+              "verified_at": "2026-12-27T11:02:24.247Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143"
+            ],
+            "verified_at": "2026-12-27T11:02:24.247Z",
+            "available_metrics": {
+              "LAR": {
+                "firstDowns": "19",
+                "thirdDownEff": "5-11",
+                "fourthDownEff": "1-2",
+                "totalYards": "261",
+                "netPassingYards": "191",
+                "yardsPerPass": "4.7",
+                "sacksYardsLost": "0-0",
+                "rushingYards": "70",
+                "rushingAttempts": "18",
+                "yardsPerRushAttempt": "3.9",
+                "redZoneAttempts": "1-2",
+                "turnovers": "2",
+                "fumblesLost": "0",
+                "possessionTime": "23:31"
+              },
+              "SEA": {
+                "firstDowns": "20",
+                "thirdDownEff": "5-12",
+                "fourthDownEff": "0-1",
+                "totalYards": "312",
+                "netPassingYards": "172",
+                "yardsPerPass": "7.2",
+                "sacksYardsLost": "1-1",
+                "rushingYards": "140",
+                "rushingAttempts": "37",
+                "yardsPerRushAttempt": "3.8",
+                "redZoneAttempts": "1-1",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "36:29"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Sam Darnold",
+                "stat": "19/23, 173 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Emanuel Wilson",
+                "stat": "24 CAR, 113 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Jaxon Smith-Njigba",
+                "stat": "9 REC, 121 YDS, 1 TD"
+              },
+              {
+                "category": "passingYards",
+                "player": "Matthew Stafford",
+                "stat": "24/41, 191 YDS, 2 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Blake Corum",
+                "stat": "13 CAR, 56 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Konata Mumpfield",
+                "stat": "6 REC, 73 YDS"
+              }
+            ],
+            "away": {
+              "first_downs": 19,
+              "total_yards": 261,
+              "passing_yards": 191,
+              "rushing_yards": 70,
+              "turnovers": 2,
+              "possession_time": "23:31"
+            },
+            "home": {
+              "first_downs": 20,
+              "total_yards": 312,
+              "passing_yards": 172,
+              "rushing_yards": 140,
+              "turnovers": 0,
+              "possession_time": "36:29"
+            }
+          },
+          "postgame_summary": "Seattle ran for 140 yards to the Rams’ 70 and went without a turnover while Los Angeles committed two. The saved Dec. 23 WTO baseline called SEA 20–16; it got the winner right.",
+          "postgame_evidence": {
+            "provider": "ESPN",
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143"
+            ],
+            "verified_at": "2026-12-27T11:02:24.247Z",
+            "metrics": {
+              "LAR": {
+                "firstDowns": "19",
+                "thirdDownEff": "5-11",
+                "fourthDownEff": "1-2",
+                "totalYards": "261",
+                "netPassingYards": "191",
+                "yardsPerPass": "4.7",
+                "sacksYardsLost": "0-0",
+                "rushingYards": "70",
+                "rushingAttempts": "18",
+                "yardsPerRushAttempt": "3.9",
+                "redZoneAttempts": "1-2",
+                "turnovers": "2",
+                "fumblesLost": "0",
+                "possessionTime": "23:31"
+              },
+              "SEA": {
+                "firstDowns": "20",
+                "thirdDownEff": "5-12",
+                "fourthDownEff": "0-1",
+                "totalYards": "312",
+                "netPassingYards": "172",
+                "yardsPerPass": "7.2",
+                "sacksYardsLost": "1-1",
+                "rushingYards": "140",
+                "rushingAttempts": "37",
+                "yardsPerRushAttempt": "3.8",
+                "redZoneAttempts": "1-1",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "36:29"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Sam Darnold",
+                "stat": "19/23, 173 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Emanuel Wilson",
+                "stat": "24 CAR, 113 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Jaxon Smith-Njigba",
+                "stat": "9 REC, 121 YDS, 1 TD"
+              },
+              {
+                "category": "passingYards",
+                "player": "Matthew Stafford",
+                "stat": "24/41, 191 YDS, 2 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Blake Corum",
+                "stat": "13 CAR, 56 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Konata Mumpfield",
+                "stat": "6 REC, 73 YDS"
+              }
+            ]
+          },
+          "went_to_overtime": false,
+          "closing_unavailable": {
+            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+            "checked_at": "2026-12-27T11:02:24.247Z",
+            "attempted_source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+              "https://www.actionnetwork.com/nfl/game-odds"
+            ]
+          },
+          "grading_favorite": "SEA",
+          "grading_spread": -3.5,
+          "grading_total": 38.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "grading_verified_at": "2026-12-27T11:05:19.143Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
         },
         {
           "game_id": "2026-W16-CAR-PIT",
@@ -78907,10 +79743,10 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "CAR",
-          "market_spread": -3,
+          "market_spread": -2.5,
           "market_total": 42.5,
-          "away_spread_price": -104,
-          "home_spread_price": -115,
+          "away_spread_price": -118,
+          "home_spread_price": -101,
           "over_price": -119,
           "under_price": -101,
           "closing_favorite": null,
@@ -78942,6 +79778,29 @@
               "over_price": -119,
               "under_price": -101,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "CAR",
+              "favorite_spread": -2.5,
+              "total": 42.5,
+              "away_spread": -2.5,
+              "home_spread": 2.5,
+              "away_spread_price": -118,
+              "home_spread_price": -101,
+              "over_price": -119,
+              "under_price": -101,
+              "away_moneyline": -150,
+              "home_moneyline": 127,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -78950,23 +79809,6 @@
           "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "schedule_verified_at": "2026-12-19T19:47:28.803Z",
           "schedule_game_id": "401873144",
-          "opening_unavailable": {
-            "game_id": "2026-W16-CAR-PIT",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -79049,11 +79891,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "PIT",
+              "opening_spread": -3.5,
+              "opening_total": 41.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "PIT",
+          "opening_spread": -3.5,
+          "opening_total": 41.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-CIN-IND",
@@ -79062,9 +79934,9 @@
           "schedule_detail": "Sat, December 26th at 4:30 PM EST",
           "away": "CIN",
           "home": "IND",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 41,
+          "home_score": 23,
           "market_favorite": "CIN",
           "market_spread": -7.5,
           "market_total": 53.5,
@@ -79075,10 +79947,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "CIN",
+          "ats_winner": "CIN",
+          "total_result": "over",
+          "combined_points": 64,
           "market_snapshots": [
             {
               "favorite": "CIN",
@@ -79109,23 +79981,6 @@
           "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "schedule_verified_at": "2026-12-19T19:47:28.803Z",
           "schedule_game_id": "401873145",
-          "opening_unavailable": {
-            "game_id": "2026-W16-CIN-IND",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -79208,11 +80063,237 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "CIN",
+              "opening_spread": -1.5,
+              "opening_total": 52.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:02:30.591Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:02:30.591Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "price_timestamp": "2026-12-24T17:02:18.901731+00:00",
+          "opening_favorite": "CIN",
+          "opening_spread": -1.5,
+          "opening_total": 52.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:02:30.591Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110,
+          "verified_at": "2026-12-27T11:02:30.591Z",
+          "result_sources": [
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+              "verified_at": "2026-12-27T11:02:30.591Z"
+            },
+            {
+              "provider": "Sports Illustrated",
+              "url": "https://www.si.com/nfl/schedule",
+              "verified_at": "2026-12-27T11:02:30.591Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145"
+            ],
+            "verified_at": "2026-12-27T11:02:30.591Z",
+            "available_metrics": {
+              "CIN": {
+                "firstDowns": "22",
+                "thirdDownEff": "5-10",
+                "fourthDownEff": "0-0",
+                "totalYards": "299",
+                "netPassingYards": "110",
+                "yardsPerPass": "4.4",
+                "sacksYardsLost": "1-14",
+                "rushingYards": "189",
+                "rushingAttempts": "33",
+                "yardsPerRushAttempt": "5.7",
+                "redZoneAttempts": "5-6",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "32:40"
+              },
+              "IND": {
+                "firstDowns": "26",
+                "thirdDownEff": "2-6",
+                "fourthDownEff": "1-2",
+                "totalYards": "383",
+                "netPassingYards": "210",
+                "yardsPerPass": "5.8",
+                "sacksYardsLost": "1-5",
+                "rushingYards": "173",
+                "rushingAttempts": "29",
+                "yardsPerRushAttempt": "6.0",
+                "redZoneAttempts": "3-5",
+                "turnovers": "5",
+                "fumblesLost": "1",
+                "possessionTime": "27:20"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Anthony Richardson Sr.",
+                "stat": "18/33, 203 YDS, 1 TD, 4 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Anthony Richardson Sr.",
+                "stat": "10 CAR, 83 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Tyler Warren",
+                "stat": "7 REC, 83 YDS, 1 TD"
+              },
+              {
+                "category": "passingYards",
+                "player": "Joe Burrow",
+                "stat": "17/23, 117 YDS, 4 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Samaje Perine",
+                "stat": "20 CAR, 137 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Ja'Marr Chase",
+                "stat": "5 REC, 30 YDS, 1 TD"
+              }
+            ],
+            "away": {
+              "first_downs": 22,
+              "total_yards": 299,
+              "passing_yards": 110,
+              "rushing_yards": 189,
+              "turnovers": 0,
+              "possession_time": "32:40"
+            },
+            "home": {
+              "first_downs": 26,
+              "total_yards": 383,
+              "passing_yards": 210,
+              "rushing_yards": 173,
+              "turnovers": 5,
+              "possession_time": "27:20"
+            }
+          },
+          "postgame_summary": "Cincinnati scored touchdowns on five of six red-zone trips and won the turnover battle 5–0; Samaje Perine ran for 137 yards. The saved Dec. 23 WTO baseline called CIN 28–21; it got the winner right.",
+          "postgame_evidence": {
+            "provider": "ESPN",
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145"
+            ],
+            "verified_at": "2026-12-27T11:02:30.591Z",
+            "metrics": {
+              "CIN": {
+                "firstDowns": "22",
+                "thirdDownEff": "5-10",
+                "fourthDownEff": "0-0",
+                "totalYards": "299",
+                "netPassingYards": "110",
+                "yardsPerPass": "4.4",
+                "sacksYardsLost": "1-14",
+                "rushingYards": "189",
+                "rushingAttempts": "33",
+                "yardsPerRushAttempt": "5.7",
+                "redZoneAttempts": "5-6",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "32:40"
+              },
+              "IND": {
+                "firstDowns": "26",
+                "thirdDownEff": "2-6",
+                "fourthDownEff": "1-2",
+                "totalYards": "383",
+                "netPassingYards": "210",
+                "yardsPerPass": "5.8",
+                "sacksYardsLost": "1-5",
+                "rushingYards": "173",
+                "rushingAttempts": "29",
+                "yardsPerRushAttempt": "6.0",
+                "redZoneAttempts": "3-5",
+                "turnovers": "5",
+                "fumblesLost": "1",
+                "possessionTime": "27:20"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Anthony Richardson Sr.",
+                "stat": "18/33, 203 YDS, 1 TD, 4 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Anthony Richardson Sr.",
+                "stat": "10 CAR, 83 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Tyler Warren",
+                "stat": "7 REC, 83 YDS, 1 TD"
+              },
+              {
+                "category": "passingYards",
+                "player": "Joe Burrow",
+                "stat": "17/23, 117 YDS, 4 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Samaje Perine",
+                "stat": "20 CAR, 137 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Ja'Marr Chase",
+                "stat": "5 REC, 30 YDS, 1 TD"
+              }
+            ]
+          },
+          "went_to_overtime": false,
+          "closing_unavailable": {
+            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+            "checked_at": "2026-12-27T11:02:30.591Z",
+            "attempted_source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+              "https://www.actionnetwork.com/nfl/game-odds"
+            ]
+          },
+          "grading_favorite": "CIN",
+          "grading_spread": -7.5,
+          "grading_total": 53.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "grading_verified_at": "2026-12-27T11:05:19.143Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
         },
         {
           "game_id": "2026-W16-TB-ATL",
@@ -79225,12 +80306,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "TB",
-          "market_spread": -3,
-          "market_total": 42.5,
-          "away_spread_price": -101,
-          "home_spread_price": -118,
-          "over_price": -115,
-          "under_price": -104,
+          "market_spread": -3.5,
+          "market_total": 40.5,
+          "away_spread_price": -104,
+          "home_spread_price": -115,
+          "over_price": -117,
+          "under_price": -102,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -79260,6 +80341,29 @@
               "over_price": -115,
               "under_price": -104,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "TB",
+              "favorite_spread": -3.5,
+              "total": 40.5,
+              "away_spread": -3.5,
+              "home_spread": 3.5,
+              "away_spread_price": -104,
+              "home_spread_price": -115,
+              "over_price": -117,
+              "under_price": -102,
+              "away_moneyline": -181,
+              "home_moneyline": 152,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -79268,23 +80372,6 @@
           "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "schedule_verified_at": "2026-12-19T19:47:28.803Z",
           "schedule_game_id": "401873146",
-          "opening_unavailable": {
-            "game_id": "2026-W16-TB-ATL",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -79367,11 +80454,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "TB",
+              "opening_spread": -1.5,
+              "opening_total": 45.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "TB",
+          "opening_spread": -1.5,
+          "opening_total": 45.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-WAS-MIN",
@@ -79380,9 +80497,9 @@
           "schedule_detail": "Sat, December 26th at 8:00 PM EST",
           "away": "WAS",
           "home": "MIN",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 17,
+          "home_score": 10,
           "market_favorite": "MIN",
           "market_spread": -7,
           "market_total": 42.5,
@@ -79393,10 +80510,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "WAS",
+          "ats_winner": "WAS",
+          "total_result": "under",
+          "combined_points": 27,
           "market_snapshots": [
             {
               "favorite": "MIN",
@@ -79427,23 +80544,6 @@
           "schedule_source_url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
           "schedule_verified_at": "2026-12-19T19:47:28.803Z",
           "schedule_game_id": "401873147",
-          "opening_unavailable": {
-            "game_id": "2026-W16-WAS-MIN",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -79526,11 +80626,237 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "MIN",
+              "opening_spread": -2.5,
+              "opening_total": 46.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:02:30.571Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:02:30.571Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
           "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "price_timestamp": "2026-12-24T17:02:18.901731+00:00",
+          "opening_favorite": "MIN",
+          "opening_spread": -2.5,
+          "opening_total": 46.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:02:30.571Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110,
+          "verified_at": "2026-12-27T11:02:30.571Z",
+          "result_sources": [
+            {
+              "provider": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+              "verified_at": "2026-12-27T11:02:30.571Z"
+            },
+            {
+              "provider": "Sports Illustrated",
+              "url": "https://www.si.com/nfl/schedule",
+              "verified_at": "2026-12-27T11:02:30.571Z"
+            }
+          ],
+          "box_score": {
+            "providers": [
+              "ESPN"
+            ],
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147"
+            ],
+            "verified_at": "2026-12-27T11:02:30.571Z",
+            "available_metrics": {
+              "WAS": {
+                "firstDowns": "19",
+                "thirdDownEff": "4-12",
+                "fourthDownEff": "0-0",
+                "totalYards": "336",
+                "netPassingYards": "192",
+                "yardsPerPass": "8.3",
+                "sacksYardsLost": "4-26",
+                "rushingYards": "144",
+                "rushingAttempts": "33",
+                "yardsPerRushAttempt": "4.4",
+                "redZoneAttempts": "1-2",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "27:56"
+              },
+              "MIN": {
+                "firstDowns": "21",
+                "thirdDownEff": "3-11",
+                "fourthDownEff": "1-1",
+                "totalYards": "335",
+                "netPassingYards": "211",
+                "yardsPerPass": "5.6",
+                "sacksYardsLost": "2-20",
+                "rushingYards": "124",
+                "rushingAttempts": "26",
+                "yardsPerRushAttempt": "4.8",
+                "redZoneAttempts": "1-3",
+                "turnovers": "2",
+                "fumblesLost": "1",
+                "possessionTime": "32:04"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Kirk Cousins",
+                "stat": "27/36, 231 YDS, 1 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Aaron Jones Sr.",
+                "stat": "13 CAR, 71 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Justin Jefferson",
+                "stat": "6 REC, 59 YDS"
+              },
+              {
+                "category": "passingYards",
+                "player": "Jayden Daniels",
+                "stat": "13/19, 218 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Jacory Croskey-Merritt",
+                "stat": "23 CAR, 128 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Antonio Williams",
+                "stat": "5 REC, 103 YDS, 1 TD"
+              }
+            ],
+            "away": {
+              "first_downs": 19,
+              "total_yards": 336,
+              "passing_yards": 192,
+              "rushing_yards": 144,
+              "turnovers": 0,
+              "possession_time": "27:56"
+            },
+            "home": {
+              "first_downs": 21,
+              "total_yards": 335,
+              "passing_yards": 211,
+              "rushing_yards": 124,
+              "turnovers": 2,
+              "possession_time": "32:04"
+            }
+          },
+          "postgame_summary": "Washington scored 17 unanswered points and kept Minnesota out of the end zone on two of its three red-zone trips. The saved Dec. 23 WTO baseline called MIN 21–14; it missed the winner.",
+          "postgame_evidence": {
+            "provider": "ESPN",
+            "source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147"
+            ],
+            "verified_at": "2026-12-27T11:02:30.571Z",
+            "metrics": {
+              "WAS": {
+                "firstDowns": "19",
+                "thirdDownEff": "4-12",
+                "fourthDownEff": "0-0",
+                "totalYards": "336",
+                "netPassingYards": "192",
+                "yardsPerPass": "8.3",
+                "sacksYardsLost": "4-26",
+                "rushingYards": "144",
+                "rushingAttempts": "33",
+                "yardsPerRushAttempt": "4.4",
+                "redZoneAttempts": "1-2",
+                "turnovers": "0",
+                "fumblesLost": "0",
+                "possessionTime": "27:56"
+              },
+              "MIN": {
+                "firstDowns": "21",
+                "thirdDownEff": "3-11",
+                "fourthDownEff": "1-1",
+                "totalYards": "335",
+                "netPassingYards": "211",
+                "yardsPerPass": "5.6",
+                "sacksYardsLost": "2-20",
+                "rushingYards": "124",
+                "rushingAttempts": "26",
+                "yardsPerRushAttempt": "4.8",
+                "redZoneAttempts": "1-3",
+                "turnovers": "2",
+                "fumblesLost": "1",
+                "possessionTime": "32:04"
+              }
+            },
+            "leaders": [
+              {
+                "category": "passingYards",
+                "player": "Kirk Cousins",
+                "stat": "27/36, 231 YDS, 1 INT"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Aaron Jones Sr.",
+                "stat": "13 CAR, 71 YDS"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Justin Jefferson",
+                "stat": "6 REC, 59 YDS"
+              },
+              {
+                "category": "passingYards",
+                "player": "Jayden Daniels",
+                "stat": "13/19, 218 YDS, 1 TD"
+              },
+              {
+                "category": "rushingYards",
+                "player": "Jacory Croskey-Merritt",
+                "stat": "23 CAR, 128 YDS, 1 TD"
+              },
+              {
+                "category": "receivingYards",
+                "player": "Antonio Williams",
+                "stat": "5 REC, 103 YDS, 1 TD"
+              }
+            ]
+          },
+          "went_to_overtime": false,
+          "closing_unavailable": {
+            "reason": "ESPN supplies one DraftKings archived pair; available comparison pages do not verify a consensus close. Grade from stored pregame snapshot.",
+            "checked_at": "2026-12-27T11:02:30.571Z",
+            "attempted_source_urls": [
+              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+              "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
+              "https://www.actionnetwork.com/nfl/game-odds"
+            ]
+          },
+          "grading_favorite": "MIN",
+          "grading_spread": -7,
+          "grading_total": 42.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "grading_verified_at": "2026-12-27T11:05:19.143Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16"
         },
         {
           "game_id": "2026-W16-ARI-NO",
@@ -79543,12 +80869,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "NO",
-          "market_spread": -6.5,
+          "market_spread": -7,
           "market_total": 44.5,
-          "away_spread_price": -112,
-          "home_spread_price": -107,
-          "over_price": -110,
-          "under_price": -110,
+          "away_spread_price": -105,
+          "home_spread_price": -114,
+          "over_price": -113,
+          "under_price": -106,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -79578,6 +80904,29 @@
               "over_price": -110,
               "under_price": -110,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "NO",
+              "favorite_spread": -7,
+              "total": 44.5,
+              "away_spread": 7,
+              "home_spread": -7,
+              "away_spread_price": -105,
+              "home_spread_price": -114,
+              "over_price": -113,
+              "under_price": -106,
+              "away_moneyline": 278,
+              "home_moneyline": -346,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -79586,23 +80935,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873148",
-          "opening_unavailable": {
-            "game_id": "2026-W16-ARI-NO",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -79685,11 +81017,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "NO",
+              "opening_spread": -5.5,
+              "opening_total": 44.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "NO",
+          "opening_spread": -5.5,
+          "opening_total": 44.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-CLE-BAL",
@@ -79704,10 +81066,10 @@
           "market_favorite": "BAL",
           "market_spread": -3,
           "market_total": 41.5,
-          "away_spread_price": -109,
+          "away_spread_price": -110,
           "home_spread_price": -110,
-          "over_price": -103,
-          "under_price": -116,
+          "over_price": -111,
+          "under_price": -108,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -79737,6 +81099,29 @@
               "over_price": -103,
               "under_price": -116,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "BAL",
+              "favorite_spread": -3,
+              "total": 41.5,
+              "away_spread": 3,
+              "home_spread": -3,
+              "away_spread_price": -110,
+              "home_spread_price": -110,
+              "over_price": -111,
+              "under_price": -108,
+              "away_moneyline": 131,
+              "home_moneyline": -155,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -79745,23 +81130,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873149",
-          "opening_unavailable": {
-            "game_id": "2026-W16-CLE-BAL",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -79844,11 +81212,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "BAL",
+              "opening_spread": -9.5,
+              "opening_total": 43.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "BAL",
+          "opening_spread": -9.5,
+          "opening_total": 43.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-LAC-MIA",
@@ -79896,6 +81294,29 @@
               "over_price": -105,
               "under_price": -114,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "LAC",
+              "favorite_spread": -4.5,
+              "total": 42.5,
+              "away_spread": -4.5,
+              "home_spread": 4.5,
+              "away_spread_price": -105,
+              "home_spread_price": -114,
+              "over_price": -105,
+              "under_price": -114,
+              "away_moneyline": -210,
+              "home_moneyline": 175,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -79904,23 +81325,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873150",
-          "opening_unavailable": {
-            "game_id": "2026-W16-LAC-MIA",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -80003,11 +81407,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "LAC",
+              "opening_spread": -7,
+              "opening_total": 44.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -115,
+              "opening_home_spread_price": -105,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "LAC",
+          "opening_spread": -7,
+          "opening_total": 44.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -115,
+          "opening_home_spread_price": -105,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-NE-NYJ",
@@ -80020,12 +81454,12 @@
           "away_score": null,
           "home_score": null,
           "market_favorite": "NYJ",
-          "market_spread": -3,
-          "market_total": 41.5,
-          "away_spread_price": -116,
-          "home_spread_price": -104,
-          "over_price": -103,
-          "under_price": -117,
+          "market_spread": -2.5,
+          "market_total": 40.5,
+          "away_spread_price": -106,
+          "home_spread_price": -113,
+          "over_price": -114,
+          "under_price": -105,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -80055,6 +81489,29 @@
               "over_price": -103,
               "under_price": -117,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "NYJ",
+              "favorite_spread": -2.5,
+              "total": 40.5,
+              "away_spread": 2.5,
+              "home_spread": -2.5,
+              "away_spread_price": -106,
+              "home_spread_price": -113,
+              "over_price": -114,
+              "under_price": -105,
+              "away_moneyline": 118,
+              "home_moneyline": -139,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -80063,23 +81520,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873151",
-          "opening_unavailable": {
-            "game_id": "2026-W16-NE-NYJ",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -80162,11 +81602,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "NE",
+              "opening_spread": -6.5,
+              "opening_total": 41.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "NE",
+          "opening_spread": -6.5,
+          "opening_total": 41.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-TEN-LV",
@@ -80181,8 +81651,8 @@
           "market_favorite": "LV",
           "market_spread": -3,
           "market_total": 51.5,
-          "away_spread_price": -115,
-          "home_spread_price": -104,
+          "away_spread_price": -112,
+          "home_spread_price": -107,
           "over_price": -118,
           "under_price": -102,
           "closing_favorite": null,
@@ -80214,6 +81684,29 @@
               "over_price": -118,
               "under_price": -102,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "LV",
+              "favorite_spread": -3,
+              "total": 51.5,
+              "away_spread": 3,
+              "home_spread": -3,
+              "away_spread_price": -112,
+              "home_spread_price": -107,
+              "over_price": -118,
+              "under_price": -102,
+              "away_moneyline": 133,
+              "home_moneyline": -157,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -80222,23 +81715,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873152",
-          "opening_unavailable": {
-            "game_id": "2026-W16-TEN-LV",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -80321,11 +81797,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "LV",
+              "opening_spread": -1.5,
+              "opening_total": 43.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -110,
+              "opening_home_spread_price": -110,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "LV",
+          "opening_spread": -1.5,
+          "opening_total": 43.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -110,
+          "opening_home_spread_price": -110,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-SF-KC",
@@ -80339,11 +81845,11 @@
           "home_score": null,
           "market_favorite": "SF",
           "market_spread": -3,
-          "market_total": 47.5,
-          "away_spread_price": -117,
-          "home_spread_price": -102,
-          "over_price": -101,
-          "under_price": -119,
+          "market_total": 46.5,
+          "away_spread_price": -102,
+          "home_spread_price": -118,
+          "over_price": -119,
+          "under_price": -101,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -80373,6 +81879,29 @@
               "over_price": -101,
               "under_price": -119,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "SF",
+              "favorite_spread": -3,
+              "total": 46.5,
+              "away_spread": -3,
+              "home_spread": 3,
+              "away_spread_price": -102,
+              "home_spread_price": -118,
+              "over_price": -119,
+              "under_price": -101,
+              "away_moneyline": -156,
+              "home_moneyline": 132,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -80381,23 +81910,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873153",
-          "opening_unavailable": {
-            "game_id": "2026-W16-SF-KC",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -80480,11 +81992,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "KC",
+              "opening_spread": -2.5,
+              "opening_total": 46.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -102,
+              "opening_home_spread_price": -118,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "KC",
+          "opening_spread": -2.5,
+          "opening_total": 46.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -102,
+          "opening_home_spread_price": -118,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-JAX-DAL",
@@ -80499,10 +82041,10 @@
           "market_favorite": "JAX",
           "market_spread": -3.5,
           "market_total": 54.5,
-          "away_spread_price": -114,
-          "home_spread_price": -105,
-          "over_price": -116,
-          "under_price": -104,
+          "away_spread_price": -101,
+          "home_spread_price": -118,
+          "over_price": -111,
+          "under_price": -108,
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
@@ -80532,6 +82074,29 @@
               "over_price": -116,
               "under_price": -104,
               "unavailable_fields": []
+            },
+            {
+              "favorite": "JAX",
+              "favorite_spread": -3.5,
+              "total": 54.5,
+              "away_spread": -3.5,
+              "home_spread": 3.5,
+              "away_spread_price": -101,
+              "home_spread_price": -118,
+              "over_price": -111,
+              "under_price": -108,
+              "away_moneyline": -182,
+              "home_moneyline": 153,
+              "provider": "DraftKings",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "captured_at": "2026-12-27T11:01:54.482677722Z",
+              "retrieved_at": "2026-12-27T11:01:54.482677722Z",
+              "spread_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "total_captured_at": "2026-12-27T11:01:54.482677722Z",
+              "provider_timestamp": null,
+              "line_type": "market_snapshot",
+              "market_scope": "full_game",
+              "label": "Sunday pregame checkpoint (latest displayed ESPN market, not closing)"
             }
           ],
           "season_type": "REG",
@@ -80540,23 +82105,6 @@
           "schedule_source_url": "https://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys",
           "schedule_verified_at": "2026-09-22T06:01:56-04:00",
           "schedule_game_id": "401873154",
-          "opening_unavailable": {
-            "game_id": "2026-W16-JAX-DAL",
-            "checked_at": "2026-12-03T16:58:58.597828+00:00",
-            "attempted_source_urls": [
-              "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
-            ],
-            "reason": "No matching provider-explicit opening fields in archive",
-            "unavailable_fields": [
-              "opening_favorite",
-              "opening_spread",
-              "opening_total",
-              "opening_provider",
-              "opening_source_url",
-              "opening_verified_at",
-              "opening_line_type"
-            ]
-          },
           "opening_verification_snapshots": [
             {
               "checked_at": "2026-10-15T16:08:44.837Z",
@@ -80639,11 +82187,41 @@
               },
               "conflicting_fields": [],
               "reason": "No matching provider-explicit opening fields in archive"
+            },
+            {
+              "opening_favorite": "DAL",
+              "opening_spread": -2.5,
+              "opening_total": 51.5,
+              "opening_provider": "DraftKings via ESPN",
+              "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+              "opening_market_as_of": null,
+              "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+              "opening_line_type": "explicit_sportsbook_open",
+              "opening_away_spread_price": -105,
+              "opening_home_spread_price": -115,
+              "opening_over_price": -110,
+              "opening_under_price": -110,
+              "checked_at": "2026-12-27T11:01:54.482677722Z",
+              "unavailable_fields": [
+                "native_opening_timestamp"
+              ]
             }
           ],
           "price_provider": "DraftKings",
-          "market_as_of": "2026-12-24T17:02:18.901731+00:00",
-          "price_timestamp": "2026-12-24T17:02:18.901731+00:00"
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "price_timestamp": "2026-12-27T11:01:54.482677722Z",
+          "opening_favorite": "DAL",
+          "opening_spread": -2.5,
+          "opening_total": 51.5,
+          "opening_provider": "DraftKings via ESPN",
+          "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "opening_market_as_of": null,
+          "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+          "opening_line_type": "explicit_sportsbook_open",
+          "opening_away_spread_price": -105,
+          "opening_home_spread_price": -115,
+          "opening_over_price": -110,
+          "opening_under_price": -110
         },
         {
           "game_id": "2026-W16-NYG-DET",

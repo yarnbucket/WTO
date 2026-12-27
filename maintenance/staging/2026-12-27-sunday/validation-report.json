@@ -1,0 +1,803 @@
+{
+  "base_commit": "ef89b7b17316ba6a1b97ebd86a15f8ad46fb2605",
+  "generated_at": "2026-12-27T11:05:18.254Z",
+  "market_retrieved_at": "2026-12-27T11:01:54.482677722Z",
+  "sources": [
+    "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+    "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+    "https://www.si.com/nfl/schedule",
+    "https://www.fantasypros.com/nfl/rankings/pat-fitzmaurice.php?scoring=PPR&week=16",
+    "https://fantasy.espn.com/football/playernews?leagueId=550239288",
+    "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/"
+  ],
+  "results": [
+    {
+      "game_id": "2026-W16-HOU-PHI",
+      "away_score": 17,
+      "home_score": 13,
+      "identified_book_postgame_market": {
+        "favorite": "HOU",
+        "favorite_spread": -6.5,
+        "total": 35.5,
+        "away_spread": -6.5,
+        "home_spread": 6.5,
+        "away_spread_price": -105,
+        "home_spread_price": -114,
+        "over_price": -114,
+        "under_price": -105
+      },
+      "archive_status": "single bookmaker only; no certified consensus close",
+      "baseline": {
+        "away_score": 25,
+        "home_score": 18,
+        "projected_total": 43,
+        "projected_margin": 7,
+        "winner": "HOU",
+        "winner_side": "AWAY",
+        "win_probability": 0.731,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "leaders": [
+        {
+          "category": "passingYards",
+          "player": "Tanner McKee",
+          "stat": "14/26, 119 YDS"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Tank Bigsby",
+          "stat": "12 CAR, 69 YDS, 1 TD"
+        },
+        {
+          "category": "receivingYards",
+          "player": "DeVonta Smith",
+          "stat": "3 REC, 44 YDS"
+        },
+        {
+          "category": "passingYards",
+          "player": "C.J. Stroud",
+          "stat": "16/28, 114 YDS, 2 TD"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Woody Marks",
+          "stat": "17 CAR, 68 YDS"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Marvin Harrison Jr.",
+          "stat": "6 REC, 66 YDS, 1 TD"
+        }
+      ],
+      "ats": "PHI",
+      "total": "under",
+      "grading_line_type": "latest_verified_pregame_snapshot"
+    },
+    {
+      "game_id": "2026-W16-GB-CHI",
+      "away_score": 19,
+      "home_score": 21,
+      "identified_book_postgame_market": {
+        "favorite": "CHI",
+        "favorite_spread": -3.5,
+        "total": 47.5,
+        "away_spread": 3.5,
+        "home_spread": -3.5,
+        "away_spread_price": -116,
+        "home_spread_price": -103,
+        "over_price": -110,
+        "under_price": -109
+      },
+      "archive_status": "single bookmaker only; no certified consensus close",
+      "baseline": {
+        "away_score": 22,
+        "home_score": 27,
+        "projected_total": 49,
+        "projected_margin": 5,
+        "winner": "CHI",
+        "winner_side": "HOME",
+        "win_probability": 0.671,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "leaders": [
+        {
+          "category": "passingYards",
+          "player": "Caleb Williams",
+          "stat": "17/28, 120 YDS, 1 TD"
+        },
+        {
+          "category": "rushingYards",
+          "player": "D'Andre Swift",
+          "stat": "19 CAR, 63 YDS, 2 TD"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Luther Burden III",
+          "stat": "3 REC, 22 YDS"
+        },
+        {
+          "category": "passingYards",
+          "player": "Jordan Love",
+          "stat": "21/37, 270 YDS, 2 TD, 2 INT"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Josh Jacobs",
+          "stat": "16 CAR, 29 YDS"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Savion Williams",
+          "stat": "6 REC, 105 YDS, 1 TD"
+        }
+      ],
+      "ats": "GB",
+      "total": "under",
+      "grading_line_type": "latest_verified_pregame_snapshot"
+    },
+    {
+      "game_id": "2026-W16-BUF-DEN",
+      "away_score": 24,
+      "home_score": 20,
+      "identified_book_postgame_market": {
+        "favorite": "BUF",
+        "favorite_spread": -3.0,
+        "total": 53.5,
+        "away_spread": -3.0,
+        "home_spread": 3.0,
+        "away_spread_price": -116,
+        "home_spread_price": -103,
+        "over_price": -105,
+        "under_price": -114
+      },
+      "archive_status": "single bookmaker only; no certified consensus close",
+      "baseline": {
+        "away_score": 28,
+        "home_score": 24,
+        "projected_total": 52,
+        "projected_margin": 4,
+        "winner": "BUF",
+        "winner_side": "AWAY",
+        "win_probability": 0.639,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "leaders": [
+        {
+          "category": "passingYards",
+          "player": "Bo Nix",
+          "stat": "28/46, 311 YDS, 1 TD"
+        },
+        {
+          "category": "rushingYards",
+          "player": "RJ Harvey",
+          "stat": "8 CAR, 33 YDS"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Pat Bryant",
+          "stat": "10 REC, 131 YDS, 1 TD"
+        },
+        {
+          "category": "passingYards",
+          "player": "Josh Allen",
+          "stat": "26/39, 291 YDS, 3 TD"
+        },
+        {
+          "category": "rushingYards",
+          "player": "James Cook III",
+          "stat": "16 CAR, 56 YDS"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Khalil Shakir",
+          "stat": "7 REC, 103 YDS, 1 TD"
+        }
+      ],
+      "ats": "BUF",
+      "total": "under",
+      "grading_line_type": "latest_verified_pregame_snapshot"
+    },
+    {
+      "game_id": "2026-W16-LAR-SEA",
+      "away_score": 13,
+      "home_score": 20,
+      "identified_book_postgame_market": {
+        "favorite": "SEA",
+        "favorite_spread": -3.5,
+        "total": 37.5,
+        "away_spread": 3.5,
+        "home_spread": -3.5,
+        "away_spread_price": -106,
+        "home_spread_price": -113,
+        "over_price": -115,
+        "under_price": -105
+      },
+      "archive_status": "single bookmaker only; no certified consensus close",
+      "baseline": {
+        "away_score": 16,
+        "home_score": 20,
+        "projected_total": 36,
+        "projected_margin": 4,
+        "winner": "SEA",
+        "winner_side": "HOME",
+        "win_probability": 0.639,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "leaders": [
+        {
+          "category": "passingYards",
+          "player": "Sam Darnold",
+          "stat": "19/23, 173 YDS, 1 TD"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Emanuel Wilson",
+          "stat": "24 CAR, 113 YDS"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Jaxon Smith-Njigba",
+          "stat": "9 REC, 121 YDS, 1 TD"
+        },
+        {
+          "category": "passingYards",
+          "player": "Matthew Stafford",
+          "stat": "24/41, 191 YDS, 2 INT"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Blake Corum",
+          "stat": "13 CAR, 56 YDS, 1 TD"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Konata Mumpfield",
+          "stat": "6 REC, 73 YDS"
+        }
+      ],
+      "ats": "SEA",
+      "total": "under",
+      "grading_line_type": "latest_verified_pregame_snapshot"
+    },
+    {
+      "game_id": "2026-W16-CIN-IND",
+      "away_score": 41,
+      "home_score": 23,
+      "identified_book_postgame_market": {
+        "favorite": "CIN",
+        "favorite_spread": -8.5,
+        "total": 53.5,
+        "away_spread": -8.5,
+        "home_spread": 8.5,
+        "away_spread_price": -114,
+        "home_spread_price": -105,
+        "over_price": -115,
+        "under_price": -105
+      },
+      "archive_status": "single bookmaker only; no certified consensus close",
+      "baseline": {
+        "away_score": 28,
+        "home_score": 21,
+        "projected_total": 49,
+        "projected_margin": 7,
+        "winner": "CIN",
+        "winner_side": "AWAY",
+        "win_probability": 0.731,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "leaders": [
+        {
+          "category": "passingYards",
+          "player": "Anthony Richardson Sr.",
+          "stat": "18/33, 203 YDS, 1 TD, 4 INT"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Anthony Richardson Sr.",
+          "stat": "10 CAR, 83 YDS, 1 TD"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Tyler Warren",
+          "stat": "7 REC, 83 YDS, 1 TD"
+        },
+        {
+          "category": "passingYards",
+          "player": "Joe Burrow",
+          "stat": "17/23, 117 YDS, 4 TD"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Samaje Perine",
+          "stat": "20 CAR, 137 YDS, 1 TD"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Ja'Marr Chase",
+          "stat": "5 REC, 30 YDS, 1 TD"
+        }
+      ],
+      "ats": "CIN",
+      "total": "over",
+      "grading_line_type": "latest_verified_pregame_snapshot"
+    },
+    {
+      "game_id": "2026-W16-WAS-MIN",
+      "away_score": 17,
+      "home_score": 10,
+      "identified_book_postgame_market": {
+        "favorite": "MIN",
+        "favorite_spread": -7.0,
+        "total": 42.5,
+        "away_spread": 7.0,
+        "home_spread": -7.0,
+        "away_spread_price": -107,
+        "home_spread_price": -112,
+        "over_price": -111,
+        "under_price": -108
+      },
+      "archive_status": "single bookmaker only; no certified consensus close",
+      "baseline": {
+        "away_score": 14,
+        "home_score": 21,
+        "projected_total": 35,
+        "projected_margin": 7,
+        "winner": "MIN",
+        "winner_side": "HOME",
+        "win_probability": 0.731,
+        "estimate_label": "Conditional best-available baseline"
+      },
+      "leaders": [
+        {
+          "category": "passingYards",
+          "player": "Kirk Cousins",
+          "stat": "27/36, 231 YDS, 1 INT"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Aaron Jones Sr.",
+          "stat": "13 CAR, 71 YDS"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Justin Jefferson",
+          "stat": "6 REC, 59 YDS"
+        },
+        {
+          "category": "passingYards",
+          "player": "Jayden Daniels",
+          "stat": "13/19, 218 YDS, 1 TD"
+        },
+        {
+          "category": "rushingYards",
+          "player": "Jacory Croskey-Merritt",
+          "stat": "23 CAR, 128 YDS, 1 TD"
+        },
+        {
+          "category": "receivingYards",
+          "player": "Antonio Williams",
+          "stat": "5 REC, 103 YDS, 1 TD"
+        }
+      ],
+      "ats": "WAS",
+      "total": "under",
+      "grading_line_type": "latest_verified_pregame_snapshot"
+    }
+  ],
+  "markets": [
+    {
+      "game_id": "2026-W16-CAR-PIT",
+      "prior_thursday": {
+        "favorite": "CAR",
+        "favorite_spread": -3,
+        "total": 42.5
+      },
+      "market": {
+        "favorite": "CAR",
+        "spread": -2.5,
+        "total": 42.5,
+        "away_spread_price": -118,
+        "home_spread_price": -101,
+        "over_price": -119,
+        "under_price": -101,
+        "away_moneyline": -150,
+        "home_moneyline": 127
+      },
+      "projection": {
+        "away_score": 24,
+        "home_score": 24,
+        "projected_total": 48,
+        "projected_margin": 0,
+        "winner": null,
+        "winner_side": null,
+        "raw_lean": "PIT",
+        "raw_scores": {
+          "away": 23.633519345238092,
+          "home": 24.34066220238095
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-27T11:05:18.254Z",
+        "original_revision_id": "2026-W16-CAR-PIT-sunday-baseline-2026-12-27T11:05:18.254Z",
+        "status": "first_supported_sunday_forecast"
+      },
+      "spread": "PIT +2.5",
+      "total": "OVER",
+      "summary": [
+        "Carolina has to protect the edge if Ekwonu cannot play; Horn is out.",
+        "Will Howard makes his first NFL start without Mason Rudolph and Pat Freiermuth available."
+      ]
+    },
+    {
+      "game_id": "2026-W16-TB-ATL",
+      "prior_thursday": {
+        "favorite": "TB",
+        "favorite_spread": -3,
+        "total": 42.5
+      },
+      "market": {
+        "favorite": "TB",
+        "spread": -3.5,
+        "total": 40.5,
+        "away_spread_price": -104,
+        "home_spread_price": -115,
+        "over_price": -117,
+        "under_price": -102,
+        "away_moneyline": -181,
+        "home_moneyline": 152
+      },
+      "projection": {
+        "away_score": 23,
+        "home_score": 20,
+        "projected_total": 43,
+        "projected_margin": 3,
+        "winner": "TB",
+        "winner_side": "AWAY",
+        "raw_lean": "TB",
+        "raw_scores": {
+          "away": 23.071614583333332,
+          "home": 20.02578125
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-TB-ATL-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "spread": "ATL +3.5",
+      "total": "OVER",
+      "summary": [
+        "Tampa Bay must replace Bucky Irving and protect its quarterback if Justin Skule cannot go.",
+        "Atlanta is switching to Daniel Jones; Bijan Robinson and Drake London are out."
+      ]
+    },
+    {
+      "game_id": "2026-W16-ARI-NO",
+      "prior_thursday": {
+        "favorite": "NO",
+        "favorite_spread": -6.5,
+        "total": 44.5
+      },
+      "market": {
+        "favorite": "NO",
+        "spread": -7.0,
+        "total": 44.5,
+        "away_spread_price": -105,
+        "home_spread_price": -114,
+        "over_price": -113,
+        "under_price": -106,
+        "away_moneyline": 278,
+        "home_moneyline": -346
+      },
+      "projection": {
+        "away_score": 22,
+        "home_score": 29,
+        "projected_total": 51,
+        "projected_margin": 7,
+        "winner": "NO",
+        "winner_side": "HOME",
+        "raw_lean": "NO",
+        "raw_scores": {
+          "away": 22.30018601190476,
+          "home": 29.11923363095238
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-ARI-NO-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "spread": "PUSH",
+      "total": "OVER",
+      "summary": [
+        "Arizona has less quarterback depth with Kedon Slovis ruled out.",
+        "New Orleans has to run its offense without Tyler Shough."
+      ]
+    },
+    {
+      "game_id": "2026-W16-CLE-BAL",
+      "prior_thursday": {
+        "favorite": "BAL",
+        "favorite_spread": -3,
+        "total": 41.5
+      },
+      "market": {
+        "favorite": "BAL",
+        "spread": -3.0,
+        "total": 41.5,
+        "away_spread_price": -110,
+        "home_spread_price": -110,
+        "over_price": -111,
+        "under_price": -108,
+        "away_moneyline": 131,
+        "home_moneyline": -155
+      },
+      "projection": {
+        "away_score": 21,
+        "home_score": 20,
+        "projected_total": 41,
+        "projected_margin": 1,
+        "winner": "CLE",
+        "winner_side": "AWAY",
+        "raw_lean": "CLE",
+        "raw_scores": {
+          "away": 21.21209077380952,
+          "home": 19.993043154761903
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-CLE-BAL-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "spread": "CLE +3",
+      "total": "UNDER",
+      "summary": [
+        "Cleveland can test a Baltimore secondary missing Nate Wiggins.",
+        "Baltimore has to cover without Wiggins; Humphrey and Hamilton are still questionable."
+      ]
+    },
+    {
+      "game_id": "2026-W16-LAC-MIA",
+      "prior_thursday": {
+        "favorite": "LAC",
+        "favorite_spread": -4.5,
+        "total": 42.5
+      },
+      "market": {
+        "favorite": "LAC",
+        "spread": -4.5,
+        "total": 42.5,
+        "away_spread_price": -105,
+        "home_spread_price": -114,
+        "over_price": -105,
+        "under_price": -114,
+        "away_moneyline": -210,
+        "home_moneyline": 175
+      },
+      "projection": {
+        "away_score": 20,
+        "home_score": 20,
+        "projected_total": 40,
+        "projected_margin": 0,
+        "winner": null,
+        "winner_side": null,
+        "raw_lean": "LAC",
+        "raw_scores": {
+          "away": 20.148400297619045,
+          "home": 19.53411458333333
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-27T11:05:18.254Z",
+        "original_revision_id": "2026-W16-LAC-MIA-sunday-baseline-2026-12-27T11:05:18.254Z",
+        "status": "first_supported_sunday_forecast"
+      },
+      "spread": "MIA +4.5",
+      "total": "UNDER",
+      "summary": [
+        "The Chargers have to replace Tre Harris and Isaiah World.",
+        "Miami must protect the inside of its offensive line without Jonah Savaiinaea."
+      ]
+    },
+    {
+      "game_id": "2026-W16-NE-NYJ",
+      "prior_thursday": {
+        "favorite": "NYJ",
+        "favorite_spread": -3,
+        "total": 41.5
+      },
+      "market": {
+        "favorite": "NYJ",
+        "spread": -2.5,
+        "total": 40.5,
+        "away_spread_price": -106,
+        "home_spread_price": -113,
+        "over_price": -114,
+        "under_price": -105,
+        "away_moneyline": 118,
+        "home_moneyline": -139
+      },
+      "projection": {
+        "away_score": 23,
+        "home_score": 20,
+        "projected_total": 43,
+        "projected_margin": 3,
+        "winner": "NE",
+        "winner_side": "AWAY",
+        "raw_lean": "NE",
+        "raw_scores": {
+          "away": 23.17161458333333,
+          "home": 20.49125744047619
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-NE-NYJ-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "spread": "NE +2.5",
+      "total": "OVER",
+      "summary": [
+        "New England’s quarterback and backfield plans are uncertain: Maye and Henderson are out.",
+        "The Jets are short at guard with Cooper out and Parham doubtful."
+      ]
+    },
+    {
+      "game_id": "2026-W16-TEN-LV",
+      "prior_thursday": {
+        "favorite": "LV",
+        "favorite_spread": -3,
+        "total": 51.5
+      },
+      "market": {
+        "favorite": "LV",
+        "spread": -3.0,
+        "total": 51.5,
+        "away_spread_price": -112,
+        "home_spread_price": -107,
+        "over_price": -118,
+        "under_price": -102,
+        "away_moneyline": 133,
+        "home_moneyline": -157
+      },
+      "projection": {
+        "away_score": 26,
+        "home_score": 30,
+        "projected_total": 56,
+        "projected_margin": 4,
+        "winner": "LV",
+        "winner_side": "HOME",
+        "raw_lean": "LV",
+        "raw_scores": {
+          "away": 26.060900297619046,
+          "home": 29.641257440476192
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-TEN-LV-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "spread": "LV -3",
+      "total": "OVER",
+      "summary": [
+        "Tennessee must replace Carnell Tate and account for Crosby if he plays.",
+        "Las Vegas has to replace Michael Mayer and Jeremy Chinn."
+      ]
+    },
+    {
+      "game_id": "2026-W16-SF-KC",
+      "prior_thursday": {
+        "favorite": "SF",
+        "favorite_spread": -3,
+        "total": 47.5
+      },
+      "market": {
+        "favorite": "SF",
+        "spread": -3.0,
+        "total": 46.5,
+        "away_spread_price": -102,
+        "home_spread_price": -118,
+        "over_price": -119,
+        "under_price": -101,
+        "away_moneyline": -156,
+        "home_moneyline": 132
+      },
+      "projection": {
+        "away_score": 24,
+        "home_score": 22,
+        "projected_total": 46,
+        "projected_margin": 2,
+        "winner": "SF",
+        "winner_side": "AWAY",
+        "raw_lean": "SF",
+        "raw_scores": {
+          "away": 23.995424107142856,
+          "home": 22.20435267857143
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-SF-KC-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "spread": "KC +3",
+      "total": "UNDER",
+      "summary": [
+        "San Francisco must move the ball without Mike Evans, Deebo Samuel and Dominick Puni.",
+        "Kansas City’s protection has an open question at center with Creed Humphrey questionable."
+      ]
+    },
+    {
+      "game_id": "2026-W16-JAX-DAL",
+      "prior_thursday": {
+        "favorite": "JAX",
+        "favorite_spread": -3.5,
+        "total": 54.5
+      },
+      "market": {
+        "favorite": "JAX",
+        "spread": -3.5,
+        "total": 54.5,
+        "away_spread_price": -101,
+        "home_spread_price": -118,
+        "over_price": -111,
+        "under_price": -108,
+        "away_moneyline": -182,
+        "home_moneyline": 153
+      },
+      "projection": {
+        "away_score": 32,
+        "home_score": 24,
+        "projected_total": 56,
+        "projected_margin": 8,
+        "winner": "JAX",
+        "winner_side": "AWAY",
+        "raw_lean": "JAX",
+        "raw_scores": {
+          "away": 32.216257440476184,
+          "home": 23.656733630952377
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-JAX-DAL-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "spread": "JAX -3.5",
+      "total": "OVER",
+      "summary": [
+        "Jacksonville’s receiving and guard depth depend in part on Hunter and Faalele.",
+        "Dallas must account for Jacksonville’s backfield, with its own defensive line depth still uncertain."
+      ]
+    }
+  ],
+  "archival_coverage": {
+    "finals": 230,
+    "missing_opening_pair": 31,
+    "missing_recorded_closing_pair": 37,
+    "note": "Historical unresolved markets retained. Week 16 six finals checked against ESPN archived DraftKings, VegasInsider and Action Network; no consensus certified."
+  },
+  "unresolved": [
+    "Full historical unresolved opening/closing refetch not completed",
+    "Leaguewide matchup efficiency ranks and full depth chart role evidence not published",
+    "Final Sunday inactive lists pending at check",
+    "No native bookmaker quote timestamps",
+    "WTO EX probability refresh not published; no residual distribution changes",
+    "No pregame lock newly created for already completed Thursday–Saturday games"
+  ],
+  "validation": [
+    "Schedule identity and exact kickoff matched",
+    "All nine full-game DraftKings markets match spread signs and paired totals",
+    "All sourced prior Week 16 forecast raw values reproduced by unchanged model on 224 prior finals",
+    "Newly published finals matched ESPN team boxes and independently reported scores",
+    "Link-only weather: ledger weather untouched",
+    "Semantic comparison confirmed prior ledger rows, all prior prediction revisions, old accuracy snapshots, original market snapshots, closing fields and weather are unchanged.",
+    "Integrity repair and read-only verification: 230 graded finals, 460 team-games, 32 teams; the six new games use pregame Last Verified lines.",
+    "Week 15 accuracy archive idempotent; Week 16 initialized with nine pending games and two winner no-picks.",
+    "Existing repository insight validator errors and two stale Week 15 display tests reproduced on the unmodified base; new revisions and projection accuracy tests passed."
+  ],
+  "publish_decision": "publish_validated_results_markets_and_frozen_sunday_board"
+}

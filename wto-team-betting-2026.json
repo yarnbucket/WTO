@@ -3,7 +3,7 @@
   "season": 2026,
   "title": "WTO Team Betting Tracker",
   "source_of_truth": "ff26-nfl-lines-2026.json",
-  "generated_at": "2026-12-22T19:47:51.375Z",
+  "generated_at": "2026-12-27T11:05:19.143Z",
   "methodology": {
     "ats": "Grade against the same complete recorded closing pair or last verified pregame snapshot as INFO. Favorite spreads are negative; pushes excluded from percentages; pick’em games excluded from favorite/underdog splits.",
     "totals": "The game Over/Under result is applied equally to both participating teams.",
@@ -2085,17 +2085,17 @@
       "team": "BUF",
       "name": "Buffalo Bills",
       "straight_up": {
-        "wins": 12,
+        "wins": 13,
         "losses": 2,
         "ties": 0
       },
       "ats": {
-        "wins": 10,
+        "wins": 11,
         "losses": 3,
         "pushes": 1
       },
       "favorite_ats": {
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "pushes": 1
       },
@@ -2110,18 +2110,18 @@
         "pushes": 1
       },
       "away_ats": {
-        "wins": 5,
+        "wins": 6,
         "losses": 2,
         "pushes": 0
       },
       "totals": {
         "overs": 8,
-        "unders": 6,
+        "unders": 7,
         "pushes": 0
       },
-      "points_for": 424,
-      "points_against": 309,
-      "final_games": 14,
+      "points_for": 448,
+      "points_against": 329,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-BUF-HOU",
@@ -2766,10 +2766,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-BUF-DEN",
+          "kickoff_et": "2026-12-25T16:30:00-05:00",
+          "status": "final",
+          "opening_favorite": "BUF",
+          "opening_spread": -1.5,
+          "opening_total": 46.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "BUF",
+          "grading_spread": -3,
+          "grading_total": 52.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 44,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.447Z",
+          "week": 16,
+          "opponent": "DEN",
+          "venue": "away",
+          "score_for": 24,
+          "score_against": 20,
+          "straight_up_result": "win",
+          "market_role": "favorite",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -8.5,
+            "final_outcome": "BUF 24, DEN 20; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+            "opening_verified_at": "2026-12-27T11:02:24.447Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 30.3,
-      "average_points_against": 22.1
+      "average_points_for": 29.9,
+      "average_points_against": 21.9
     },
     "CAR": {
       "team": "CAR",
@@ -3465,18 +3511,18 @@
       "team": "CHI",
       "name": "Chicago Bears",
       "straight_up": {
-        "wins": 11,
+        "wins": 12,
         "losses": 3,
         "ties": 0
       },
       "ats": {
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "pushes": 0
       },
       "favorite_ats": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "pushes": 0
       },
       "underdog_ats": {
@@ -3486,7 +3532,7 @@
       },
       "home_ats": {
         "wins": 4,
-        "losses": 3,
+        "losses": 4,
         "pushes": 0
       },
       "away_ats": {
@@ -3496,12 +3542,12 @@
       },
       "totals": {
         "overs": 8,
-        "unders": 6,
+        "unders": 7,
         "pushes": 0
       },
-      "points_for": 385,
-      "points_against": 298,
-      "final_games": 14,
+      "points_for": 406,
+      "points_against": 317,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-CHI-CAR",
@@ -4146,26 +4192,72 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-GB-CHI",
+          "kickoff_et": "2026-12-25T13:00:00-05:00",
+          "status": "final",
+          "opening_favorite": "CHI",
+          "opening_spread": -1.5,
+          "opening_total": 47.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "CHI",
+          "grading_spread": -3.5,
+          "grading_total": 48.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 40,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.383Z",
+          "week": 16,
+          "opponent": "GB",
+          "venue": "home",
+          "score_for": 21,
+          "score_against": 19,
+          "straight_up_result": "win",
+          "market_role": "favorite",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -8.5,
+            "final_outcome": "CHI 21, GB 19; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
+            "opening_verified_at": "2026-12-27T11:02:24.383Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 27.5,
-      "average_points_against": 21.3
+      "average_points_for": 27.1,
+      "average_points_against": 21.1
     },
     "CIN": {
       "team": "CIN",
       "name": "Cincinnati Bengals",
       "straight_up": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "ties": 0
       },
       "ats": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "pushes": 1
       },
       "favorite_ats": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "pushes": 1
       },
@@ -4180,18 +4272,18 @@
         "pushes": 0
       },
       "away_ats": {
-        "wins": 3,
+        "wins": 4,
         "losses": 4,
         "pushes": 1
       },
       "totals": {
-        "overs": 8,
+        "overs": 9,
         "unders": 6,
         "pushes": 0
       },
-      "points_for": 377,
-      "points_against": 316,
-      "final_games": 14,
+      "points_for": 418,
+      "points_against": 339,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-TB-CIN",
@@ -4836,9 +4928,55 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-CIN-IND",
+          "kickoff_et": "2026-12-26T16:30:00-05:00",
+          "status": "final",
+          "opening_favorite": "CIN",
+          "opening_spread": -1.5,
+          "opening_total": 52.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "CIN",
+          "grading_spread": -7.5,
+          "grading_total": 53.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 64,
+          "total_result": "over",
+          "verified_at": "2026-12-27T11:02:30.591Z",
+          "week": 16,
+          "opponent": "IND",
+          "venue": "away",
+          "score_for": 41,
+          "score_against": 23,
+          "straight_up_result": "win",
+          "market_role": "favorite",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": 10.5,
+            "final_outcome": "CIN 41, IND 23; win; over",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+            "opening_verified_at": "2026-12-27T11:02:30.591Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 26.9,
+      "average_points_for": 27.9,
       "average_points_against": 22.6
     },
     "CLE": {
@@ -6226,12 +6364,12 @@
       "name": "Denver Broncos",
       "straight_up": {
         "wins": 11,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "ats": {
         "wins": 9,
-        "losses": 5,
+        "losses": 6,
         "pushes": 0
       },
       "favorite_ats": {
@@ -6241,12 +6379,12 @@
       },
       "underdog_ats": {
         "wins": 1,
-        "losses": 2,
+        "losses": 3,
         "pushes": 0
       },
       "home_ats": {
         "wins": 6,
-        "losses": 0,
+        "losses": 1,
         "pushes": 0
       },
       "away_ats": {
@@ -6256,12 +6394,12 @@
       },
       "totals": {
         "overs": 8,
-        "unders": 6,
+        "unders": 7,
         "pushes": 0
       },
-      "points_for": 337,
-      "points_against": 299,
-      "final_games": 14,
+      "points_for": 357,
+      "points_against": 323,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-DEN-KC",
@@ -6906,10 +7044,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-BUF-DEN",
+          "kickoff_et": "2026-12-25T16:30:00-05:00",
+          "status": "final",
+          "opening_favorite": "BUF",
+          "opening_spread": -1.5,
+          "opening_total": 46.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "BUF",
+          "grading_spread": -3,
+          "grading_total": 52.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 44,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.447Z",
+          "week": 16,
+          "opponent": "BUF",
+          "venue": "home",
+          "score_for": 20,
+          "score_against": 24,
+          "straight_up_result": "loss",
+          "market_role": "underdog",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -8.5,
+            "final_outcome": "DEN 20, BUF 24; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+            "opening_verified_at": "2026-12-27T11:02:24.447Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 24.1,
-      "average_points_against": 21.4
+      "average_points_for": 23.8,
+      "average_points_against": 21.5
     },
     "DET": {
       "team": "DET",
@@ -7606,11 +7790,11 @@
       "name": "Green Bay Packers",
       "straight_up": {
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "ats": {
-        "wins": 8,
+        "wins": 9,
         "losses": 6,
         "pushes": 0
       },
@@ -7620,7 +7804,7 @@
         "pushes": 0
       },
       "underdog_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 3,
         "pushes": 0
       },
@@ -7630,18 +7814,18 @@
         "pushes": 0
       },
       "away_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 3,
         "pushes": 0
       },
       "totals": {
         "overs": 5,
-        "unders": 9,
+        "unders": 10,
         "pushes": 0
       },
-      "points_for": 337,
-      "points_against": 314,
-      "final_games": 14,
+      "points_for": 356,
+      "points_against": 335,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-GB-MIN",
@@ -8286,27 +8470,73 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-GB-CHI",
+          "kickoff_et": "2026-12-25T13:00:00-05:00",
+          "status": "final",
+          "opening_favorite": "CHI",
+          "opening_spread": -1.5,
+          "opening_total": 47.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "CHI",
+          "grading_spread": -3.5,
+          "grading_total": 48.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 40,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.383Z",
+          "week": 16,
+          "opponent": "CHI",
+          "venue": "away",
+          "score_for": 19,
+          "score_against": 21,
+          "straight_up_result": "loss",
+          "market_role": "underdog",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -8.5,
+            "final_outcome": "GB 19, CHI 21; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873141",
+            "opening_verified_at": "2026-12-27T11:02:24.383Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 24.1,
-      "average_points_against": 22.4
+      "average_points_for": 23.7,
+      "average_points_against": 22.3
     },
     "HOU": {
       "team": "HOU",
       "name": "Houston Texans",
       "straight_up": {
-        "wins": 5,
+        "wins": 6,
         "losses": 9,
         "ties": 0
       },
       "ats": {
         "wins": 4,
-        "losses": 10,
+        "losses": 11,
         "pushes": 0
       },
       "favorite_ats": {
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "pushes": 0
       },
       "underdog_ats": {
@@ -8321,17 +8551,17 @@
       },
       "away_ats": {
         "wins": 3,
-        "losses": 4,
+        "losses": 5,
         "pushes": 0
       },
       "totals": {
         "overs": 7,
-        "unders": 7,
+        "unders": 8,
         "pushes": 0
       },
-      "points_for": 324,
-      "points_against": 296,
-      "final_games": 14,
+      "points_for": 341,
+      "points_against": 309,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-BUF-HOU",
@@ -8976,22 +9206,68 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-HOU-PHI",
+          "kickoff_et": "2026-12-24T20:15:00-05:00",
+          "status": "final",
+          "opening_favorite": "PHI",
+          "opening_spread": -2.5,
+          "opening_total": 41.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "HOU",
+          "grading_spread": -6.5,
+          "grading_total": 35.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 30,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.199Z",
+          "week": 16,
+          "opponent": "PHI",
+          "venue": "away",
+          "score_for": 17,
+          "score_against": 13,
+          "straight_up_result": "win",
+          "market_role": "favorite",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": true,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -5.5,
+            "final_outcome": "HOU 17, PHI 13; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
+            "opening_verified_at": "2026-12-27T11:02:24.199Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 23.1,
-      "average_points_against": 21.1
+      "average_points_for": 22.7,
+      "average_points_against": 20.6
     },
     "IND": {
       "team": "IND",
       "name": "Indianapolis Colts",
       "straight_up": {
         "wins": 4,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "ats": {
         "wins": 7,
-        "losses": 7,
+        "losses": 8,
         "pushes": 0
       },
       "favorite_ats": {
@@ -9001,12 +9277,12 @@
       },
       "underdog_ats": {
         "wins": 6,
-        "losses": 4,
+        "losses": 5,
         "pushes": 0
       },
       "home_ats": {
         "wins": 3,
-        "losses": 3,
+        "losses": 4,
         "pushes": 0
       },
       "away_ats": {
@@ -9015,13 +9291,13 @@
         "pushes": 0
       },
       "totals": {
-        "overs": 7,
+        "overs": 8,
         "unders": 7,
         "pushes": 0
       },
-      "points_for": 282,
-      "points_against": 351,
-      "final_games": 14,
+      "points_for": 305,
+      "points_against": 392,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-BAL-IND",
@@ -9666,10 +9942,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-CIN-IND",
+          "kickoff_et": "2026-12-26T16:30:00-05:00",
+          "status": "final",
+          "opening_favorite": "CIN",
+          "opening_spread": -1.5,
+          "opening_total": 52.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "CIN",
+          "grading_spread": -7.5,
+          "grading_total": 53.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 64,
+          "total_result": "over",
+          "verified_at": "2026-12-27T11:02:30.591Z",
+          "week": 16,
+          "opponent": "CIN",
+          "venue": "home",
+          "score_for": 23,
+          "score_against": 41,
+          "straight_up_result": "loss",
+          "market_role": "underdog",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": 10.5,
+            "final_outcome": "IND 23, CIN 41; loss; over",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+            "opening_verified_at": "2026-12-27T11:02:30.591Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 20.1,
-      "average_points_against": 25.1
+      "average_points_for": 20.3,
+      "average_points_against": 26.1
     },
     "JAX": {
       "team": "JAX",
@@ -12436,12 +12758,12 @@
       "name": "Los Angeles Rams",
       "straight_up": {
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "ats": {
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "pushes": 0
       },
       "favorite_ats": {
@@ -12451,7 +12773,7 @@
       },
       "underdog_ats": {
         "wins": 0,
-        "losses": 2,
+        "losses": 3,
         "pushes": 0
       },
       "home_ats": {
@@ -12461,17 +12783,17 @@
       },
       "away_ats": {
         "wins": 4,
-        "losses": 2,
+        "losses": 3,
         "pushes": 0
       },
       "totals": {
         "overs": 6,
-        "unders": 8,
+        "unders": 9,
         "pushes": 0
       },
-      "points_for": 326,
-      "points_against": 267,
-      "final_games": 14,
+      "points_for": 339,
+      "points_against": 287,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-SF-LAR",
@@ -13116,9 +13438,55 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-LAR-SEA",
+          "kickoff_et": "2026-12-25T20:15:00-05:00",
+          "status": "final",
+          "opening_favorite": "SEA",
+          "opening_spread": -1.5,
+          "opening_total": 47.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "SEA",
+          "grading_spread": -3.5,
+          "grading_total": 38.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 33,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.247Z",
+          "week": 16,
+          "opponent": "SEA",
+          "venue": "away",
+          "score_for": 13,
+          "score_against": 20,
+          "straight_up_result": "loss",
+          "market_role": "underdog",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -5.5,
+            "final_outcome": "LAR 13, SEA 20; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+            "opening_verified_at": "2026-12-27T11:02:24.247Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 23.3,
+      "average_points_for": 22.6,
       "average_points_against": 19.1
     },
     "MIA": {
@@ -13816,17 +14184,17 @@
       "name": "Minnesota Vikings",
       "straight_up": {
         "wins": 10,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "ats": {
         "wins": 7,
-        "losses": 7,
+        "losses": 8,
         "pushes": 0
       },
       "favorite_ats": {
         "wins": 4,
-        "losses": 4,
+        "losses": 5,
         "pushes": 0
       },
       "underdog_ats": {
@@ -13836,7 +14204,7 @@
       },
       "home_ats": {
         "wins": 3,
-        "losses": 4,
+        "losses": 5,
         "pushes": 0
       },
       "away_ats": {
@@ -13846,12 +14214,12 @@
       },
       "totals": {
         "overs": 4,
-        "unders": 9,
+        "unders": 10,
         "pushes": 1
       },
-      "points_for": 278,
-      "points_against": 228,
-      "final_games": 14,
+      "points_for": 288,
+      "points_against": 245,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-GB-MIN",
@@ -14496,9 +14864,55 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-WAS-MIN",
+          "kickoff_et": "2026-12-26T20:00:00-05:00",
+          "status": "final",
+          "opening_favorite": "MIN",
+          "opening_spread": -2.5,
+          "opening_total": 46.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "MIN",
+          "grading_spread": -7,
+          "grading_total": 42.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 27,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:30.571Z",
+          "week": 16,
+          "opponent": "WAS",
+          "venue": "home",
+          "score_for": 10,
+          "score_against": 17,
+          "straight_up_result": "loss",
+          "market_role": "favorite",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -15.5,
+            "final_outcome": "MIN 10, WAS 17; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+            "opening_verified_at": "2026-12-27T11:02:30.571Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 19.9,
+      "average_points_for": 19.2,
       "average_points_against": 16.3
     },
     "NE": {
@@ -17266,11 +17680,11 @@
       "name": "Philadelphia Eagles",
       "straight_up": {
         "wins": 4,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 10,
         "pushes": 0
       },
@@ -17280,12 +17694,12 @@
         "pushes": 0
       },
       "underdog_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 5,
         "pushes": 0
       },
       "home_ats": {
-        "wins": 2,
+        "wins": 3,
         "losses": 6,
         "pushes": 0
       },
@@ -17296,12 +17710,12 @@
       },
       "totals": {
         "overs": 7,
-        "unders": 7,
+        "unders": 8,
         "pushes": 0
       },
-      "points_for": 261,
-      "points_against": 366,
-      "final_games": 14,
+      "points_for": 274,
+      "points_against": 383,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-WAS-PHI",
@@ -17946,10 +18360,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-HOU-PHI",
+          "kickoff_et": "2026-12-24T20:15:00-05:00",
+          "status": "final",
+          "opening_favorite": "PHI",
+          "opening_spread": -2.5,
+          "opening_total": 41.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "HOU",
+          "grading_spread": -6.5,
+          "grading_total": 35.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 30,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.199Z",
+          "week": 16,
+          "opponent": "HOU",
+          "venue": "home",
+          "score_for": 13,
+          "score_against": 17,
+          "straight_up_result": "loss",
+          "market_role": "underdog",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": true,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -5.5,
+            "final_outcome": "PHI 13, HOU 17; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873140",
+            "opening_verified_at": "2026-12-27T11:02:24.199Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 18.6,
-      "average_points_against": 26.1
+      "average_points_for": 18.3,
+      "average_points_against": 25.5
     },
     "PIT": {
       "team": "PIT",
@@ -19335,17 +19795,17 @@
       "team": "SEA",
       "name": "Seattle Seahawks",
       "straight_up": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "ties": 0
       },
       "ats": {
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "pushes": 2
       },
       "favorite_ats": {
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "pushes": 2
       },
@@ -19355,7 +19815,7 @@
         "pushes": 0
       },
       "home_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 2,
         "pushes": 2
       },
@@ -19366,12 +19826,12 @@
       },
       "totals": {
         "overs": 6,
-        "unders": 8,
+        "unders": 9,
         "pushes": 0
       },
-      "points_for": 339,
-      "points_against": 232,
-      "final_games": 14,
+      "points_for": 359,
+      "points_against": 245,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-NE-SEA",
@@ -20016,10 +20476,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-LAR-SEA",
+          "kickoff_et": "2026-12-25T20:15:00-05:00",
+          "status": "final",
+          "opening_favorite": "SEA",
+          "opening_spread": -1.5,
+          "opening_total": 47.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "SEA",
+          "grading_spread": -3.5,
+          "grading_total": 38.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 33,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:24.247Z",
+          "week": 16,
+          "opponent": "LAR",
+          "venue": "home",
+          "score_for": 20,
+          "score_against": 13,
+          "straight_up_result": "win",
+          "market_role": "favorite",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -5.5,
+            "final_outcome": "SEA 20, LAR 13; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+            "opening_verified_at": "2026-12-27T11:02:24.247Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 24.2,
-      "average_points_against": 16.6
+      "average_points_for": 23.9,
+      "average_points_against": 16.3
     },
     "TB": {
       "team": "TB",
@@ -21405,12 +21911,12 @@
       "team": "WAS",
       "name": "Washington Commanders",
       "straight_up": {
-        "wins": 6,
+        "wins": 7,
         "losses": 7,
         "ties": 1
       },
       "ats": {
-        "wins": 8,
+        "wins": 9,
         "losses": 6,
         "pushes": 0
       },
@@ -21420,7 +21926,7 @@
         "pushes": 0
       },
       "underdog_ats": {
-        "wins": 6,
+        "wins": 7,
         "losses": 3,
         "pushes": 0
       },
@@ -21430,18 +21936,18 @@
         "pushes": 0
       },
       "away_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 2,
         "pushes": 0
       },
       "totals": {
         "overs": 8,
-        "unders": 6,
+        "unders": 7,
         "pushes": 0
       },
-      "points_for": 308,
-      "points_against": 328,
-      "final_games": 14,
+      "points_for": 325,
+      "points_against": 338,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-WAS-PHI",
@@ -22086,10 +22592,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-WAS-MIN",
+          "kickoff_et": "2026-12-26T20:00:00-05:00",
+          "status": "final",
+          "opening_favorite": "MIN",
+          "opening_spread": -2.5,
+          "opening_total": 46.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "MIN",
+          "grading_spread": -7,
+          "grading_total": 42.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-24T17:02:18.901731+00:00",
+          "combined_points": 27,
+          "total_result": "under",
+          "verified_at": "2026-12-27T11:02:30.571Z",
+          "week": 16,
+          "opponent": "MIN",
+          "venue": "away",
+          "score_for": 17,
+          "score_against": 10,
+          "straight_up_result": "win",
+          "market_role": "underdog",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -15.5,
+            "final_outcome": "WAS 17, MIN 10; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+            "opening_verified_at": "2026-12-27T11:02:30.571Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 22,
-      "average_points_against": 23.4
+      "average_points_for": 21.7,
+      "average_points_against": 22.5
     }
   }
 }

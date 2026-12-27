@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-27",
+  "captured_at": "2026-12-27T11:05:18.254Z",
+  "market_as_of": "2026-12-27T11:01:54.482677722Z",
+  "market_timestamp_type": "retrieval_not_native_quote",
+  "market_provider": "DraftKings via ESPN",
+  "market_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+  "model_version": "wto-points-recovered-baseline-v1",
+  "through_week": 15,
+  "training_final_count": 224,
+  "projection_source": "Original December 23 Week 16 baseline for seven games; approved unchanged scoring model run on December 27 for the two games missing from that baseline.",
+  "provenance": {
+    "ledger_commit": "a2b3bb5af92fc884cf9523c4864540ae37886669",
+    "ledger_blob": "f573fb9628cf685d1e1b9bf7131fe63e03409255",
+    "generator_commit": "6fa866bd64df3c97e2058c41c73f4f440e7dc289",
+    "generator_blob": "e6d1e938e3f16c0cf9f4555db799a7be60996710",
+    "probability_blob": "810afc2c540d0eca7a6d18da955ed5c6fd3a5103",
+    "points_model_blob": "426eb12c12b36806e56deccddb124ddba3e947fb",
+    "schedule": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+    "training_final_count": 224
+  },
+  "limitations": [
+    "Conditional scoring baselines without injury or weather point adjustments.",
+    "Two first-time Sunday forecasts have their own generation time; no winner pick for a rounded tie.",
+    "ATS and total comparisons are directional, not calibrated betting probabilities."
+  ],
+  "games": [
+    {
+      "game_id": "2026-W16-ARI-NO",
+      "away": "ARI",
+      "home": "NO",
+      "kickoff": "2026-12-27T13:00:00-05:00",
+      "projection": {
+        "away_score": 22,
+        "home_score": 29,
+        "projected_total": 51,
+        "projected_margin": 7,
+        "winner": "NO",
+        "winner_side": "HOME",
+        "raw_lean": "NO",
+        "raw_scores": {
+          "away": 22.30018601190476,
+          "home": 29.11923363095238
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-ARI-NO-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "market": {
+        "favorite": "NO",
+        "spread": -7.0,
+        "total": 44.5,
+        "away_spread_price": -105,
+        "home_spread_price": -114,
+        "over_price": -113,
+        "under_price": -106,
+        "away_moneyline": 278,
+        "home_moneyline": -346
+      },
+      "direction": {
+        "spread": "PUSH",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W16-CAR-PIT",
+      "away": "CAR",
+      "home": "PIT",
+      "kickoff": "2026-12-27T13:00:00-05:00",
+      "projection": {
+        "away_score": 24,
+        "home_score": 24,
+        "projected_total": 48,
+        "projected_margin": 0,
+        "winner": null,
+        "winner_side": null,
+        "raw_lean": "PIT",
+        "raw_scores": {
+          "away": 23.633519345238092,
+          "home": 24.34066220238095
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-27T11:05:18.254Z",
+        "original_revision_id": "2026-W16-CAR-PIT-sunday-baseline-2026-12-27T11:05:18.254Z",
+        "status": "first_supported_sunday_forecast"
+      },
+      "market": {
+        "favorite": "CAR",
+        "spread": -2.5,
+        "total": 42.5,
+        "away_spread_price": -118,
+        "home_spread_price": -101,
+        "over_price": -119,
+        "under_price": -101,
+        "away_moneyline": -150,
+        "home_moneyline": 127
+      },
+      "direction": {
+        "spread": "PIT +2.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W16-CLE-BAL",
+      "away": "CLE",
+      "home": "BAL",
+      "kickoff": "2026-12-27T13:00:00-05:00",
+      "projection": {
+        "away_score": 21,
+        "home_score": 20,
+        "projected_total": 41,
+        "projected_margin": 1,
+        "winner": "CLE",
+        "winner_side": "AWAY",
+        "raw_lean": "CLE",
+        "raw_scores": {
+          "away": 21.21209077380952,
+          "home": 19.993043154761903
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-CLE-BAL-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "market": {
+        "favorite": "BAL",
+        "spread": -3.0,
+        "total": 41.5,
+        "away_spread_price": -110,
+        "home_spread_price": -110,
+        "over_price": -111,
+        "under_price": -108,
+        "away_moneyline": 131,
+        "home_moneyline": -155
+      },
+      "direction": {
+        "spread": "CLE +3",
+        "total": "UNDER"
+      }
+    },
+    {
+      "game_id": "2026-W16-LAC-MIA",
+      "away": "LAC",
+      "home": "MIA",
+      "kickoff": "2026-12-27T13:00:00-05:00",
+      "projection": {
+        "away_score": 20,
+        "home_score": 20,
+        "projected_total": 40,
+        "projected_margin": 0,
+        "winner": null,
+        "winner_side": null,
+        "raw_lean": "LAC",
+        "raw_scores": {
+          "away": 20.148400297619045,
+          "home": 19.53411458333333
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-27T11:05:18.254Z",
+        "original_revision_id": "2026-W16-LAC-MIA-sunday-baseline-2026-12-27T11:05:18.254Z",
+        "status": "first_supported_sunday_forecast"
+      },
+      "market": {
+        "favorite": "LAC",
+        "spread": -4.5,
+        "total": 42.5,
+        "away_spread_price": -105,
+        "home_spread_price": -114,
+        "over_price": -105,
+        "under_price": -114,
+        "away_moneyline": -210,
+        "home_moneyline": 175
+      },
+      "direction": {
+        "spread": "MIA +4.5",
+        "total": "UNDER"
+      }
+    },
+    {
+      "game_id": "2026-W16-NE-NYJ",
+      "away": "NE",
+      "home": "NYJ",
+      "kickoff": "2026-12-27T13:00:00-05:00",
+      "projection": {
+        "away_score": 23,
+        "home_score": 20,
+        "projected_total": 43,
+        "projected_margin": 3,
+        "winner": "NE",
+        "winner_side": "AWAY",
+        "raw_lean": "NE",
+        "raw_scores": {
+          "away": 23.17161458333333,
+          "home": 20.49125744047619
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-NE-NYJ-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "market": {
+        "favorite": "NYJ",
+        "spread": -2.5,
+        "total": 40.5,
+        "away_spread_price": -106,
+        "home_spread_price": -113,
+        "over_price": -114,
+        "under_price": -105,
+        "away_moneyline": 118,
+        "home_moneyline": -139
+      },
+      "direction": {
+        "spread": "NE +2.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W16-TB-ATL",
+      "away": "TB",
+      "home": "ATL",
+      "kickoff": "2026-12-27T13:00:00-05:00",
+      "projection": {
+        "away_score": 23,
+        "home_score": 20,
+        "projected_total": 43,
+        "projected_margin": 3,
+        "winner": "TB",
+        "winner_side": "AWAY",
+        "raw_lean": "TB",
+        "raw_scores": {
+          "away": 23.071614583333332,
+          "home": 20.02578125
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-TB-ATL-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "market": {
+        "favorite": "TB",
+        "spread": -3.5,
+        "total": 40.5,
+        "away_spread_price": -104,
+        "home_spread_price": -115,
+        "over_price": -117,
+        "under_price": -102,
+        "away_moneyline": -181,
+        "home_moneyline": 152
+      },
+      "direction": {
+        "spread": "ATL +3.5",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W16-TEN-LV",
+      "away": "TEN",
+      "home": "LV",
+      "kickoff": "2026-12-27T16:05:00-05:00",
+      "projection": {
+        "away_score": 26,
+        "home_score": 30,
+        "projected_total": 56,
+        "projected_margin": 4,
+        "winner": "LV",
+        "winner_side": "HOME",
+        "raw_lean": "LV",
+        "raw_scores": {
+          "away": 26.060900297619046,
+          "home": 29.641257440476192
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-TEN-LV-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "market": {
+        "favorite": "LV",
+        "spread": -3.0,
+        "total": 51.5,
+        "away_spread_price": -112,
+        "home_spread_price": -107,
+        "over_price": -118,
+        "under_price": -102,
+        "away_moneyline": 133,
+        "home_moneyline": -157
+      },
+      "direction": {
+        "spread": "LV -3",
+        "total": "OVER"
+      }
+    },
+    {
+      "game_id": "2026-W16-SF-KC",
+      "away": "SF",
+      "home": "KC",
+      "kickoff": "2026-12-27T16:25:00-05:00",
+      "projection": {
+        "away_score": 24,
+        "home_score": 22,
+        "projected_total": 46,
+        "projected_margin": 2,
+        "winner": "SF",
+        "winner_side": "AWAY",
+        "raw_lean": "SF",
+        "raw_scores": {
+          "away": 23.995424107142856,
+          "home": 22.20435267857143
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-SF-KC-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "market": {
+        "favorite": "SF",
+        "spread": -3.0,
+        "total": 46.5,
+        "away_spread_price": -102,
+        "home_spread_price": -118,
+        "over_price": -119,
+        "under_price": -101,
+        "away_moneyline": -156,
+        "home_moneyline": 132
+      },
+      "direction": {
+        "spread": "KC +3",
+        "total": "UNDER"
+      }
+    },
+    {
+      "game_id": "2026-W16-JAX-DAL",
+      "away": "JAX",
+      "home": "DAL",
+      "kickoff": "2026-12-27T20:20:00-05:00",
+      "projection": {
+        "away_score": 32,
+        "home_score": 24,
+        "projected_total": 56,
+        "projected_margin": 8,
+        "winner": "JAX",
+        "winner_side": "AWAY",
+        "raw_lean": "JAX",
+        "raw_scores": {
+          "away": 32.216257440476184,
+          "home": 23.656733630952377
+        },
+        "win_probability": null,
+        "estimate_label": "Conditional best-available baseline",
+        "original_generated_at": "2026-12-23T19:47:27.974Z",
+        "original_revision_id": "2026-W16-JAX-DAL-baseline-recovery-2026-12-23T19:47:27.974Z",
+        "status": "original_verified_reproduction"
+      },
+      "market": {
+        "favorite": "JAX",
+        "spread": -3.5,
+        "total": 54.5,
+        "away_spread_price": -101,
+        "home_spread_price": -118,
+        "over_price": -111,
+        "under_price": -108,
+        "away_moneyline": -182,
+        "home_moneyline": 153
+      },
+      "direction": {
+        "spread": "JAX -3.5",
+        "total": "OVER"
+      }
+    }
+  ]
+}
