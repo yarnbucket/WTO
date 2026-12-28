@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v170-projection-accuracy-setting';
+const CACHE = 'wto-shell-v171-new-year-stadium';
 
 const SHELL = [
   './',
@@ -15,6 +15,10 @@ const SHELL = [
   './wto-icon-maskable-512.png',
   './wto-welcome-trophy-room.png',
   './wto-winter-stadium.jpg',
+  './wto-new-year-stadium.jpg',
+  './wto-goodyear-blimp.webp',
+  './wto-new-year.css',
+  './wto-new-year.js',
   './wto-team-betting-2026.json',
   './wto-game-insights-2026.json',
   './wto-game-time-research-2026.json',

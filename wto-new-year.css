@@ -1,0 +1,96 @@
+/* One responsive stage for the original 3:2 photograph and its sky. */
+.ny-scene{display:none}
+body[data-theme="newyear"]{
+  --theme-rgb:9,15,26; --field:#080f1b; --turf:#101b2b; --field-line:#57492e;
+  --gold:#ffcf64; --chalk:#f6f8ff; --grey:#c0c9d8;
+  background:radial-gradient(ellipse at top,#19243a,#060910 65%) fixed;
+}
+body[data-theme="newyear"] .summary-screen{background-image:none}
+body[data-theme="newyear"] .summary-head{
+  padding:0; margin:0 -14px; aspect-ratio:4/3; isolation:isolate;
+}
+body[data-theme="newyear"] .summary-head :is(.wto-flyover,.wto-letter-impacts),
+body[data-theme="newyear"] .summary-head::before,
+body[data-theme="newyear"] .summary-head::after{display:none}
+body[data-theme="newyear"] .ny-scene{
+  display:block; position:absolute; inset:0; overflow:hidden; pointer-events:none;
+  background:
+    linear-gradient(#030819 10%,#080d21c9 26%,#10163366 44%,#0508170d 67%,#080f1b33 84%,var(--field) 100%),
+    url('./wto-new-year-stadium.jpg') center bottom / 100% auto no-repeat;
+}
+.ny-sky{display:block;width:100%;height:100%}
+.ny-flight{
+  position:absolute; left:0; top:42.5%; width:32%; aspect-ratio:540/160;
+  background:url('./wto-goodyear-blimp.webp') center / contain no-repeat;
+  filter:drop-shadow(0 3px 3px #020614af);
+  transform:translateX(102%);
+}
+@keyframes wtoBlimpDrift{
+  0%{transform:translate3d(-110%,4%,0) rotate(-2deg)}
+  21%{transform:translate3d(2%,-4%,0) rotate(-1deg)}
+  41%{transform:translate3d(109%,3%,0) rotate(-2deg)}
+  62%{transform:translate3d(221%,-6%,0) rotate(-1deg)}
+  81%,100%{transform:translate3d(322%,4%,0) rotate(-2deg)}
+}
+@media(prefers-reduced-motion:no-preference){
+  body[data-theme="newyear"] .ny-flight{animation:wtoBlimpDrift 20s -4.4s linear infinite}
+  .ny-scene.ny-paused .ny-flight{animation-play-state:paused}
+}
+.ny-greeting{
+  position:absolute; inset:4.3% 0 auto; display:flex; align-items:center; justify-content:center;
+  gap:3%; color:#ffe09b; font:700 min(2.65vw,12.72px)/1.2 'Inter',sans-serif;
+  letter-spacing:.28em; text-indent:.28em; text-transform:uppercase; text-shadow:0 1px 5px #000;
+}
+.ny-greeting::before,.ny-greeting::after{
+  content:""; width:13%; height:1px; background:linear-gradient(90deg,transparent,#eab34d);
+}
+.ny-greeting::after{transform:scaleX(-1)}
+body[data-theme="newyear"] .summary-head h1{
+  top:10.5%; font:900 min(6.05vw,29.04px)/1 'Arial Black','Inter',sans-serif;
+  letter-spacing:.035em; text-shadow:none; -webkit-text-stroke:0;
+  filter:drop-shadow(0 2px 0 #101325) drop-shadow(0 4px 7px #02040e);
+}
+body[data-theme="newyear"] .summary-head .wto-title-row:last-child{
+  font-size:2.37em; line-height:.99; letter-spacing:.005em;
+}
+body[data-theme="newyear"] .summary-head .wto-title-row .wto-title-letter{
+  animation:none; color:#f5f7ff;
+  background:linear-gradient(174deg,#fff 16%,#c7d7ed 50%,#f9fcff 67%,#9daec9 90%);
+  background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+}
+body[data-theme="newyear"] .summary-head .wto-title-row:last-child .wto-title-letter{
+  background-image:linear-gradient(174deg,#fff7bc 6%,#ffcf61 43%,#fff2aa 48%,#dfa032 58%,#ffd268 85%);
+  filter:drop-shadow(0 2px 0 #7b450a);
+}
+body[data-theme="newyear"] #summaryScreen :is(.summary-weekbox,.summary-panel){
+  background:linear-gradient(145deg,#152133,#0b1220 80%);
+  border-color:#374355;
+}
+body[data-theme="newyear"] #summaryScreen .summary-weekbox{
+  border-top:2px solid var(--gold);
+  background:linear-gradient(145deg,#18243a,#0d1423);
+}
+body[data-theme="newyear"] :is(.summary-weekbox select,.summary-scope-wrap,.summary-info-btn,.theme-choice){
+  background-color:#080f1b; border-color:#56627a;
+}
+body[data-theme="newyear"] .summary-nav button:not(.active){background:#0a111f;border-color:#536079}
+body[data-theme="newyear"] .summary-nav button.active{color:#080f1b}
+body[data-theme="newyear"] .summary-panel h2{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:.04em}
+body[data-theme="newyear"] .summary-weekbox label{font-family:'Inter',sans-serif;font-weight:750}
+body[data-theme="newyear"] .theme-choice.active{border-color:var(--gold)}
+body[data-theme="newyear"] .summary-title-help label{font-size:clamp(11px,3.3vw,15px)}
+body[data-theme="newyear"] .summary-picker{grid-template-columns:minmax(0,1fr) minmax(98px,29%)}
+body[data-theme="newyear"] .summary-nav button{font:700 clamp(10px,2.65vw,12px)/1.25 'Inter',sans-serif;letter-spacing:0;gap:3px}
+body[data-theme="newyear"] .summary-nav .nav-hypocycloid{width:14px;flex-basis:14px}
+body[data-theme="newyear"] .summary-weekbox select.summary-scope{background-color:#080f1b!important}
+body[data-theme="newyear"] #summaryWeek{padding-inline:7px;font-size:13px}
+body[data-theme="newyear"] .summary-scope-wrap{border-color:#56627a}
+body[data-theme="newyear"] .summary-kpi{background:#0e192b;border-color:#374355}
+@media(max-width:370px){
+  body[data-theme="newyear"] .summary-weekbox{padding:10px}
+  body[data-theme="newyear"] .summary-nav{gap:4px;grid-template-columns:1fr 1fr 1.27fr .88fr}
+  body[data-theme="newyear"] .summary-nav button{padding-inline:1px;font-size:9.5px;gap:2px}
+  body[data-theme="newyear"] .summary-nav .nav-hypocycloid{width:10px;flex-basis:10px}
+}
+#wtoUpdateNotice[data-theme="newyear"]{background:#0a1222;border-color:#efbc56}
+#wtoUpdateNotice[data-theme="newyear"] button{background:#ffcf64;color:#08101e}
