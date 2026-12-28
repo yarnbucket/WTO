@@ -1,4 +1,4 @@
-const CACHE = 'wto-shell-v171-new-year-stadium';
+const CACHE = 'wto-shell-v172-player-leaders';
 
 const SHELL = [
   './',

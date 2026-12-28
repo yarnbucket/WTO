@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "season": 2026,
-  "updated_at": "2026-12-19T15:51:53.167Z",
+  "updated_at": "2026-12-28T20:19:30.989Z",
   "description": "Immutable cumulative player-leader snapshots, isolated from odds, results, and team-ranking data.",
   "snapshots": [
     {
@@ -1889,6 +1889,242 @@
             "player": "Jaxon Smith-Njigba",
             "team": "SEA",
             "yards": 1548
+          }
+        ]
+      }
+    },
+    {
+      "through_week": 15,
+      "verified_at": "2026-12-28T20:19:30.989Z",
+      "sources": {
+        "passing": "https://static.clubs.nfl.com/image/upload/chargers/ejp6zeqntatropcpjdfh",
+        "rushing": "https://static.clubs.nfl.com/image/upload/chargers/ejp6zeqntatropcpjdfh",
+        "receiving": "https://static.clubs.nfl.com/image/upload/chargers/ejp6zeqntatropcpjdfh",
+        "weekly_player_stats": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+        "weekly_team_stats": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+        "schedule": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+        "players": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+        "player_splits": "https://www.nfl.com/players/kirk-cousins/stats/splits/2026/"
+      },
+      "scopes": {
+        "CONFERENCE_AFC": [
+          {
+            "category": "passing_yards",
+            "player": "Joe Burrow",
+            "team": "CIN",
+            "yards": 4016
+          },
+          {
+            "category": "rushing_yards",
+            "player": "James Cook",
+            "team": "BUF",
+            "yards": 1441
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Ja'Marr Chase",
+            "team": "CIN",
+            "yards": 1297
+          }
+        ],
+        "CONFERENCE_NFC": [
+          {
+            "category": "passing_yards",
+            "player": "Jordan Love",
+            "team": "GB",
+            "yards": 3877
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Jahmyr Gibbs",
+            "team": "DET",
+            "yards": 1470
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Jaxon Smith-Njigba",
+            "team": "SEA",
+            "yards": 1613
+          }
+        ],
+        "DIVISION_AFC_EAST": [
+          {
+            "category": "passing_yards",
+            "player": "Josh Allen",
+            "team": "BUF",
+            "yards": 3377
+          },
+          {
+            "category": "rushing_yards",
+            "player": "James Cook",
+            "team": "BUF",
+            "yards": 1441
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Garrett Wilson",
+            "team": "NYJ",
+            "yards": 889
+          }
+        ],
+        "DIVISION_AFC_NORTH": [
+          {
+            "category": "passing_yards",
+            "player": "Joe Burrow",
+            "team": "CIN",
+            "yards": 4016
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Derrick Henry",
+            "team": "BAL",
+            "yards": 942
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Ja'Marr Chase",
+            "team": "CIN",
+            "yards": 1297
+          }
+        ],
+        "DIVISION_AFC_SOUTH": [
+          {
+            "category": "passing_yards",
+            "player": "C.J. Stroud",
+            "team": "HOU",
+            "yards": 3729
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Tony Pollard",
+            "team": "TEN",
+            "yards": 1123
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Carnell Tate",
+            "team": "TEN",
+            "yards": 932
+          }
+        ],
+        "DIVISION_AFC_WEST": [
+          {
+            "category": "passing_yards",
+            "player": "Patrick Mahomes",
+            "team": "KC",
+            "yards": 3550
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Kenneth Walker III",
+            "team": "KC",
+            "yards": 1104
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Brock Bowers",
+            "team": "LV",
+            "yards": 841
+          }
+        ],
+        "DIVISION_NFC_EAST": [
+          {
+            "category": "passing_yards",
+            "player": "Dak Prescott",
+            "team": "DAL",
+            "yards": 3714
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Javonte Williams",
+            "team": "DAL",
+            "yards": 957
+          },
+          {
+            "category": "receiving_yards",
+            "player": "CeeDee Lamb",
+            "team": "DAL",
+            "yards": 1362
+          }
+        ],
+        "DIVISION_NFC_NORTH": [
+          {
+            "category": "passing_yards",
+            "player": "Jordan Love",
+            "team": "GB",
+            "yards": 3877
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Jahmyr Gibbs",
+            "team": "DET",
+            "yards": 1470
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Christian Watson",
+            "team": "GB",
+            "yards": 1188
+          }
+        ],
+        "DIVISION_NFC_SOUTH": [
+          {
+            "category": "passing_yards",
+            "player": "Bryce Young",
+            "team": "CAR",
+            "yards": 3862
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Chuba Hubbard",
+            "team": "CAR",
+            "yards": 1354
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Chris Olave",
+            "team": "NO",
+            "yards": 1254
+          }
+        ],
+        "DIVISION_NFC_WEST": [
+          {
+            "category": "passing_yards",
+            "player": "Brock Purdy",
+            "team": "SF",
+            "yards": 3476
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Blake Corum",
+            "team": "LAR",
+            "yards": 1080
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Jaxon Smith-Njigba",
+            "team": "SEA",
+            "yards": 1613
+          }
+        ],
+        "LEAGUE": [
+          {
+            "category": "passing_yards",
+            "player": "Joe Burrow",
+            "team": "CIN",
+            "yards": 4016
+          },
+          {
+            "category": "rushing_yards",
+            "player": "Jahmyr Gibbs",
+            "team": "DET",
+            "yards": 1470
+          },
+          {
+            "category": "receiving_yards",
+            "player": "Jaxon Smith-Njigba",
+            "team": "SEA",
+            "yards": 1613
           }
         ]
       }
@@ -11746,6 +11982,698 @@
           ]
         }
       }
+    },
+    {
+      "snapshot_id": "2026-conference-through-week-15-reconciled-20261228",
+      "season": 2026,
+      "through_week": 15,
+      "verified_at": "2026-12-28T20:19:30.989Z",
+      "scope": "conference",
+      "methodology": "Rank QB passing yards, RB rushing yards, and WR/TE receiving yards across completed regular-season games. League totals combine teams; conference totals use the team for each game.",
+      "ranking_metrics": {
+        "QB": "gross passing yards",
+        "RB": "rushing yards",
+        "TE": "receiving yards",
+        "WR": "receiving yards"
+      },
+      "coverage": {
+        "scheduled_games": 224,
+        "final_games": 224,
+        "complete": true,
+        "missing_game_ids": [],
+        "verification_basis": "Reconciled 224 regular-season scores and 448 team totals with individual game records. Verified NFL player IDs and team splits, including Cousins (LV and MIN). Checked all 60 Week 15 league and conference entries against the official NFL/Elias tables."
+      },
+      "source_provider": "nflverse weekly player and team stats, schedule and roster IDs; NFL/Elias Week 15",
+      "source_urls": [
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+        "https://static.clubs.nfl.com/image/upload/chargers/ejp6zeqntatropcpjdfh",
+        "https://www.nfl.com/players/kirk-cousins/stats/splits/2026/"
+      ],
+      "scopes": {
+        "CONFERENCE_AFC": {
+          "QB": [
+            {
+              "player": "Joe Burrow",
+              "team": "CIN",
+              "position": "QB",
+              "teams": [
+                "CIN"
+              ],
+              "stats": {
+                "passingYards": 4016,
+                "passingTouchdowns": 32,
+                "interceptions": 8,
+                "completions": 359,
+                "passingAttempts": 513,
+                "completion_pct": 70
+              },
+              "rank": 1,
+              "player_id": "3915511"
+            },
+            {
+              "player": "C.J. Stroud",
+              "team": "HOU",
+              "position": "QB",
+              "teams": [
+                "HOU"
+              ],
+              "stats": {
+                "passingYards": 3729,
+                "passingTouchdowns": 27,
+                "interceptions": 8,
+                "completions": 332,
+                "passingAttempts": 523,
+                "completion_pct": 63.5
+              },
+              "rank": 2,
+              "player_id": "4432577"
+            },
+            {
+              "player": "Patrick Mahomes",
+              "team": "KC",
+              "position": "QB",
+              "teams": [
+                "KC"
+              ],
+              "stats": {
+                "passingYards": 3550,
+                "passingTouchdowns": 24,
+                "interceptions": 8,
+                "completions": 302,
+                "passingAttempts": 470,
+                "completion_pct": 64.3
+              },
+              "rank": 3,
+              "player_id": "3139477"
+            },
+            {
+              "player": "Josh Allen",
+              "team": "BUF",
+              "position": "QB",
+              "teams": [
+                "BUF"
+              ],
+              "stats": {
+                "passingYards": 3377,
+                "passingTouchdowns": 24,
+                "interceptions": 14,
+                "completions": 267,
+                "passingAttempts": 416,
+                "completion_pct": 64.2
+              },
+              "rank": 4,
+              "player_id": "3918298"
+            },
+            {
+              "player": "Trevor Lawrence",
+              "team": "JAX",
+              "position": "QB",
+              "teams": [
+                "JAX"
+              ],
+              "stats": {
+                "passingYards": 3167,
+                "passingTouchdowns": 23,
+                "interceptions": 11,
+                "completions": 256,
+                "passingAttempts": 403,
+                "completion_pct": 63.5
+              },
+              "rank": 5,
+              "player_id": "4360310"
+            }
+          ],
+          "RB": [
+            {
+              "player": "James Cook",
+              "team": "BUF",
+              "position": "RB",
+              "teams": [
+                "BUF"
+              ],
+              "stats": {
+                "rushingYards": 1441,
+                "rushingAttempts": 290,
+                "rushingTouchdowns": 13,
+                "yards_per_carry": 5
+              },
+              "rank": 1,
+              "player_id": "4379399"
+            },
+            {
+              "player": "Tony Pollard",
+              "team": "TEN",
+              "position": "RB",
+              "teams": [
+                "TEN"
+              ],
+              "stats": {
+                "rushingYards": 1123,
+                "rushingAttempts": 263,
+                "rushingTouchdowns": 7,
+                "yards_per_carry": 4.3
+              },
+              "rank": 2,
+              "player_id": "3916148"
+            },
+            {
+              "player": "Kenneth Walker III",
+              "team": "KC",
+              "position": "RB",
+              "teams": [
+                "KC"
+              ],
+              "stats": {
+                "rushingYards": 1104,
+                "rushingAttempts": 223,
+                "rushingTouchdowns": 10,
+                "yards_per_carry": 5
+              },
+              "rank": 3,
+              "player_id": "4567048"
+            },
+            {
+              "player": "Jonathan Taylor",
+              "team": "IND",
+              "position": "RB",
+              "teams": [
+                "IND"
+              ],
+              "stats": {
+                "rushingYards": 1016,
+                "rushingAttempts": 251,
+                "rushingTouchdowns": 10,
+                "yards_per_carry": 4
+              },
+              "rank": 4,
+              "player_id": "4242335"
+            },
+            {
+              "player": "Derrick Henry",
+              "team": "BAL",
+              "position": "RB",
+              "teams": [
+                "BAL"
+              ],
+              "stats": {
+                "rushingYards": 942,
+                "rushingAttempts": 243,
+                "rushingTouchdowns": 13,
+                "yards_per_carry": 3.9
+              },
+              "rank": 5,
+              "player_id": "3043078"
+            }
+          ],
+          "WR": [
+            {
+              "player": "Ja'Marr Chase",
+              "team": "CIN",
+              "position": "WR",
+              "teams": [
+                "CIN"
+              ],
+              "stats": {
+                "receivingYards": 1297,
+                "receptions": 98,
+                "receivingTouchdowns": 8
+              },
+              "rank": 1,
+              "player_id": "4362628"
+            },
+            {
+              "player": "Zay Flowers",
+              "team": "BAL",
+              "position": "WR",
+              "teams": [
+                "BAL"
+              ],
+              "stats": {
+                "receivingYards": 1043,
+                "receptions": 72,
+                "receivingTouchdowns": 5
+              },
+              "rank": 2,
+              "player_id": "4429615"
+            },
+            {
+              "player": "Tee Higgins",
+              "team": "CIN",
+              "position": "WR",
+              "teams": [
+                "CIN"
+              ],
+              "stats": {
+                "receivingYards": 1009,
+                "receptions": 64,
+                "receivingTouchdowns": 8
+              },
+              "rank": 3,
+              "player_id": "4239993"
+            },
+            {
+              "player": "Carnell Tate",
+              "team": "TEN",
+              "position": "WR",
+              "teams": [
+                "TEN"
+              ],
+              "stats": {
+                "receivingYards": 932,
+                "receptions": 59,
+                "receivingTouchdowns": 4
+              },
+              "rank": 4,
+              "player_id": "4871023"
+            },
+            {
+              "player": "Garrett Wilson",
+              "team": "NYJ",
+              "position": "WR",
+              "teams": [
+                "NYJ"
+              ],
+              "stats": {
+                "receivingYards": 889,
+                "receptions": 66,
+                "receivingTouchdowns": 4
+              },
+              "rank": 5,
+              "player_id": "4569618"
+            }
+          ],
+          "TE": [
+            {
+              "player": "Brock Bowers",
+              "team": "LV",
+              "position": "TE",
+              "teams": [
+                "LV"
+              ],
+              "stats": {
+                "receivingYards": 841,
+                "receptions": 62,
+                "receivingTouchdowns": 6
+              },
+              "rank": 1,
+              "player_id": "4432665"
+            },
+            {
+              "player": "Travis Kelce",
+              "team": "KC",
+              "position": "TE",
+              "teams": [
+                "KC"
+              ],
+              "stats": {
+                "receivingYards": 833,
+                "receptions": 60,
+                "receivingTouchdowns": 5
+              },
+              "rank": 2,
+              "player_id": "15847"
+            },
+            {
+              "player": "Harold Fannin Jr.",
+              "team": "CLE",
+              "position": "TE",
+              "teams": [
+                "CLE"
+              ],
+              "stats": {
+                "receivingYards": 816,
+                "receptions": 68,
+                "receivingTouchdowns": 5
+              },
+              "rank": 3,
+              "player_id": "5083076"
+            },
+            {
+              "player": "Dalton Kincaid",
+              "team": "BUF",
+              "position": "TE",
+              "teams": [
+                "BUF"
+              ],
+              "stats": {
+                "receivingYards": 585,
+                "receptions": 43,
+                "receivingTouchdowns": 3
+              },
+              "rank": 4,
+              "player_id": "4385690"
+            },
+            {
+              "player": "Hunter Henry",
+              "team": "NE",
+              "position": "TE",
+              "teams": [
+                "NE"
+              ],
+              "stats": {
+                "receivingYards": 537,
+                "receptions": 49,
+                "receivingTouchdowns": 4
+              },
+              "rank": 5,
+              "player_id": "3046439"
+            }
+          ]
+        },
+        "CONFERENCE_NFC": {
+          "QB": [
+            {
+              "player": "Jordan Love",
+              "team": "GB",
+              "position": "QB",
+              "teams": [
+                "GB"
+              ],
+              "stats": {
+                "passingYards": 3877,
+                "passingTouchdowns": 29,
+                "interceptions": 10,
+                "completions": 314,
+                "passingAttempts": 494,
+                "completion_pct": 63.6
+              },
+              "rank": 1,
+              "player_id": "4036378"
+            },
+            {
+              "player": "Bryce Young",
+              "team": "CAR",
+              "position": "QB",
+              "teams": [
+                "CAR"
+              ],
+              "stats": {
+                "passingYards": 3862,
+                "passingTouchdowns": 30,
+                "interceptions": 7,
+                "completions": 316,
+                "passingAttempts": 496,
+                "completion_pct": 63.7
+              },
+              "rank": 2,
+              "player_id": "4685720"
+            },
+            {
+              "player": "Jared Goff",
+              "team": "DET",
+              "position": "QB",
+              "teams": [
+                "DET"
+              ],
+              "stats": {
+                "passingYards": 3740,
+                "passingTouchdowns": 24,
+                "interceptions": 5,
+                "completions": 312,
+                "passingAttempts": 456,
+                "completion_pct": 68.4
+              },
+              "rank": 3,
+              "player_id": "3046779"
+            },
+            {
+              "player": "Dak Prescott",
+              "team": "DAL",
+              "position": "QB",
+              "teams": [
+                "DAL"
+              ],
+              "stats": {
+                "passingYards": 3714,
+                "passingTouchdowns": 28,
+                "interceptions": 9,
+                "completions": 326,
+                "passingAttempts": 497,
+                "completion_pct": 65.6
+              },
+              "rank": 4,
+              "player_id": "2577417"
+            },
+            {
+              "player": "Brock Purdy",
+              "team": "SF",
+              "position": "QB",
+              "teams": [
+                "SF"
+              ],
+              "stats": {
+                "passingYards": 3476,
+                "passingTouchdowns": 32,
+                "interceptions": 6,
+                "completions": 275,
+                "passingAttempts": 385,
+                "completion_pct": 71.4
+              },
+              "rank": 5,
+              "player_id": "4361741"
+            }
+          ],
+          "RB": [
+            {
+              "player": "Jahmyr Gibbs",
+              "team": "DET",
+              "position": "RB",
+              "teams": [
+                "DET"
+              ],
+              "stats": {
+                "rushingYards": 1470,
+                "rushingAttempts": 286,
+                "rushingTouchdowns": 19,
+                "yards_per_carry": 5.1
+              },
+              "rank": 1,
+              "player_id": "4429795"
+            },
+            {
+              "player": "Chuba Hubbard",
+              "team": "CAR",
+              "position": "RB",
+              "teams": [
+                "CAR"
+              ],
+              "stats": {
+                "rushingYards": 1354,
+                "rushingAttempts": 274,
+                "rushingTouchdowns": 17,
+                "yards_per_carry": 4.9
+              },
+              "rank": 2,
+              "player_id": "4241416"
+            },
+            {
+              "player": "Bijan Robinson",
+              "team": "ATL",
+              "position": "RB",
+              "teams": [
+                "ATL"
+              ],
+              "stats": {
+                "rushingYards": 1219,
+                "rushingAttempts": 258,
+                "rushingTouchdowns": 7,
+                "yards_per_carry": 4.7
+              },
+              "rank": 3,
+              "player_id": "4430807"
+            },
+            {
+              "player": "Bucky Irving",
+              "team": "TB",
+              "position": "RB",
+              "teams": [
+                "TB"
+              ],
+              "stats": {
+                "rushingYards": 1170,
+                "rushingAttempts": 247,
+                "rushingTouchdowns": 10,
+                "yards_per_carry": 4.7
+              },
+              "rank": 4,
+              "player_id": "4596448"
+            },
+            {
+              "player": "Blake Corum",
+              "team": "LAR",
+              "position": "RB",
+              "teams": [
+                "LAR"
+              ],
+              "stats": {
+                "rushingYards": 1080,
+                "rushingAttempts": 192,
+                "rushingTouchdowns": 7,
+                "yards_per_carry": 5.6
+              },
+              "rank": 5,
+              "player_id": "4429096"
+            }
+          ],
+          "WR": [
+            {
+              "player": "Jaxon Smith-Njigba",
+              "team": "SEA",
+              "position": "WR",
+              "teams": [
+                "SEA"
+              ],
+              "stats": {
+                "receivingYards": 1613,
+                "receptions": 100,
+                "receivingTouchdowns": 15
+              },
+              "rank": 1,
+              "player_id": "4430878"
+            },
+            {
+              "player": "CeeDee Lamb",
+              "team": "DAL",
+              "position": "WR",
+              "teams": [
+                "DAL"
+              ],
+              "stats": {
+                "receivingYards": 1362,
+                "receptions": 102,
+                "receivingTouchdowns": 10
+              },
+              "rank": 2,
+              "player_id": "4241389"
+            },
+            {
+              "player": "Chris Olave",
+              "team": "NO",
+              "position": "WR",
+              "teams": [
+                "NO"
+              ],
+              "stats": {
+                "receivingYards": 1254,
+                "receptions": 86,
+                "receivingTouchdowns": 4
+              },
+              "rank": 3,
+              "player_id": "4361370"
+            },
+            {
+              "player": "Christian Watson",
+              "team": "GB",
+              "position": "WR",
+              "teams": [
+                "GB"
+              ],
+              "stats": {
+                "receivingYards": 1188,
+                "receptions": 72,
+                "receivingTouchdowns": 11
+              },
+              "rank": 4,
+              "player_id": "4248528"
+            },
+            {
+              "player": "Matthew Golden",
+              "team": "GB",
+              "position": "WR",
+              "teams": [
+                "GB"
+              ],
+              "stats": {
+                "receivingYards": 1160,
+                "receptions": 73,
+                "receivingTouchdowns": 8
+              },
+              "rank": 5,
+              "player_id": "4701936"
+            }
+          ],
+          "TE": [
+            {
+              "player": "Trey McBride",
+              "team": "ARI",
+              "position": "TE",
+              "teams": [
+                "ARI"
+              ],
+              "stats": {
+                "receivingYards": 891,
+                "receptions": 102,
+                "receivingTouchdowns": 7
+              },
+              "rank": 1,
+              "player_id": "4361307"
+            },
+            {
+              "player": "Isaiah Likely",
+              "team": "NYG",
+              "position": "TE",
+              "teams": [
+                "NYG"
+              ],
+              "stats": {
+                "receivingYards": 783,
+                "receptions": 73,
+                "receivingTouchdowns": 9
+              },
+              "rank": 2,
+              "player_id": "4361050"
+            },
+            {
+              "player": "George Kittle",
+              "team": "SF",
+              "position": "TE",
+              "teams": [
+                "SF"
+              ],
+              "stats": {
+                "receivingYards": 762,
+                "receptions": 59,
+                "receivingTouchdowns": 11
+              },
+              "rank": 3,
+              "player_id": "3040151"
+            },
+            {
+              "player": "T.J. Hockenson",
+              "team": "MIN",
+              "position": "TE",
+              "teams": [
+                "MIN"
+              ],
+              "stats": {
+                "receivingYards": 604,
+                "receptions": 61,
+                "receivingTouchdowns": 5
+              },
+              "rank": 4,
+              "player_id": "4036133"
+            },
+            {
+              "player": "Sam LaPorta",
+              "team": "DET",
+              "position": "TE",
+              "teams": [
+                "DET"
+              ],
+              "stats": {
+                "receivingYards": 585,
+                "receptions": 54,
+                "receivingTouchdowns": 4
+              },
+              "rank": 5,
+              "player_id": "4430027"
+            }
+          ]
+        }
+      }
     }
   ],
   "league_position_snapshots": [
@@ -17683,6 +18611,1705 @@
           ]
         }
       }
+    },
+    {
+      "snapshot_id": "2026-league-through-week-15-reconciled-20261228",
+      "season": 2026,
+      "through_week": 15,
+      "verified_at": "2026-12-28T20:19:30.989Z",
+      "scope": "league",
+      "methodology": "Rank QB passing yards, RB rushing yards, and WR/TE receiving yards across completed regular-season games. League totals combine teams; conference totals use the team for each game.",
+      "ranking_metrics": {
+        "QB": "gross passing yards",
+        "RB": "rushing yards",
+        "TE": "receiving yards",
+        "WR": "receiving yards"
+      },
+      "coverage": {
+        "scheduled_games": 224,
+        "final_games": 224,
+        "complete": true,
+        "missing_game_ids": [],
+        "verification_basis": "Reconciled 224 regular-season scores and 448 team totals with individual game records. Verified NFL player IDs and team splits, including Cousins (LV and MIN). Checked all 60 Week 15 league and conference entries against the official NFL/Elias tables."
+      },
+      "source_provider": "nflverse weekly player and team stats, schedule and roster IDs; NFL/Elias Week 15",
+      "source_urls": [
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+        "https://static.clubs.nfl.com/image/upload/chargers/ejp6zeqntatropcpjdfh",
+        "https://www.nfl.com/players/kirk-cousins/stats/splits/2026/"
+      ],
+      "scopes": {
+        "LEAGUE": {
+          "QB": [
+            {
+              "player": "Joe Burrow",
+              "team": "CIN",
+              "position": "QB",
+              "teams": [
+                "CIN"
+              ],
+              "stats": {
+                "passingYards": 4016,
+                "passingTouchdowns": 32,
+                "interceptions": 8,
+                "completions": 359,
+                "passingAttempts": 513,
+                "completion_pct": 70
+              },
+              "rank": 1,
+              "player_id": "3915511"
+            },
+            {
+              "player": "Kirk Cousins",
+              "team": "MIN",
+              "position": "QB",
+              "teams": [
+                "LV",
+                "MIN"
+              ],
+              "stats": {
+                "passingYards": 3878,
+                "passingTouchdowns": 28,
+                "interceptions": 16,
+                "completions": 355,
+                "passingAttempts": 537,
+                "completion_pct": 66.1
+              },
+              "rank": 2,
+              "player_id": "14880"
+            },
+            {
+              "player": "Jordan Love",
+              "team": "GB",
+              "position": "QB",
+              "teams": [
+                "GB"
+              ],
+              "stats": {
+                "passingYards": 3877,
+                "passingTouchdowns": 29,
+                "interceptions": 10,
+                "completions": 314,
+                "passingAttempts": 494,
+                "completion_pct": 63.6
+              },
+              "rank": 3,
+              "player_id": "4036378"
+            },
+            {
+              "player": "Bryce Young",
+              "team": "CAR",
+              "position": "QB",
+              "teams": [
+                "CAR"
+              ],
+              "stats": {
+                "passingYards": 3862,
+                "passingTouchdowns": 30,
+                "interceptions": 7,
+                "completions": 316,
+                "passingAttempts": 496,
+                "completion_pct": 63.7
+              },
+              "rank": 4,
+              "player_id": "4685720"
+            },
+            {
+              "player": "Jared Goff",
+              "team": "DET",
+              "position": "QB",
+              "teams": [
+                "DET"
+              ],
+              "stats": {
+                "passingYards": 3740,
+                "passingTouchdowns": 24,
+                "interceptions": 5,
+                "completions": 312,
+                "passingAttempts": 456,
+                "completion_pct": 68.4
+              },
+              "rank": 5,
+              "player_id": "3046779"
+            }
+          ],
+          "RB": [
+            {
+              "player": "Jahmyr Gibbs",
+              "team": "DET",
+              "position": "RB",
+              "teams": [
+                "DET"
+              ],
+              "stats": {
+                "rushingYards": 1470,
+                "rushingAttempts": 286,
+                "rushingTouchdowns": 19,
+                "yards_per_carry": 5.1
+              },
+              "rank": 1,
+              "player_id": "4429795"
+            },
+            {
+              "player": "James Cook",
+              "team": "BUF",
+              "position": "RB",
+              "teams": [
+                "BUF"
+              ],
+              "stats": {
+                "rushingYards": 1441,
+                "rushingAttempts": 290,
+                "rushingTouchdowns": 13,
+                "yards_per_carry": 5
+              },
+              "rank": 2,
+              "player_id": "4379399"
+            },
+            {
+              "player": "Chuba Hubbard",
+              "team": "CAR",
+              "position": "RB",
+              "teams": [
+                "CAR"
+              ],
+              "stats": {
+                "rushingYards": 1354,
+                "rushingAttempts": 274,
+                "rushingTouchdowns": 17,
+                "yards_per_carry": 4.9
+              },
+              "rank": 3,
+              "player_id": "4241416"
+            },
+            {
+              "player": "Bijan Robinson",
+              "team": "ATL",
+              "position": "RB",
+              "teams": [
+                "ATL"
+              ],
+              "stats": {
+                "rushingYards": 1219,
+                "rushingAttempts": 258,
+                "rushingTouchdowns": 7,
+                "yards_per_carry": 4.7
+              },
+              "rank": 4,
+              "player_id": "4430807"
+            },
+            {
+              "player": "Bucky Irving",
+              "team": "TB",
+              "position": "RB",
+              "teams": [
+                "TB"
+              ],
+              "stats": {
+                "rushingYards": 1170,
+                "rushingAttempts": 247,
+                "rushingTouchdowns": 10,
+                "yards_per_carry": 4.7
+              },
+              "rank": 5,
+              "player_id": "4596448"
+            }
+          ],
+          "WR": [
+            {
+              "player": "Jaxon Smith-Njigba",
+              "team": "SEA",
+              "position": "WR",
+              "teams": [
+                "SEA"
+              ],
+              "stats": {
+                "receivingYards": 1613,
+                "receptions": 100,
+                "receivingTouchdowns": 15
+              },
+              "rank": 1,
+              "player_id": "4430878"
+            },
+            {
+              "player": "CeeDee Lamb",
+              "team": "DAL",
+              "position": "WR",
+              "teams": [
+                "DAL"
+              ],
+              "stats": {
+                "receivingYards": 1362,
+                "receptions": 102,
+                "receivingTouchdowns": 10
+              },
+              "rank": 2,
+              "player_id": "4241389"
+            },
+            {
+              "player": "Ja'Marr Chase",
+              "team": "CIN",
+              "position": "WR",
+              "teams": [
+                "CIN"
+              ],
+              "stats": {
+                "receivingYards": 1297,
+                "receptions": 98,
+                "receivingTouchdowns": 8
+              },
+              "rank": 3,
+              "player_id": "4362628"
+            },
+            {
+              "player": "Chris Olave",
+              "team": "NO",
+              "position": "WR",
+              "teams": [
+                "NO"
+              ],
+              "stats": {
+                "receivingYards": 1254,
+                "receptions": 86,
+                "receivingTouchdowns": 4
+              },
+              "rank": 4,
+              "player_id": "4361370"
+            },
+            {
+              "player": "Christian Watson",
+              "team": "GB",
+              "position": "WR",
+              "teams": [
+                "GB"
+              ],
+              "stats": {
+                "receivingYards": 1188,
+                "receptions": 72,
+                "receivingTouchdowns": 11
+              },
+              "rank": 5,
+              "player_id": "4248528"
+            }
+          ],
+          "TE": [
+            {
+              "player": "Trey McBride",
+              "team": "ARI",
+              "position": "TE",
+              "teams": [
+                "ARI"
+              ],
+              "stats": {
+                "receivingYards": 891,
+                "receptions": 102,
+                "receivingTouchdowns": 7
+              },
+              "rank": 1,
+              "player_id": "4361307"
+            },
+            {
+              "player": "Brock Bowers",
+              "team": "LV",
+              "position": "TE",
+              "teams": [
+                "LV"
+              ],
+              "stats": {
+                "receivingYards": 841,
+                "receptions": 62,
+                "receivingTouchdowns": 6
+              },
+              "rank": 2,
+              "player_id": "4432665"
+            },
+            {
+              "player": "Travis Kelce",
+              "team": "KC",
+              "position": "TE",
+              "teams": [
+                "KC"
+              ],
+              "stats": {
+                "receivingYards": 833,
+                "receptions": 60,
+                "receivingTouchdowns": 5
+              },
+              "rank": 3,
+              "player_id": "15847"
+            },
+            {
+              "player": "Harold Fannin Jr.",
+              "team": "CLE",
+              "position": "TE",
+              "teams": [
+                "CLE"
+              ],
+              "stats": {
+                "receivingYards": 816,
+                "receptions": 68,
+                "receivingTouchdowns": 5
+              },
+              "rank": 4,
+              "player_id": "5083076"
+            },
+            {
+              "player": "Isaiah Likely",
+              "team": "NYG",
+              "position": "TE",
+              "teams": [
+                "NYG"
+              ],
+              "stats": {
+                "receivingYards": 783,
+                "receptions": 73,
+                "receivingTouchdowns": 9
+              },
+              "rank": 5,
+              "player_id": "4361050"
+            }
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "in_progress": {
+    "season": 2026,
+    "verified_at": "2026-12-28T20:19:30.989Z",
+    "methodology": "Rank QB passing yards, RB rushing yards, and WR/TE receiving yards across completed regular-season games. League totals combine teams; conference totals use the team for each game.",
+    "ranking_metrics": {
+      "QB": "gross passing yards",
+      "RB": "rushing yards",
+      "TE": "receiving yards",
+      "WR": "receiving yards"
+    },
+    "coverage": {
+      "scheduled_games": 240,
+      "final_games": 239,
+      "complete": false,
+      "missing_game_ids": [
+        "2026-W16-NYG-DET"
+      ],
+      "verification_basis": "Reconciled 239 regular-season scores and 478 team totals with individual game records. Verified NFL player IDs and team splits, including Cousins (LV and MIN). Checked all 60 Week 15 league and conference entries against the official NFL/Elias tables. Includes only final games through Sunday; season totals for teams still to play stop at Week 15."
+    },
+    "source_provider": "nflverse weekly player and team stats, schedule and roster IDs; NFL/Elias Week 15 and Week 16 game logs",
+    "source_urls": [
+      "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+      "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+      "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+      "https://static.clubs.nfl.com/image/upload/chargers/ejp6zeqntatropcpjdfh",
+      "https://www.nfl.com/players/kirk-cousins/stats/splits/2026/",
+      "https://www.packers.com/team/players-roster/jordan-love/logs/",
+      "https://static.www.nfl.com/image/upload/v1798246518/gamecenter/ac7f74ca-4feb-11f1-abca-2c54536568a9.pdf#page=3",
+      "https://www.seahawks.com/team/players-roster/jaxon-smith-njigba/logs/",
+      "https://www.raiders.com/team/players-roster/brock-bowers/logs/2026/reg/"
+    ],
+    "week": 16,
+    "status": "in_progress",
+    "completed_through_week": 15,
+    "week_games": 16,
+    "week_finals": [
+      [
+        "2026-W16-HOU-PHI",
+        17,
+        13
+      ],
+      [
+        "2026-W16-GB-CHI",
+        19,
+        21
+      ],
+      [
+        "2026-W16-BUF-DEN",
+        24,
+        20
+      ],
+      [
+        "2026-W16-LAR-SEA",
+        13,
+        20
+      ],
+      [
+        "2026-W16-CAR-PIT",
+        16,
+        6
+      ],
+      [
+        "2026-W16-CIN-IND",
+        41,
+        23
+      ],
+      [
+        "2026-W16-TB-ATL",
+        26,
+        9
+      ],
+      [
+        "2026-W16-WAS-MIN",
+        17,
+        10
+      ],
+      [
+        "2026-W16-ARI-NO",
+        16,
+        41
+      ],
+      [
+        "2026-W16-CLE-BAL",
+        20,
+        23
+      ],
+      [
+        "2026-W16-LAC-MIA",
+        22,
+        20
+      ],
+      [
+        "2026-W16-NE-NYJ",
+        0,
+        34
+      ],
+      [
+        "2026-W16-TEN-LV",
+        10,
+        16
+      ],
+      [
+        "2026-W16-SF-KC",
+        9,
+        20
+      ],
+      [
+        "2026-W16-JAX-DAL",
+        30,
+        24
+      ]
+    ],
+    "pending": [
+      {
+        "id": "2026-W16-NYG-DET",
+        "away": "NYG",
+        "home": "DET"
+      }
+    ],
+    "leaders": {
+      "CONFERENCE_AFC": [
+        {
+          "category": "passing_yards",
+          "player": "Joe Burrow",
+          "team": "CIN",
+          "yards": 4133
+        },
+        {
+          "category": "rushing_yards",
+          "player": "James Cook",
+          "team": "BUF",
+          "yards": 1497
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Ja'Marr Chase",
+          "team": "CIN",
+          "yards": 1327
+        }
+      ],
+      "CONFERENCE_NFC": [
+        {
+          "category": "passing_yards",
+          "player": "Jordan Love",
+          "team": "GB",
+          "yards": 4147
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Chuba Hubbard",
+          "team": "CAR",
+          "yards": 1478
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Jaxon Smith-Njigba",
+          "team": "SEA",
+          "yards": 1734
+        }
+      ],
+      "DIVISION_AFC_EAST": [
+        {
+          "category": "passing_yards",
+          "player": "Josh Allen",
+          "team": "BUF",
+          "yards": 3668
+        },
+        {
+          "category": "rushing_yards",
+          "player": "James Cook",
+          "team": "BUF",
+          "yards": 1497
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Garrett Wilson",
+          "team": "NYJ",
+          "yards": 1015
+        }
+      ],
+      "DIVISION_AFC_NORTH": [
+        {
+          "category": "passing_yards",
+          "player": "Joe Burrow",
+          "team": "CIN",
+          "yards": 4133
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Derrick Henry",
+          "team": "BAL",
+          "yards": 966
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Ja'Marr Chase",
+          "team": "CIN",
+          "yards": 1327
+        }
+      ],
+      "DIVISION_AFC_SOUTH": [
+        {
+          "category": "passing_yards",
+          "player": "C.J. Stroud",
+          "team": "HOU",
+          "yards": 3843
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Tony Pollard",
+          "team": "TEN",
+          "yards": 1174
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Carnell Tate",
+          "team": "TEN",
+          "yards": 932
+        }
+      ],
+      "DIVISION_AFC_WEST": [
+        {
+          "category": "passing_yards",
+          "player": "Patrick Mahomes",
+          "team": "KC",
+          "yards": 3746
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Kenneth Walker III",
+          "team": "KC",
+          "yards": 1169
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Brock Bowers",
+          "team": "LV",
+          "yards": 940
+        }
+      ],
+      "DIVISION_NFC_EAST": [
+        {
+          "category": "passing_yards",
+          "player": "Dak Prescott",
+          "team": "DAL",
+          "yards": 4001
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Javonte Williams",
+          "team": "DAL",
+          "yards": 999
+        },
+        {
+          "category": "receiving_yards",
+          "player": "CeeDee Lamb",
+          "team": "DAL",
+          "yards": 1434
+        }
+      ],
+      "DIVISION_NFC_NORTH": [
+        {
+          "category": "passing_yards",
+          "player": "Jordan Love",
+          "team": "GB",
+          "yards": 4147
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Jahmyr Gibbs",
+          "team": "DET",
+          "yards": 1470
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Christian Watson",
+          "team": "GB",
+          "yards": 1245
+        }
+      ],
+      "DIVISION_NFC_SOUTH": [
+        {
+          "category": "passing_yards",
+          "player": "Bryce Young",
+          "team": "CAR",
+          "yards": 4034
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Chuba Hubbard",
+          "team": "CAR",
+          "yards": 1478
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Chris Olave",
+          "team": "NO",
+          "yards": 1333
+        }
+      ],
+      "DIVISION_NFC_WEST": [
+        {
+          "category": "passing_yards",
+          "player": "Brock Purdy",
+          "team": "SF",
+          "yards": 3682
+        },
+        {
+          "category": "rushing_yards",
+          "player": "Blake Corum",
+          "team": "LAR",
+          "yards": 1136
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Jaxon Smith-Njigba",
+          "team": "SEA",
+          "yards": 1734
+        }
+      ],
+      "LEAGUE": [
+        {
+          "category": "passing_yards",
+          "player": "Jordan Love",
+          "team": "GB",
+          "yards": 4147
+        },
+        {
+          "category": "rushing_yards",
+          "player": "James Cook",
+          "team": "BUF",
+          "yards": 1497
+        },
+        {
+          "category": "receiving_yards",
+          "player": "Jaxon Smith-Njigba",
+          "team": "SEA",
+          "yards": 1734
+        }
+      ]
+    },
+    "scopes": {
+      "LEAGUE": {
+        "QB": [
+          {
+            "player": "Jordan Love",
+            "team": "GB",
+            "position": "QB",
+            "teams": [
+              "GB"
+            ],
+            "stats": {
+              "passingYards": 4147,
+              "passingTouchdowns": 31,
+              "interceptions": 12,
+              "completions": 335,
+              "passingAttempts": 531,
+              "completion_pct": 63.1
+            },
+            "rank": 1,
+            "player_id": "4036378"
+          },
+          {
+            "player": "Joe Burrow",
+            "team": "CIN",
+            "position": "QB",
+            "teams": [
+              "CIN"
+            ],
+            "stats": {
+              "passingYards": 4133,
+              "passingTouchdowns": 36,
+              "interceptions": 8,
+              "completions": 376,
+              "passingAttempts": 536,
+              "completion_pct": 70.1
+            },
+            "rank": 2,
+            "player_id": "3915511"
+          },
+          {
+            "player": "Kirk Cousins",
+            "team": "MIN",
+            "position": "QB",
+            "teams": [
+              "LV",
+              "MIN"
+            ],
+            "stats": {
+              "passingYards": 4109,
+              "passingTouchdowns": 28,
+              "interceptions": 17,
+              "completions": 382,
+              "passingAttempts": 573,
+              "completion_pct": 66.7
+            },
+            "rank": 3,
+            "player_id": "14880"
+          },
+          {
+            "player": "Bryce Young",
+            "team": "CAR",
+            "position": "QB",
+            "teams": [
+              "CAR"
+            ],
+            "stats": {
+              "passingYards": 4034,
+              "passingTouchdowns": 31,
+              "interceptions": 7,
+              "completions": 334,
+              "passingAttempts": 530,
+              "completion_pct": 63
+            },
+            "rank": 4,
+            "player_id": "4685720"
+          },
+          {
+            "player": "Dak Prescott",
+            "team": "DAL",
+            "position": "QB",
+            "teams": [
+              "DAL"
+            ],
+            "stats": {
+              "passingYards": 4001,
+              "passingTouchdowns": 31,
+              "interceptions": 11,
+              "completions": 352,
+              "passingAttempts": 538,
+              "completion_pct": 65.4
+            },
+            "rank": 5,
+            "player_id": "2577417"
+          }
+        ],
+        "RB": [
+          {
+            "player": "James Cook",
+            "team": "BUF",
+            "position": "RB",
+            "teams": [
+              "BUF"
+            ],
+            "stats": {
+              "rushingYards": 1497,
+              "rushingAttempts": 306,
+              "rushingTouchdowns": 13,
+              "yards_per_carry": 4.9
+            },
+            "rank": 1,
+            "player_id": "4379399"
+          },
+          {
+            "player": "Chuba Hubbard",
+            "team": "CAR",
+            "position": "RB",
+            "teams": [
+              "CAR"
+            ],
+            "stats": {
+              "rushingYards": 1478,
+              "rushingAttempts": 301,
+              "rushingTouchdowns": 18,
+              "yards_per_carry": 4.9
+            },
+            "rank": 2,
+            "player_id": "4241416"
+          },
+          {
+            "player": "Jahmyr Gibbs",
+            "team": "DET",
+            "position": "RB",
+            "teams": [
+              "DET"
+            ],
+            "stats": {
+              "rushingYards": 1470,
+              "rushingAttempts": 286,
+              "rushingTouchdowns": 19,
+              "yards_per_carry": 5.1
+            },
+            "rank": 3,
+            "player_id": "4429795"
+          },
+          {
+            "player": "Bijan Robinson",
+            "team": "ATL",
+            "position": "RB",
+            "teams": [
+              "ATL"
+            ],
+            "stats": {
+              "rushingYards": 1219,
+              "rushingAttempts": 258,
+              "rushingTouchdowns": 7,
+              "yards_per_carry": 4.7
+            },
+            "rank": 4,
+            "player_id": "4430807"
+          },
+          {
+            "player": "Tony Pollard",
+            "team": "TEN",
+            "position": "RB",
+            "teams": [
+              "TEN"
+            ],
+            "stats": {
+              "rushingYards": 1174,
+              "rushingAttempts": 282,
+              "rushingTouchdowns": 8,
+              "yards_per_carry": 4.2
+            },
+            "rank": 5,
+            "player_id": "3916148"
+          }
+        ],
+        "WR": [
+          {
+            "player": "Jaxon Smith-Njigba",
+            "team": "SEA",
+            "position": "WR",
+            "teams": [
+              "SEA"
+            ],
+            "stats": {
+              "receivingYards": 1734,
+              "receptions": 109,
+              "receivingTouchdowns": 16
+            },
+            "rank": 1,
+            "player_id": "4430878"
+          },
+          {
+            "player": "CeeDee Lamb",
+            "team": "DAL",
+            "position": "WR",
+            "teams": [
+              "DAL"
+            ],
+            "stats": {
+              "receivingYards": 1434,
+              "receptions": 106,
+              "receivingTouchdowns": 10
+            },
+            "rank": 2,
+            "player_id": "4241389"
+          },
+          {
+            "player": "Chris Olave",
+            "team": "NO",
+            "position": "WR",
+            "teams": [
+              "NO"
+            ],
+            "stats": {
+              "receivingYards": 1333,
+              "receptions": 89,
+              "receivingTouchdowns": 5
+            },
+            "rank": 3,
+            "player_id": "4361370"
+          },
+          {
+            "player": "Ja'Marr Chase",
+            "team": "CIN",
+            "position": "WR",
+            "teams": [
+              "CIN"
+            ],
+            "stats": {
+              "receivingYards": 1327,
+              "receptions": 103,
+              "receivingTouchdowns": 9
+            },
+            "rank": 4,
+            "player_id": "4362628"
+          },
+          {
+            "player": "Tetairoa McMillan",
+            "team": "CAR",
+            "position": "WR",
+            "teams": [
+              "CAR"
+            ],
+            "stats": {
+              "receivingYards": 1261,
+              "receptions": 86,
+              "receivingTouchdowns": 8
+            },
+            "rank": 5,
+            "player_id": "4685472"
+          }
+        ],
+        "TE": [
+          {
+            "player": "Brock Bowers",
+            "team": "LV",
+            "position": "TE",
+            "teams": [
+              "LV"
+            ],
+            "stats": {
+              "receivingYards": 940,
+              "receptions": 71,
+              "receivingTouchdowns": 6
+            },
+            "rank": 1,
+            "player_id": "4432665"
+          },
+          {
+            "player": "Trey McBride",
+            "team": "ARI",
+            "position": "TE",
+            "teams": [
+              "ARI"
+            ],
+            "stats": {
+              "receivingYards": 913,
+              "receptions": 104,
+              "receivingTouchdowns": 7
+            },
+            "rank": 2,
+            "player_id": "4361307"
+          },
+          {
+            "player": "Travis Kelce",
+            "team": "KC",
+            "position": "TE",
+            "teams": [
+              "KC"
+            ],
+            "stats": {
+              "receivingYards": 893,
+              "receptions": 66,
+              "receivingTouchdowns": 5
+            },
+            "rank": 3,
+            "player_id": "15847"
+          },
+          {
+            "player": "Harold Fannin Jr.",
+            "team": "CLE",
+            "position": "TE",
+            "teams": [
+              "CLE"
+            ],
+            "stats": {
+              "receivingYards": 875,
+              "receptions": 73,
+              "receivingTouchdowns": 5
+            },
+            "rank": 4,
+            "player_id": "5083076"
+          },
+          {
+            "player": "George Kittle",
+            "team": "SF",
+            "position": "TE",
+            "teams": [
+              "SF"
+            ],
+            "stats": {
+              "receivingYards": 789,
+              "receptions": 61,
+              "receivingTouchdowns": 11
+            },
+            "rank": 5,
+            "player_id": "3040151"
+          }
+        ]
+      },
+      "CONFERENCE_AFC": {
+        "QB": [
+          {
+            "player": "Joe Burrow",
+            "team": "CIN",
+            "position": "QB",
+            "teams": [
+              "CIN"
+            ],
+            "stats": {
+              "passingYards": 4133,
+              "passingTouchdowns": 36,
+              "interceptions": 8,
+              "completions": 376,
+              "passingAttempts": 536,
+              "completion_pct": 70.1
+            },
+            "rank": 1,
+            "player_id": "3915511"
+          },
+          {
+            "player": "C.J. Stroud",
+            "team": "HOU",
+            "position": "QB",
+            "teams": [
+              "HOU"
+            ],
+            "stats": {
+              "passingYards": 3843,
+              "passingTouchdowns": 29,
+              "interceptions": 8,
+              "completions": 348,
+              "passingAttempts": 551,
+              "completion_pct": 63.2
+            },
+            "rank": 2,
+            "player_id": "4432577"
+          },
+          {
+            "player": "Patrick Mahomes",
+            "team": "KC",
+            "position": "QB",
+            "teams": [
+              "KC"
+            ],
+            "stats": {
+              "passingYards": 3746,
+              "passingTouchdowns": 26,
+              "interceptions": 9,
+              "completions": 325,
+              "passingAttempts": 505,
+              "completion_pct": 64.4
+            },
+            "rank": 3,
+            "player_id": "3139477"
+          },
+          {
+            "player": "Josh Allen",
+            "team": "BUF",
+            "position": "QB",
+            "teams": [
+              "BUF"
+            ],
+            "stats": {
+              "passingYards": 3668,
+              "passingTouchdowns": 27,
+              "interceptions": 14,
+              "completions": 293,
+              "passingAttempts": 455,
+              "completion_pct": 64.4
+            },
+            "rank": 4,
+            "player_id": "3918298"
+          },
+          {
+            "player": "Bo Nix",
+            "team": "DEN",
+            "position": "QB",
+            "teams": [
+              "DEN"
+            ],
+            "stats": {
+              "passingYards": 3333,
+              "passingTouchdowns": 20,
+              "interceptions": 10,
+              "completions": 320,
+              "passingAttempts": 514,
+              "completion_pct": 62.3
+            },
+            "rank": 5,
+            "player_id": "4426338"
+          }
+        ],
+        "RB": [
+          {
+            "player": "James Cook",
+            "team": "BUF",
+            "position": "RB",
+            "teams": [
+              "BUF"
+            ],
+            "stats": {
+              "rushingYards": 1497,
+              "rushingAttempts": 306,
+              "rushingTouchdowns": 13,
+              "yards_per_carry": 4.9
+            },
+            "rank": 1,
+            "player_id": "4379399"
+          },
+          {
+            "player": "Tony Pollard",
+            "team": "TEN",
+            "position": "RB",
+            "teams": [
+              "TEN"
+            ],
+            "stats": {
+              "rushingYards": 1174,
+              "rushingAttempts": 282,
+              "rushingTouchdowns": 8,
+              "yards_per_carry": 4.2
+            },
+            "rank": 2,
+            "player_id": "3916148"
+          },
+          {
+            "player": "Kenneth Walker III",
+            "team": "KC",
+            "position": "RB",
+            "teams": [
+              "KC"
+            ],
+            "stats": {
+              "rushingYards": 1169,
+              "rushingAttempts": 243,
+              "rushingTouchdowns": 10,
+              "yards_per_carry": 4.8
+            },
+            "rank": 3,
+            "player_id": "4567048"
+          },
+          {
+            "player": "Jonathan Taylor",
+            "team": "IND",
+            "position": "RB",
+            "teams": [
+              "IND"
+            ],
+            "stats": {
+              "rushingYards": 1078,
+              "rushingAttempts": 264,
+              "rushingTouchdowns": 11,
+              "yards_per_carry": 4.1
+            },
+            "rank": 4,
+            "player_id": "4242335"
+          },
+          {
+            "player": "Braelon Allen",
+            "team": "NYJ",
+            "position": "RB",
+            "teams": [
+              "NYJ"
+            ],
+            "stats": {
+              "rushingYards": 1020,
+              "rushingAttempts": 217,
+              "rushingTouchdowns": 5,
+              "yards_per_carry": 4.7
+            },
+            "rank": 5,
+            "player_id": "4685247"
+          }
+        ],
+        "WR": [
+          {
+            "player": "Ja'Marr Chase",
+            "team": "CIN",
+            "position": "WR",
+            "teams": [
+              "CIN"
+            ],
+            "stats": {
+              "receivingYards": 1327,
+              "receptions": 103,
+              "receivingTouchdowns": 9
+            },
+            "rank": 1,
+            "player_id": "4362628"
+          },
+          {
+            "player": "Zay Flowers",
+            "team": "BAL",
+            "position": "WR",
+            "teams": [
+              "BAL"
+            ],
+            "stats": {
+              "receivingYards": 1102,
+              "receptions": 77,
+              "receivingTouchdowns": 5
+            },
+            "rank": 2,
+            "player_id": "4429615"
+          },
+          {
+            "player": "Garrett Wilson",
+            "team": "NYJ",
+            "position": "WR",
+            "teams": [
+              "NYJ"
+            ],
+            "stats": {
+              "receivingYards": 1015,
+              "receptions": 73,
+              "receivingTouchdowns": 5
+            },
+            "rank": 3,
+            "player_id": "4569618"
+          },
+          {
+            "player": "Tee Higgins",
+            "team": "CIN",
+            "position": "WR",
+            "teams": [
+              "CIN"
+            ],
+            "stats": {
+              "receivingYards": 1012,
+              "receptions": 65,
+              "receivingTouchdowns": 9
+            },
+            "rank": 4,
+            "player_id": "4239993"
+          },
+          {
+            "player": "Khalil Shakir",
+            "team": "BUF",
+            "position": "WR",
+            "teams": [
+              "BUF"
+            ],
+            "stats": {
+              "receivingYards": 963,
+              "receptions": 67,
+              "receivingTouchdowns": 5
+            },
+            "rank": 5,
+            "player_id": "4373678"
+          }
+        ],
+        "TE": [
+          {
+            "player": "Brock Bowers",
+            "team": "LV",
+            "position": "TE",
+            "teams": [
+              "LV"
+            ],
+            "stats": {
+              "receivingYards": 940,
+              "receptions": 71,
+              "receivingTouchdowns": 6
+            },
+            "rank": 1,
+            "player_id": "4432665"
+          },
+          {
+            "player": "Travis Kelce",
+            "team": "KC",
+            "position": "TE",
+            "teams": [
+              "KC"
+            ],
+            "stats": {
+              "receivingYards": 893,
+              "receptions": 66,
+              "receivingTouchdowns": 5
+            },
+            "rank": 2,
+            "player_id": "15847"
+          },
+          {
+            "player": "Harold Fannin Jr.",
+            "team": "CLE",
+            "position": "TE",
+            "teams": [
+              "CLE"
+            ],
+            "stats": {
+              "receivingYards": 875,
+              "receptions": 73,
+              "receivingTouchdowns": 5
+            },
+            "rank": 3,
+            "player_id": "5083076"
+          },
+          {
+            "player": "Dalton Kincaid",
+            "team": "BUF",
+            "position": "TE",
+            "teams": [
+              "BUF"
+            ],
+            "stats": {
+              "receivingYards": 636,
+              "receptions": 50,
+              "receivingTouchdowns": 4
+            },
+            "rank": 4,
+            "player_id": "4385690"
+          },
+          {
+            "player": "Hunter Henry",
+            "team": "NE",
+            "position": "TE",
+            "teams": [
+              "NE"
+            ],
+            "stats": {
+              "receivingYards": 554,
+              "receptions": 51,
+              "receivingTouchdowns": 4
+            },
+            "rank": 5,
+            "player_id": "3046439"
+          }
+        ]
+      },
+      "CONFERENCE_NFC": {
+        "QB": [
+          {
+            "player": "Jordan Love",
+            "team": "GB",
+            "position": "QB",
+            "teams": [
+              "GB"
+            ],
+            "stats": {
+              "passingYards": 4147,
+              "passingTouchdowns": 31,
+              "interceptions": 12,
+              "completions": 335,
+              "passingAttempts": 531,
+              "completion_pct": 63.1
+            },
+            "rank": 1,
+            "player_id": "4036378"
+          },
+          {
+            "player": "Bryce Young",
+            "team": "CAR",
+            "position": "QB",
+            "teams": [
+              "CAR"
+            ],
+            "stats": {
+              "passingYards": 4034,
+              "passingTouchdowns": 31,
+              "interceptions": 7,
+              "completions": 334,
+              "passingAttempts": 530,
+              "completion_pct": 63
+            },
+            "rank": 2,
+            "player_id": "4685720"
+          },
+          {
+            "player": "Dak Prescott",
+            "team": "DAL",
+            "position": "QB",
+            "teams": [
+              "DAL"
+            ],
+            "stats": {
+              "passingYards": 4001,
+              "passingTouchdowns": 31,
+              "interceptions": 11,
+              "completions": 352,
+              "passingAttempts": 538,
+              "completion_pct": 65.4
+            },
+            "rank": 3,
+            "player_id": "2577417"
+          },
+          {
+            "player": "Jared Goff",
+            "team": "DET",
+            "position": "QB",
+            "teams": [
+              "DET"
+            ],
+            "stats": {
+              "passingYards": 3740,
+              "passingTouchdowns": 24,
+              "interceptions": 5,
+              "completions": 312,
+              "passingAttempts": 456,
+              "completion_pct": 68.4
+            },
+            "rank": 4,
+            "player_id": "3046779"
+          },
+          {
+            "player": "Brock Purdy",
+            "team": "SF",
+            "position": "QB",
+            "teams": [
+              "SF"
+            ],
+            "stats": {
+              "passingYards": 3682,
+              "passingTouchdowns": 32,
+              "interceptions": 8,
+              "completions": 295,
+              "passingAttempts": 418,
+              "completion_pct": 70.6
+            },
+            "rank": 5,
+            "player_id": "4361741"
+          }
+        ],
+        "RB": [
+          {
+            "player": "Chuba Hubbard",
+            "team": "CAR",
+            "position": "RB",
+            "teams": [
+              "CAR"
+            ],
+            "stats": {
+              "rushingYards": 1478,
+              "rushingAttempts": 301,
+              "rushingTouchdowns": 18,
+              "yards_per_carry": 4.9
+            },
+            "rank": 1,
+            "player_id": "4241416"
+          },
+          {
+            "player": "Jahmyr Gibbs",
+            "team": "DET",
+            "position": "RB",
+            "teams": [
+              "DET"
+            ],
+            "stats": {
+              "rushingYards": 1470,
+              "rushingAttempts": 286,
+              "rushingTouchdowns": 19,
+              "yards_per_carry": 5.1
+            },
+            "rank": 2,
+            "player_id": "4429795"
+          },
+          {
+            "player": "Bijan Robinson",
+            "team": "ATL",
+            "position": "RB",
+            "teams": [
+              "ATL"
+            ],
+            "stats": {
+              "rushingYards": 1219,
+              "rushingAttempts": 258,
+              "rushingTouchdowns": 7,
+              "yards_per_carry": 4.7
+            },
+            "rank": 3,
+            "player_id": "4430807"
+          },
+          {
+            "player": "Bucky Irving",
+            "team": "TB",
+            "position": "RB",
+            "teams": [
+              "TB"
+            ],
+            "stats": {
+              "rushingYards": 1170,
+              "rushingAttempts": 247,
+              "rushingTouchdowns": 10,
+              "yards_per_carry": 4.7
+            },
+            "rank": 4,
+            "player_id": "4596448"
+          },
+          {
+            "player": "Blake Corum",
+            "team": "LAR",
+            "position": "RB",
+            "teams": [
+              "LAR"
+            ],
+            "stats": {
+              "rushingYards": 1136,
+              "rushingAttempts": 205,
+              "rushingTouchdowns": 8,
+              "yards_per_carry": 5.5
+            },
+            "rank": 5,
+            "player_id": "4429096"
+          }
+        ],
+        "WR": [
+          {
+            "player": "Jaxon Smith-Njigba",
+            "team": "SEA",
+            "position": "WR",
+            "teams": [
+              "SEA"
+            ],
+            "stats": {
+              "receivingYards": 1734,
+              "receptions": 109,
+              "receivingTouchdowns": 16
+            },
+            "rank": 1,
+            "player_id": "4430878"
+          },
+          {
+            "player": "CeeDee Lamb",
+            "team": "DAL",
+            "position": "WR",
+            "teams": [
+              "DAL"
+            ],
+            "stats": {
+              "receivingYards": 1434,
+              "receptions": 106,
+              "receivingTouchdowns": 10
+            },
+            "rank": 2,
+            "player_id": "4241389"
+          },
+          {
+            "player": "Chris Olave",
+            "team": "NO",
+            "position": "WR",
+            "teams": [
+              "NO"
+            ],
+            "stats": {
+              "receivingYards": 1333,
+              "receptions": 89,
+              "receivingTouchdowns": 5
+            },
+            "rank": 3,
+            "player_id": "4361370"
+          },
+          {
+            "player": "Tetairoa McMillan",
+            "team": "CAR",
+            "position": "WR",
+            "teams": [
+              "CAR"
+            ],
+            "stats": {
+              "receivingYards": 1261,
+              "receptions": 86,
+              "receivingTouchdowns": 8
+            },
+            "rank": 4,
+            "player_id": "4685472"
+          },
+          {
+            "player": "Christian Watson",
+            "team": "GB",
+            "position": "WR",
+            "teams": [
+              "GB"
+            ],
+            "stats": {
+              "receivingYards": 1245,
+              "receptions": 76,
+              "receivingTouchdowns": 11
+            },
+            "rank": 5,
+            "player_id": "4248528"
+          }
+        ],
+        "TE": [
+          {
+            "player": "Trey McBride",
+            "team": "ARI",
+            "position": "TE",
+            "teams": [
+              "ARI"
+            ],
+            "stats": {
+              "receivingYards": 913,
+              "receptions": 104,
+              "receivingTouchdowns": 7
+            },
+            "rank": 1,
+            "player_id": "4361307"
+          },
+          {
+            "player": "George Kittle",
+            "team": "SF",
+            "position": "TE",
+            "teams": [
+              "SF"
+            ],
+            "stats": {
+              "receivingYards": 789,
+              "receptions": 61,
+              "receivingTouchdowns": 11
+            },
+            "rank": 2,
+            "player_id": "3040151"
+          },
+          {
+            "player": "Isaiah Likely",
+            "team": "NYG",
+            "position": "TE",
+            "teams": [
+              "NYG"
+            ],
+            "stats": {
+              "receivingYards": 783,
+              "receptions": 73,
+              "receivingTouchdowns": 9
+            },
+            "rank": 3,
+            "player_id": "4361050"
+          },
+          {
+            "player": "T.J. Hockenson",
+            "team": "MIN",
+            "position": "TE",
+            "teams": [
+              "MIN"
+            ],
+            "stats": {
+              "receivingYards": 658,
+              "receptions": 67,
+              "receivingTouchdowns": 5
+            },
+            "rank": 4,
+            "player_id": "4036133"
+          },
+          {
+            "player": "Sam LaPorta",
+            "team": "DET",
+            "position": "TE",
+            "teams": [
+              "DET"
+            ],
+            "stats": {
+              "receivingYards": 585,
+              "receptions": 54,
+              "receivingTouchdowns": 4
+            },
+            "rank": 5,
+            "player_id": "4430027"
+          }
+        ]
+      }
+    }
+  }
 }
