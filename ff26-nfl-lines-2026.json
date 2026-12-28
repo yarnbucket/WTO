@@ -3,7 +3,7 @@
   "season": 2026,
   "league": "NFL",
   "timezone": "America/New_York",
-  "updated_at": "2026-12-27T23:04:00.806+00:00",
+  "updated_at": "2026-12-28T20:00:06.839Z",
   "tracking_rules": {
     "spread_standard": "favorite-perspective",
     "pending_lines_are": "market_snapshot",
@@ -85087,9 +85087,9 @@
           "schedule_detail": "Sun, December 27th at 4:05 PM EST",
           "away": "TEN",
           "home": "LV",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 10,
+          "home_score": 16,
           "market_favorite": "LV",
           "market_spread": -3,
           "market_total": 51.5,
@@ -85100,10 +85100,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "LV",
+          "ats_winner": "LV",
+          "total_result": "under",
+          "combined_points": 26,
           "market_snapshots": [
             {
               "favorite": "LV",
@@ -85273,7 +85273,48 @@
           "opening_away_spread_price": -110,
           "opening_home_spread_price": -110,
           "opening_over_price": -110,
-          "opening_under_price": -110
+          "opening_under_price": -110,
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-12-28T20:00:06.535Z"
+            },
+            {
+              "provider": "Las Vegas Raiders",
+              "url": "https://www.raiders.com/news/game-recap-raiders-start-fast-finish-strong-to-defeat-titans-in-home-finale",
+              "verified_at": "2026-12-28T20:00:06.535Z"
+            }
+          ],
+          "went_to_overtime": false,
+          "grading_favorite": "LV",
+          "grading_spread": -3,
+          "grading_total": 51.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "grading_verified_at": "2026-12-28T20:00:06.839Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "postgame_evidence": {
+            "provider": "NFL / official team recap",
+            "source_urls": [
+              "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+              "https://www.raiders.com/news/game-recap-raiders-start-fast-finish-strong-to-defeat-titans-in-home-finale"
+            ],
+            "verified_at": "2026-12-28T20:00:06.535Z",
+            "frozen_forecast_evaluation": {
+              "board_path": "wto-sunday-projections-week16-20261227.json",
+              "board_captured_at": "2026-12-27T11:05:18.254Z",
+              "grades": {
+                "winner": "WIN",
+                "ats": "WIN",
+                "total": "LOSS"
+              }
+            }
+          },
+          "postgame_summary": "LV won 16–10. The 26 points finished 25.5 below the last verified total of 51.5. WTO projected TEN 26, LV 30.",
+          "prediction_grade": "Partially Accurate"
         },
         {
           "game_id": "2026-W16-SF-KC",
@@ -85282,9 +85323,9 @@
           "schedule_detail": "Sun, December 27th at 4:25 PM EST",
           "away": "SF",
           "home": "KC",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 9,
+          "home_score": 20,
           "market_favorite": "SF",
           "market_spread": -3,
           "market_total": 46.5,
@@ -85295,10 +85336,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "KC",
+          "ats_winner": "KC",
+          "total_result": "under",
+          "combined_points": 29,
           "market_snapshots": [
             {
               "favorite": "SF",
@@ -85468,7 +85509,48 @@
           "opening_away_spread_price": -102,
           "opening_home_spread_price": -118,
           "opening_over_price": -110,
-          "opening_under_price": -110
+          "opening_under_price": -110,
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-12-28T20:00:06.535Z"
+            },
+            {
+              "provider": "Kansas City Chiefs",
+              "url": "https://www.chiefs.com/news/chiefs-defeat-49ers-20-9-for-10th-victory-of-the-season",
+              "verified_at": "2026-12-28T20:00:06.535Z"
+            }
+          ],
+          "went_to_overtime": false,
+          "grading_favorite": "SF",
+          "grading_spread": -3,
+          "grading_total": 46.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "grading_verified_at": "2026-12-28T20:00:06.839Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "postgame_evidence": {
+            "provider": "NFL / official team recap",
+            "source_urls": [
+              "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+              "https://www.chiefs.com/news/chiefs-defeat-49ers-20-9-for-10th-victory-of-the-season"
+            ],
+            "verified_at": "2026-12-28T20:00:06.535Z",
+            "frozen_forecast_evaluation": {
+              "board_path": "wto-sunday-projections-week16-20261227.json",
+              "board_captured_at": "2026-12-27T11:05:18.254Z",
+              "grades": {
+                "winner": "LOSS",
+                "ats": "WIN",
+                "total": "WIN"
+              }
+            }
+          },
+          "postgame_summary": "KC won 20–9. The 29 points finished 17.5 below the last verified total of 46.5. WTO projected SF 24, KC 22.",
+          "prediction_grade": "Partially Accurate"
         },
         {
           "game_id": "2026-W16-JAX-DAL",
@@ -85477,9 +85559,9 @@
           "schedule_detail": "Sun, December 27th at 8:20 PM EST",
           "away": "JAX",
           "home": "DAL",
-          "status": "scheduled",
-          "away_score": null,
-          "home_score": null,
+          "status": "final",
+          "away_score": 30,
+          "home_score": 24,
           "market_favorite": "JAX",
           "market_spread": -3.5,
           "market_total": 54.5,
@@ -85490,10 +85572,10 @@
           "closing_favorite": null,
           "closing_spread": null,
           "closing_total": null,
-          "straight_up_winner": null,
-          "ats_winner": null,
-          "total_result": null,
-          "combined_points": null,
+          "straight_up_winner": "JAX",
+          "ats_winner": "JAX",
+          "total_result": "under",
+          "combined_points": 54,
           "market_snapshots": [
             {
               "favorite": "JAX",
@@ -85663,7 +85745,48 @@
           "opening_away_spread_price": -105,
           "opening_home_spread_price": -115,
           "opening_over_price": -110,
-          "opening_under_price": -110
+          "opening_under_price": -110,
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "result_sources": [
+            {
+              "provider": "NFL",
+              "url": "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+              "verified_at": "2026-12-28T20:00:06.535Z"
+            },
+            {
+              "provider": "Dallas Cowboys",
+              "url": "https://www.dallascowboys.com/news/game-recap-win-eludes-cowboys-30-24",
+              "verified_at": "2026-12-28T20:00:06.535Z"
+            }
+          ],
+          "went_to_overtime": false,
+          "grading_favorite": "JAX",
+          "grading_spread": -3.5,
+          "grading_total": 54.5,
+          "grading_provider": "DraftKings",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "grading_verified_at": "2026-12-28T20:00:06.839Z",
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+          "postgame_evidence": {
+            "provider": "NFL / official team recap",
+            "source_urls": [
+              "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+              "https://www.dallascowboys.com/news/game-recap-win-eludes-cowboys-30-24"
+            ],
+            "verified_at": "2026-12-28T20:00:06.535Z",
+            "frozen_forecast_evaluation": {
+              "board_path": "wto-sunday-projections-week16-20261227.json",
+              "board_captured_at": "2026-12-27T11:05:18.254Z",
+              "grades": {
+                "winner": "WIN",
+                "ats": "WIN",
+                "total": "LOSS"
+              }
+            }
+          },
+          "postgame_summary": "JAX won 30–24. The 54 points finished 0.5 below the last verified total of 54.5. WTO projected JAX 32, DAL 24.",
+          "prediction_grade": "Partially Accurate"
         },
         {
           "game_id": "2026-W16-NYG-DET",

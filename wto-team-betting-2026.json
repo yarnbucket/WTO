@@ -3,7 +3,7 @@
   "season": 2026,
   "title": "WTO Team Betting Tracker",
   "source_of_truth": "ff26-nfl-lines-2026.json",
-  "generated_at": "2026-12-27T23:04:01.455Z",
+  "generated_at": "2026-12-28T20:00:06.839Z",
   "methodology": {
     "ats": "Grade against the same complete recorded closing pair or last verified pregame snapshot as INFO. Favorite spreads are negative; pushes excluded from percentages; pick’em games excluded from favorite/underdog splits.",
     "totals": "The game Over/Under result is applied equally to both participating teams.",
@@ -5904,12 +5904,12 @@
       "name": "Dallas Cowboys",
       "straight_up": {
         "wins": 5,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "ats": {
         "wins": 5,
-        "losses": 9,
+        "losses": 10,
         "pushes": 0
       },
       "favorite_ats": {
@@ -5919,12 +5919,12 @@
       },
       "underdog_ats": {
         "wins": 2,
-        "losses": 3,
+        "losses": 4,
         "pushes": 0
       },
       "home_ats": {
         "wins": 3,
-        "losses": 4,
+        "losses": 5,
         "pushes": 0
       },
       "away_ats": {
@@ -5934,12 +5934,12 @@
       },
       "totals": {
         "overs": 10,
-        "unders": 4,
+        "unders": 5,
         "pushes": 0
       },
-      "points_for": 408,
-      "points_against": 417,
-      "final_games": 14,
+      "points_for": 432,
+      "points_against": 447,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-DAL-NYG",
@@ -6584,9 +6584,55 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-JAX-DAL",
+          "kickoff_et": "2026-12-27T20:20:00-05:00",
+          "status": "final",
+          "opening_favorite": "DAL",
+          "opening_spread": -2.5,
+          "opening_total": 51.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "JAX",
+          "grading_spread": -3.5,
+          "grading_total": 54.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "combined_points": 54,
+          "total_result": "under",
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "week": 16,
+          "opponent": "JAX",
+          "venue": "home",
+          "score_for": 24,
+          "score_against": 30,
+          "straight_up_result": "loss",
+          "market_role": "underdog",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": true,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -0.5,
+            "final_outcome": "DAL 24, JAX 30; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+            "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 29.1,
+      "average_points_for": 28.8,
       "average_points_against": 29.8
     },
     "DEN": {
@@ -10227,17 +10273,17 @@
       "team": "JAX",
       "name": "Jacksonville Jaguars",
       "straight_up": {
-        "wins": 10,
+        "wins": 11,
         "losses": 4,
         "ties": 0
       },
       "ats": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "pushes": 0
       },
       "favorite_ats": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "pushes": 0
       },
@@ -10252,18 +10298,18 @@
         "pushes": 0
       },
       "away_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 3,
         "pushes": 0
       },
       "totals": {
         "overs": 6,
-        "unders": 8,
+        "unders": 9,
         "pushes": 0
       },
-      "points_for": 376,
-      "points_against": 233,
-      "final_games": 14,
+      "points_for": 406,
+      "points_against": 257,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-CLE-JAX",
@@ -10908,21 +10954,67 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-JAX-DAL",
+          "kickoff_et": "2026-12-27T20:20:00-05:00",
+          "status": "final",
+          "opening_favorite": "DAL",
+          "opening_spread": -2.5,
+          "opening_total": 51.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "JAX",
+          "grading_spread": -3.5,
+          "grading_total": 54.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "combined_points": 54,
+          "total_result": "under",
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "week": 16,
+          "opponent": "DAL",
+          "venue": "away",
+          "score_for": 30,
+          "score_against": 24,
+          "straight_up_result": "win",
+          "market_role": "favorite",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": true,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -0.5,
+            "final_outcome": "JAX 30, DAL 24; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+            "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 26.9,
-      "average_points_against": 16.6
+      "average_points_for": 27.1,
+      "average_points_against": 17.1
     },
     "KC": {
       "team": "KC",
       "name": "Kansas City Chiefs",
       "straight_up": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "ties": 0
       },
       "ats": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "pushes": 1
       },
@@ -10932,12 +11024,12 @@
         "pushes": 0
       },
       "underdog_ats": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
         "pushes": 1
       },
       "home_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 2,
         "pushes": 0
       },
@@ -10948,12 +11040,12 @@
       },
       "totals": {
         "overs": 7,
-        "unders": 7,
+        "unders": 8,
         "pushes": 0
       },
-      "points_for": 338,
-      "points_against": 239,
-      "final_games": 14,
+      "points_for": 358,
+      "points_against": 248,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-DEN-KC",
@@ -11598,26 +11690,72 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-SF-KC",
+          "kickoff_et": "2026-12-27T16:25:00-05:00",
+          "status": "final",
+          "opening_favorite": "KC",
+          "opening_spread": -2.5,
+          "opening_total": 46.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "SF",
+          "grading_spread": -3,
+          "grading_total": 46.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "combined_points": 29,
+          "total_result": "under",
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "week": 16,
+          "opponent": "SF",
+          "venue": "home",
+          "score_for": 20,
+          "score_against": 9,
+          "straight_up_result": "win",
+          "market_role": "underdog",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": true,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -17.5,
+            "final_outcome": "KC 20, SF 9; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+            "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 24.1,
-      "average_points_against": 17.1
+      "average_points_for": 23.9,
+      "average_points_against": 16.5
     },
     "LV": {
       "team": "LV",
       "name": "Las Vegas Raiders",
       "straight_up": {
-        "wins": 5,
+        "wins": 6,
         "losses": 9,
         "ties": 0
       },
       "ats": {
-        "wins": 8,
+        "wins": 9,
         "losses": 6,
         "pushes": 0
       },
       "favorite_ats": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
         "pushes": 0
       },
@@ -11627,7 +11765,7 @@
         "pushes": 0
       },
       "home_ats": {
-        "wins": 4,
+        "wins": 5,
         "losses": 3,
         "pushes": 0
       },
@@ -11638,12 +11776,12 @@
       },
       "totals": {
         "overs": 10,
-        "unders": 4,
+        "unders": 5,
         "pushes": 0
       },
-      "points_for": 339,
-      "points_against": 412,
-      "final_games": 14,
+      "points_for": 355,
+      "points_against": 422,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-MIA-LV",
@@ -12288,10 +12426,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-TEN-LV",
+          "kickoff_et": "2026-12-27T16:05:00-05:00",
+          "status": "final",
+          "opening_favorite": "LV",
+          "opening_spread": -1.5,
+          "opening_total": 43.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "LV",
+          "grading_spread": -3,
+          "grading_total": 51.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "combined_points": 26,
+          "total_result": "under",
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "week": 16,
+          "opponent": "TEN",
+          "venue": "home",
+          "score_for": 16,
+          "score_against": 10,
+          "straight_up_result": "win",
+          "market_role": "favorite",
+          "ats_result": "win",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "favorite",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -25.5,
+            "final_outcome": "LV 16, TEN 10; win; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+            "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 24.2,
-      "average_points_against": 29.4
+      "average_points_for": 23.7,
+      "average_points_against": 28.1
     },
     "LAC": {
       "team": "LAC",
@@ -19612,17 +19796,17 @@
       "name": "San Francisco 49ers",
       "straight_up": {
         "wins": 13,
-        "losses": 1,
+        "losses": 2,
         "ties": 0
       },
       "ats": {
         "wins": 11,
-        "losses": 3,
+        "losses": 4,
         "pushes": 0
       },
       "favorite_ats": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "pushes": 0
       },
       "underdog_ats": {
@@ -19637,17 +19821,17 @@
       },
       "away_ats": {
         "wins": 5,
-        "losses": 1,
+        "losses": 2,
         "pushes": 0
       },
       "totals": {
         "overs": 7,
-        "unders": 6,
+        "unders": 7,
         "pushes": 1
       },
-      "points_for": 427,
-      "points_against": 279,
-      "final_games": 14,
+      "points_for": 436,
+      "points_against": 299,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-SF-LAR",
@@ -20292,9 +20476,55 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-SF-KC",
+          "kickoff_et": "2026-12-27T16:25:00-05:00",
+          "status": "final",
+          "opening_favorite": "KC",
+          "opening_spread": -2.5,
+          "opening_total": 46.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "SF",
+          "grading_spread": -3,
+          "grading_total": 46.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "combined_points": 29,
+          "total_result": "under",
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "week": 16,
+          "opponent": "KC",
+          "venue": "away",
+          "score_for": 9,
+          "score_against": 20,
+          "straight_up_result": "loss",
+          "market_role": "favorite",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "favorite",
+            "favorite_flipped": true,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -17.5,
+            "final_outcome": "SF 9, KC 20; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+            "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 30.5,
+      "average_points_for": 29.1,
       "average_points_against": 19.9
     },
     "SEA": {
@@ -21774,12 +22004,12 @@
       "name": "Tennessee Titans",
       "straight_up": {
         "wins": 3,
-        "losses": 11,
+        "losses": 12,
         "ties": 0
       },
       "ats": {
         "wins": 7,
-        "losses": 7,
+        "losses": 8,
         "pushes": 0
       },
       "favorite_ats": {
@@ -21789,7 +22019,7 @@
       },
       "underdog_ats": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "pushes": 0
       },
       "home_ats": {
@@ -21799,17 +22029,17 @@
       },
       "away_ats": {
         "wins": 4,
-        "losses": 3,
+        "losses": 4,
         "pushes": 0
       },
       "totals": {
         "overs": 9,
-        "unders": 5,
+        "unders": 6,
         "pushes": 0
       },
-      "points_for": 288,
-      "points_against": 392,
-      "final_games": 14,
+      "points_for": 298,
+      "points_against": 408,
+      "final_games": 15,
       "games": [
         {
           "game_id": "2026-W01-NYJ-TEN",
@@ -22454,10 +22684,56 @@
             "opening_verified_at": null,
             "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
           }
+        },
+        {
+          "game_id": "2026-W16-TEN-LV",
+          "kickoff_et": "2026-12-27T16:05:00-05:00",
+          "status": "final",
+          "opening_favorite": "LV",
+          "opening_spread": -1.5,
+          "opening_total": 43.5,
+          "closing_favorite": null,
+          "closing_spread": null,
+          "closing_total": null,
+          "grading_favorite": "LV",
+          "grading_spread": -3,
+          "grading_total": 51.5,
+          "grading_line_type": "latest_verified_pregame_snapshot",
+          "grading_market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "combined_points": 26,
+          "total_result": "under",
+          "verified_at": "2026-12-28T20:00:06.535Z",
+          "week": 16,
+          "opponent": "LV",
+          "venue": "away",
+          "score_for": 10,
+          "score_against": 16,
+          "straight_up_result": "loss",
+          "market_role": "underdog",
+          "ats_result": "loss",
+          "overtime": false,
+          "scorigami": false,
+          "expected_vs_final": {
+            "opening_role": "underdog",
+            "closing_role": null,
+            "grading_role": "underdog",
+            "favorite_flipped": false,
+            "spread_movement_points": null,
+            "ats_margin": null,
+            "points_vs_grading_total": -25.5,
+            "final_outcome": "TEN 10, LV 16; loss; under",
+            "interpretation": "Last Verified pregame market; confirmed closing market unavailable.",
+            "verified_causes": [],
+            "evidence_note": "Final score and betting grade derived from the season ledger.",
+            "opening_provider": "DraftKings via ESPN",
+            "opening_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+            "opening_verified_at": "2026-12-27T11:01:54.482677722Z",
+            "market_comparison_note": "Opening, closing and grading records retain their own providers and line types."
+          }
         }
       ],
-      "average_points_for": 20.6,
-      "average_points_against": 28
+      "average_points_for": 19.9,
+      "average_points_against": 27.2
     },
     "WAS": {
       "team": "WAS",

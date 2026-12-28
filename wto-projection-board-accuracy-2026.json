@@ -1357,6 +1357,416 @@
         }
       ],
       "revision_reason": "New verified finals"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "scope": "Sunday slate",
+      "date": "2026-12-27",
+      "board_path": "wto-sunday-projections-week16-20261227.json",
+      "board_sha256": "80cb9e6423a776cf9d6e481630e3a04d0e97255449652dec3a2bc362ba4b22d0",
+      "board_captured_at": "2026-12-27T11:05:18.254Z",
+      "graded_at": "2026-12-28T20:00:07.548Z",
+      "final_count": 9,
+      "games_count": 9,
+      "records": {
+        "winner": {
+          "wins": 4,
+          "losses": 3,
+          "pushes": 0,
+          "no_picks": 2,
+          "pending": 0,
+          "win_pct": 57.1
+        },
+        "ats": {
+          "wins": 4,
+          "losses": 3,
+          "pushes": 1,
+          "no_picks": 1,
+          "pending": 0,
+          "win_pct": 57.1
+        },
+        "total": {
+          "wins": 3,
+          "losses": 6,
+          "pushes": 0,
+          "no_picks": 0,
+          "pending": 0,
+          "win_pct": 33.3
+        }
+      },
+      "games": [
+        {
+          "game_id": "2026-W16-ARI-NO",
+          "calls": {
+            "winner": "NO",
+            "ats": "PUSH",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "NO",
+            "spread": -7,
+            "total": 44.5,
+            "away_spread_price": -105,
+            "home_spread_price": -114,
+            "over_price": -113,
+            "under_price": -106,
+            "away_moneyline": 278,
+            "home_moneyline": -346
+          },
+          "final": {
+            "away_score": 16,
+            "home_score": 41,
+            "verified_at": "2026-12-27T23:04:00.806+00:00",
+            "result_sources": [
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873148",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              },
+              {
+                "provider": "NFL",
+                "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "NO PICK",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W16-CAR-PIT",
+          "calls": {
+            "winner": null,
+            "ats": "PIT +2.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "CAR",
+            "spread": -2.5,
+            "total": 42.5,
+            "away_spread_price": -118,
+            "home_spread_price": -101,
+            "over_price": -119,
+            "under_price": -101,
+            "away_moneyline": -150,
+            "home_moneyline": 127
+          },
+          "final": {
+            "away_score": 16,
+            "home_score": 6,
+            "verified_at": "2026-12-27T23:04:00.806+00:00",
+            "result_sources": [
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873144",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              },
+              {
+                "provider": "NFL",
+                "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "NO PICK",
+            "ats": "LOSS",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W16-CLE-BAL",
+          "calls": {
+            "winner": "CLE",
+            "ats": "CLE +3",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "BAL",
+            "spread": -3,
+            "total": 41.5,
+            "away_spread_price": -110,
+            "home_spread_price": -110,
+            "over_price": -111,
+            "under_price": -108,
+            "away_moneyline": 131,
+            "home_moneyline": -155
+          },
+          "final": {
+            "away_score": 20,
+            "home_score": 23,
+            "verified_at": "2026-12-27T23:04:00.806+00:00",
+            "result_sources": [
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873149",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              },
+              {
+                "provider": "NFL",
+                "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "LOSS",
+            "ats": "PUSH",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W16-LAC-MIA",
+          "calls": {
+            "winner": null,
+            "ats": "MIA +4.5",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "LAC",
+            "spread": -4.5,
+            "total": 42.5,
+            "away_spread_price": -105,
+            "home_spread_price": -114,
+            "over_price": -105,
+            "under_price": -114,
+            "away_moneyline": -210,
+            "home_moneyline": 175
+          },
+          "final": {
+            "away_score": 22,
+            "home_score": 20,
+            "verified_at": "2026-12-27T23:04:00.806+00:00",
+            "result_sources": [
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873150",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              },
+              {
+                "provider": "NFL",
+                "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "NO PICK",
+            "ats": "WIN",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W16-NE-NYJ",
+          "calls": {
+            "winner": "NE",
+            "ats": "NE +2.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "NYJ",
+            "spread": -2.5,
+            "total": 40.5,
+            "away_spread_price": -106,
+            "home_spread_price": -113,
+            "over_price": -114,
+            "under_price": -105,
+            "away_moneyline": 118,
+            "home_moneyline": -139
+          },
+          "final": {
+            "away_score": 0,
+            "home_score": 34,
+            "verified_at": "2026-12-27T23:04:00.806+00:00",
+            "result_sources": [
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873151",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              },
+              {
+                "provider": "NFL",
+                "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "LOSS",
+            "ats": "LOSS",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W16-TB-ATL",
+          "calls": {
+            "winner": "TB",
+            "ats": "ATL +3.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "TB",
+            "spread": -3.5,
+            "total": 40.5,
+            "away_spread_price": -104,
+            "home_spread_price": -115,
+            "over_price": -117,
+            "under_price": -102,
+            "away_moneyline": -181,
+            "home_moneyline": 152
+          },
+          "final": {
+            "away_score": 26,
+            "home_score": 9,
+            "verified_at": "2026-12-27T23:04:00.806+00:00",
+            "result_sources": [
+              {
+                "provider": "ESPN",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873146",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              },
+              {
+                "provider": "NFL",
+                "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-27T23:04:00.806+00:00"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "LOSS",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W16-TEN-LV",
+          "calls": {
+            "winner": "LV",
+            "ats": "LV -3",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "LV",
+            "spread": -3,
+            "total": 51.5,
+            "away_spread_price": -112,
+            "home_spread_price": -107,
+            "over_price": -118,
+            "under_price": -102,
+            "away_moneyline": 133,
+            "home_moneyline": -157
+          },
+          "final": {
+            "away_score": 10,
+            "home_score": 16,
+            "verified_at": "2026-12-28T20:00:06.535Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-28T20:00:06.535Z"
+              },
+              {
+                "provider": "Las Vegas Raiders",
+                "url": "https://www.raiders.com/news/game-recap-raiders-start-fast-finish-strong-to-defeat-titans-in-home-finale",
+                "verified_at": "2026-12-28T20:00:06.535Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "WIN",
+            "total": "LOSS"
+          }
+        },
+        {
+          "game_id": "2026-W16-SF-KC",
+          "calls": {
+            "winner": "SF",
+            "ats": "KC +3",
+            "total": "UNDER"
+          },
+          "market": {
+            "favorite": "SF",
+            "spread": -3,
+            "total": 46.5,
+            "away_spread_price": -102,
+            "home_spread_price": -118,
+            "over_price": -119,
+            "under_price": -101,
+            "away_moneyline": -156,
+            "home_moneyline": 132
+          },
+          "final": {
+            "away_score": 9,
+            "home_score": 20,
+            "verified_at": "2026-12-28T20:00:06.535Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-28T20:00:06.535Z"
+              },
+              {
+                "provider": "Kansas City Chiefs",
+                "url": "https://www.chiefs.com/news/chiefs-defeat-49ers-20-9-for-10th-victory-of-the-season",
+                "verified_at": "2026-12-28T20:00:06.535Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "LOSS",
+            "ats": "WIN",
+            "total": "WIN"
+          }
+        },
+        {
+          "game_id": "2026-W16-JAX-DAL",
+          "calls": {
+            "winner": "JAX",
+            "ats": "JAX -3.5",
+            "total": "OVER"
+          },
+          "market": {
+            "favorite": "JAX",
+            "spread": -3.5,
+            "total": 54.5,
+            "away_spread_price": -101,
+            "home_spread_price": -118,
+            "over_price": -111,
+            "under_price": -108,
+            "away_moneyline": -182,
+            "home_moneyline": 153
+          },
+          "final": {
+            "away_score": 30,
+            "home_score": 24,
+            "verified_at": "2026-12-28T20:00:06.535Z",
+            "result_sources": [
+              {
+                "provider": "NFL",
+                "url": "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+                "verified_at": "2026-12-28T20:00:06.535Z"
+              },
+              {
+                "provider": "Dallas Cowboys",
+                "url": "https://www.dallascowboys.com/news/game-recap-win-eludes-cowboys-30-24",
+                "verified_at": "2026-12-28T20:00:06.535Z"
+              }
+            ]
+          },
+          "grades": {
+            "winner": "WIN",
+            "ats": "WIN",
+            "total": "LOSS"
+          }
+        }
+      ],
+      "revision_reason": "New verified finals"
     }
   ]
 }
