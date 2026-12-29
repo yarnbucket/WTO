@@ -4,8 +4,11 @@ import test from 'node:test';
 import vm from 'node:vm';
 const read = name => readFileSync(new URL('../'+name,import.meta.url),'utf8');
 const page = read('index.html'), history=JSON.parse(read('wto-player-leaders-2026.json'));
-function setup(){
+function setup(throughWeek=15){
   const stats=structuredClone(history);
+  for(const key of ['snapshots','league_position_snapshots','conference_position_snapshots']){
+    stats[key]=stats[key].filter(s=>s.through_week<=throughWeek);
+  }
   const data={16:Array.from({length:16},(_,i)=>({id:'game'+i,status:i===15?'scheduled':'final',awayScore:i===15?null:i,homeScore:i===15?null:14}))};
   const source=stats.league_position_snapshots.find(s=>s.through_week===15),last=stats.conference_position_snapshots.find(s=>s.through_week===15);
   const week=stats.snapshots.find(s=>s.through_week===15);
@@ -40,10 +43,13 @@ test('A missing row, corrected score, ID mismatch or last final invalidates prov
   }
 });
 test('A completed snapshot supersedes the partial entry',()=>{
- const ctx=setup();
- for(const a of [ctx.playerLeaderSnapshots,ctx.leaguePositionLeaderSnapshots]){
-  a.push({...a.find(r=>r.through_week===15),through_week:16});
+ const ctx=setup(16);
+ for(const scope of ['LEAGUE','CONFERENCE_AFC','CONFERENCE_NFC']){
+  assert.equal(ctx.playerScopeLeaders(scope,16).preview,undefined);
+  const table=ctx.conferenceTopPlayersHtml(scope,16);
+  assert.match(table,/through Week 16/);
+  assert.equal((table.match(/<tbody>/g)||[]).length,4);
+  assert.equal((table.match(/<tr>/g)||[]).length,24);
+  assert.doesNotMatch(table,/Preview QB|pending/);
  }
- assert.equal(ctx.playerScopeLeaders('LEAGUE',16).preview,undefined);
- assert.match(ctx.conferenceTopPlayersHtml('LEAGUE',16),/through Week 16/);
 });

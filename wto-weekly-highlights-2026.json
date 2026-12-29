@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "season": 2026,
-  "updated_at": "2026-11-03T15:06:17.577789+00:00",
+  "updated_at": "2026-12-29T23:31:06.631Z",
   "methodology": "Weekly individual game statistics, not cumulative season totals; top five QB by gross passing yards, RB by rushing yards, WR and TE separately by receiving yards. Positions verified using ESPN 2026 rosters/athlete profiles. Upsets are outright wins by underdogs using stored verified closing markets or separately identified Last Verified grading markets; ties, pick-em, favorite wins and cover-only results excluded. Market gaps disclosed. Recaps reuse saved verified box scores without claiming unsupported causes.",
   "weeks": [
     {
@@ -378,7 +378,7 @@
           "provider": "PFF",
           "market_as_of": null,
           "market_verified_at": "2026-09-15T05:57:25-04:00",
-          "summary": "NYG won 28\u201320; its offense gained 394 yards against DAL, compared with 244 the other way.",
+          "summary": "NYG won 28–20; its offense gained 394 yards against DAL, compared with 244 the other way.",
           "source_urls": [
             "https://www.pff.com/nfl/scores/2026/1/dallas-cowboys_at_new-york-giants_30608",
             "https://www.espn.com/nfl/schedule",
@@ -1301,7 +1301,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": null,
           "market_verified_at": "2026-10-11T10:09:17.981682+00:00",
-          "summary": "CLE won 21\u201318; its offense gained 259 yards against CAR, compared with 360 the other way.",
+          "summary": "CLE won 21–18; its offense gained 259 yards against CAR, compared with 360 the other way.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872949",
             "https://www.reuters.com/sports/nfl-roundup-marcus-mariota-commanders-stun-seahawks--flm-2026-09-28/",
@@ -1320,7 +1320,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": null,
           "market_verified_at": "2026-10-11T10:09:17.981682+00:00",
-          "summary": "IND won 19\u201317; its offense gained 300 yards against HOU, compared with 223 the other way.",
+          "summary": "IND won 19–17; its offense gained 300 yards against HOU, compared with 223 the other way.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872951",
             "https://www.reuters.com/sports/nfl-roundup-marcus-mariota-commanders-stun-seahawks--flm-2026-09-28/",
@@ -1705,7 +1705,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": null,
           "market_verified_at": "2026-10-11T10:08:37.440332+00:00",
-          "summary": "Maye delivered late; Buffalo couldn\u2019t finish defensively.",
+          "summary": "Maye delivered late; Buffalo couldn’t finish defensively.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872971",
             "https://www.cbssports.com/nfl/scoreboard/2026/regular/4/",
@@ -1724,7 +1724,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": null,
           "market_verified_at": "2026-10-11T10:08:37.440332+00:00",
-          "summary": "McMillan exposed Detroit\u2019s coverage; Carolina finished drives better.",
+          "summary": "McMillan exposed Detroit’s coverage; Carolina finished drives better.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872978",
             "https://www.cbssports.com/nfl/scoreboard/2026/regular/4/",
@@ -1743,7 +1743,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": null,
           "market_verified_at": "2026-10-11T10:08:37.440332+00:00",
-          "summary": "Lamb overwhelmed Houston\u2019s coverage; Dallas scored repeatedly after halftime.",
+          "summary": "Lamb overwhelmed Houston’s coverage; Dallas scored repeatedly after halftime.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872967",
             "https://www.cbssports.com/nfl/scoreboard/2026/regular/4/",
@@ -1762,7 +1762,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": null,
           "market_verified_at": "2026-10-11T10:08:37.440332+00:00",
-          "summary": "Banks ended Arizona\u2019s comeback with a decisive interception return.",
+          "summary": "Banks ended Arizona’s comeback with a decisive interception return.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872966",
             "https://www.cbssports.com/nfl/scoreboard/2026/regular/4/",
@@ -2733,7 +2733,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": "2026-10-15T16:04:18.879456+00:00",
           "market_verified_at": "2026-10-20T04:13:07.836439+00:00",
-          "summary": "Arizona won on Chad Ryland\u2019s sixth field goal, a 43-yarder as time expired.",
+          "summary": "Arizona won on Chad Ryland’s sixth field goal, a 43-yarder as time expired.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873004",
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261018&limit=100",
@@ -2752,7 +2752,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": "2026-10-15T16:04:18.836830+00:00",
           "market_verified_at": "2026-10-20T04:13:07.836439+00:00",
-          "summary": "Tennessee\u2019s blocked-punt return touchdown and three takeaways helped overcome a 399\u2013186 deficit in total yards.",
+          "summary": "Tennessee’s blocked-punt return touchdown and three takeaways helped overcome a 399–186 deficit in total yards.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873003",
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261018&limit=100",
@@ -2771,7 +2771,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": "2026-10-15T16:04:15.308916+00:00",
           "market_verified_at": "2026-10-20T04:13:07.836439+00:00",
-          "summary": "Cleveland won on Andre Szmyt\u2019s 37-yard field goal after holding Baltimore to 235 yards.",
+          "summary": "Cleveland won on Andre Szmyt’s 37-yard field goal after holding Baltimore to 235 yards.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872997",
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261018&limit=100",
@@ -2790,7 +2790,7 @@
           "provider": "DraftKings via ESPN",
           "market_as_of": "2026-10-15T16:04:15.236070+00:00",
           "market_verified_at": "2026-10-20T04:13:07.836439+00:00",
-          "summary": "Houston won on Ka\u2019imi Fairbairn\u2019s 49-yard field goal after C.J.",
+          "summary": "Houston won on Ka’imi Fairbairn’s 49-yard field goal after C.J.",
           "source_urls": [
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872996",
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261018&limit=100",
@@ -3027,7 +3027,7 @@
               "rushingAttempts": 29,
               "rushingYards": 116,
               "rushingTouchdowns": 0,
-              "yards_per_carry": 4.0
+              "yards_per_carry": 4
             },
             "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873020",
             "verified_at": "2026-10-27T10:07:23.596188+00:00",
@@ -3271,7 +3271,7 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261025&limit=1000",
             "https://www.nfl.com/schedules/2026/by-week/week-7"
           ],
-          "recap": "NYG won 27\u201321 after it posted a 3-3 red-zone line to the opponent\u2019s 2-2 and ran for 188 yards at 5.53 per carry against 84 yards at 3.36."
+          "recap": "NYG won 27–21 after it posted a 3-3 red-zone line to the opponent’s 2-2 and ran for 188 yards at 5.53 per carry against 84 yards at 3.36."
         },
         {
           "game_id": "2026-W07-MIA-NYJ",
@@ -3290,17 +3290,17 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261025&limit=1000",
             "https://www.nfl.com/schedules/2026/by-week/week-7"
           ],
-          "recap": "MIA won 28\u201325 after it won the turnover margin 1\u20130 and posted a 3-3 red-zone line to the opponent\u2019s 3-4."
+          "recap": "MIA won 28–25 after it won the turnover margin 1–0 and posted a 3-3 red-zone line to the opponent’s 3-4."
         },
         {
           "game_id": "2026-W07-TB-CAR",
           "winner": "TB",
           "loser": "CAR",
           "score": "TB 43, CAR 13",
-          "underdog_points": 3.0,
+          "underdog_points": 3,
           "market_label": "Last Verified",
           "favorite": "CAR",
-          "favorite_spread": -3.0,
+          "favorite_spread": -3,
           "provider": "DraftKings via ESPN",
           "market_as_of": "2026-10-25T11:09:47.754076+00:00",
           "verified_at": "2026-10-27T10:27:16.975305+00:00",
@@ -3309,7 +3309,7 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261025&limit=1000",
             "https://www.nfl.com/schedules/2026/by-week/week-7"
           ],
-          "recap": "TB won 43\u201313 after it won the turnover margin 4\u20130 and posted a 3-4 red-zone line to the opponent\u2019s 1-2."
+          "recap": "TB won 43–13 after it won the turnover margin 4–0 and posted a 3-4 red-zone line to the opponent’s 1-2."
         },
         {
           "game_id": "2026-W07-SF-ATL",
@@ -3328,7 +3328,7 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261025&limit=1000",
             "https://www.nfl.com/schedules/2026/by-week/week-7"
           ],
-          "recap": "ATL won 29\u201320 after it won the turnover margin 4\u20130 and posted a 2-5 red-zone line to the opponent\u2019s 2-2."
+          "recap": "ATL won 29–20 after it won the turnover margin 4–0 and posted a 2-5 red-zone line to the opponent’s 2-2."
         }
       ],
       "upset_market_unavailable_game_ids": [],
@@ -3767,10 +3767,10 @@
           "winner": "ARI",
           "loser": "DAL",
           "score": "ARI 33, DAL 30",
-          "underdog_points": 7.0,
+          "underdog_points": 7,
           "market_label": "Last Verified",
           "favorite": "DAL",
-          "favorite_spread": -7.0,
+          "favorite_spread": -7,
           "provider": "DraftKings via ESPN",
           "market_as_of": "2026-11-01T11:48:31.995544+00:00",
           "verified_at": "2026-11-03T15:06:17.577789+00:00",
@@ -3778,17 +3778,17 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873024",
             "https://www.nfl.com/schedules/2026/by-week/week-8"
           ],
-          "recap": "ARI won after gaining 467 yards to DAL's 261; turnover counts were 2\u20130."
+          "recap": "ARI won after gaining 467 yards to DAL's 261; turnover counts were 2–0."
         },
         {
           "game_id": "2026-W08-CHI-SEA",
           "winner": "CHI",
           "loser": "SEA",
           "score": "CHI 34, SEA 17",
-          "underdog_points": 3.0,
+          "underdog_points": 3,
           "market_label": "Last Verified",
           "favorite": "SEA",
-          "favorite_spread": -3.0,
+          "favorite_spread": -3,
           "provider": "DraftKings via ESPN",
           "market_as_of": "2026-10-29T15:58:05.341926+00:00",
           "verified_at": "2026-11-03T15:06:17.577789+00:00",
@@ -3796,7 +3796,7 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873036",
             "https://www.nfl.com/schedules/2026/by-week/week-8"
           ],
-          "recap": "CHI won after gaining 363 yards to SEA's 252; turnover counts were 1\u20131."
+          "recap": "CHI won after gaining 363 yards to SEA's 252; turnover counts were 1–1."
         },
         {
           "game_id": "2026-W08-LV-NYJ",
@@ -3814,7 +3814,7 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873029",
             "https://www.nfl.com/schedules/2026/by-week/week-8"
           ],
-          "recap": "LV won after gaining 333 yards to NYJ's 439; turnover counts were 0\u20131."
+          "recap": "LV won after gaining 333 yards to NYJ's 439; turnover counts were 0–1."
         },
         {
           "game_id": "2026-W08-KC-DEN",
@@ -3832,7 +3832,7 @@
             "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873033",
             "https://www.nfl.com/schedules/2026/by-week/week-8"
           ],
-          "recap": "DEN won after gaining 294 yards to KC's 399; turnover counts were 0\u20130."
+          "recap": "DEN won after gaining 294 yards to KC's 399; turnover counts were 0–0."
         }
       ],
       "upset_market_unavailable_game_ids": [],
@@ -3978,43 +3978,1017 @@
     },
     {
       "week": 15,
-      "status": "in_progress",
+      "status": "final",
       "scheduled_games": 16,
-      "final_games": 0,
+      "final_games": 16,
       "player_coverage": {
-        "verified_box_scores": 0,
+        "games_expected": 16,
+        "games_verified": 16,
+        "complete": true,
         "missing_game_ids": []
       },
       "players": {
-        "QB": [],
-        "RB": [],
-        "WR": [],
-        "TE": []
+        "QB": [
+          {
+            "player_id": "4431611",
+            "player": "Caleb Williams",
+            "team": "CHI",
+            "position": "QB",
+            "game_id": "2026-W15-CHI-BUF",
+            "stats": {
+              "passingYards": 391,
+              "passingTouchdowns": 1,
+              "interceptions": 0,
+              "completions": 26,
+              "passingAttempts": 36,
+              "completion_pct": 72.2
+            },
+            "source_url": "https://static.www.nfl.com/image/upload/v1797755120/gamecenter/ac603d57-4feb-11f1-abca-2c54536568a9.pdf",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "4685720",
+            "player": "Bryce Young",
+            "team": "CAR",
+            "position": "QB",
+            "game_id": "2026-W15-CIN-CAR",
+            "stats": {
+              "passingYards": 340,
+              "passingTouchdowns": 4,
+              "interceptions": 0,
+              "completions": 23,
+              "passingAttempts": 31,
+              "completion_pct": 74.2
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873129",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "4361741",
+            "player": "Brock Purdy",
+            "team": "SF",
+            "position": "QB",
+            "game_id": "2026-W15-SF-LAC",
+            "stats": {
+              "passingYards": 327,
+              "passingTouchdowns": 3,
+              "interceptions": 1,
+              "completions": 24,
+              "passingAttempts": 33,
+              "completion_pct": 72.7
+            },
+            "source_url": "https://static.www.nfl.com/image/upload/v1797582319/gamecenter/ac413e34-4feb-11f1-abca-2c54536568a9.pdf",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "4426338",
+            "player": "Bo Nix",
+            "team": "DEN",
+            "position": "QB",
+            "game_id": "2026-W15-DEN-LV",
+            "stats": {
+              "passingYards": 326,
+              "passingTouchdowns": 3,
+              "interceptions": 2,
+              "completions": 30,
+              "passingAttempts": 42,
+              "completion_pct": 71.4
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873137",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "14012",
+            "player": "Andy Dalton",
+            "team": "ATL",
+            "position": "QB",
+            "game_id": "2026-W15-ATL-WAS",
+            "stats": {
+              "passingYards": 309,
+              "passingTouchdowns": 3,
+              "interceptions": 1,
+              "completions": 24,
+              "passingAttempts": 37,
+              "completion_pct": 64.9
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873127",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 5
+          }
+        ],
+        "RB": [
+          {
+            "player_id": "4429096",
+            "player": "Blake Corum",
+            "team": "LAR",
+            "position": "RB",
+            "game_id": "2026-W15-DAL-LAR",
+            "stats": {
+              "rushingYards": 149,
+              "rushingAttempts": 27,
+              "rushingTouchdowns": 1,
+              "yards_per_carry": 5.5
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873136",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "3916148",
+            "player": "Tony Pollard",
+            "team": "TEN",
+            "position": "RB",
+            "game_id": "2026-W15-IND-TEN",
+            "stats": {
+              "rushingYards": 143,
+              "rushingAttempts": 25,
+              "rushingTouchdowns": 0,
+              "yards_per_carry": 5.7
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873131",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "4429795",
+            "player": "Jahmyr Gibbs",
+            "team": "DET",
+            "position": "RB",
+            "game_id": "2026-W15-DET-MIN",
+            "stats": {
+              "rushingYards": 133,
+              "rushingAttempts": 26,
+              "rushingTouchdowns": 2,
+              "yards_per_carry": 5.1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873138",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "4696981",
+            "player": "Cam Skattebo",
+            "team": "NYG",
+            "position": "RB",
+            "game_id": "2026-W15-CLE-NYG",
+            "stats": {
+              "rushingYards": 117,
+              "rushingAttempts": 18,
+              "rushingTouchdowns": 1,
+              "yards_per_carry": 6.5
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873130",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "4379399",
+            "player": "James Cook",
+            "team": "BUF",
+            "position": "RB",
+            "game_id": "2026-W15-CHI-BUF",
+            "stats": {
+              "rushingYards": 115,
+              "rushingAttempts": 20,
+              "rushingTouchdowns": 0,
+              "yards_per_carry": 5.8
+            },
+            "source_url": "https://static.www.nfl.com/image/upload/v1797755120/gamecenter/ac603d57-4feb-11f1-abca-2c54536568a9.pdf",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 5
+          }
+        ],
+        "WR": [
+          {
+            "player_id": "4685472",
+            "player": "Tetairoa McMillan",
+            "team": "CAR",
+            "position": "WR",
+            "game_id": "2026-W15-CIN-CAR",
+            "stats": {
+              "receivingYards": 171,
+              "receptions": 5,
+              "receivingTouchdowns": 2
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873129",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "4373678",
+            "player": "Khalil Shakir",
+            "team": "BUF",
+            "position": "WR",
+            "game_id": "2026-W15-CHI-BUF",
+            "stats": {
+              "receivingYards": 130,
+              "receptions": 5,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://static.www.nfl.com/image/upload/v1797755120/gamecenter/ac603d57-4feb-11f1-abca-2c54536568a9.pdf",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "4362628",
+            "player": "Ja'Marr Chase",
+            "team": "CIN",
+            "position": "WR",
+            "game_id": "2026-W15-CIN-CAR",
+            "stats": {
+              "receivingYards": 121,
+              "receptions": 9,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873129",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "3915416",
+            "player": "DJ Moore",
+            "team": "BUF",
+            "position": "WR",
+            "game_id": "2026-W15-CHI-BUF",
+            "stats": {
+              "receivingYards": 113,
+              "receptions": 6,
+              "receivingTouchdowns": 2
+            },
+            "source_url": "https://static.www.nfl.com/image/upload/v1797755120/gamecenter/ac603d57-4feb-11f1-abca-2c54536568a9.pdf",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "16737",
+            "player": "Mike Evans",
+            "team": "SF",
+            "position": "WR",
+            "game_id": "2026-W15-SF-LAC",
+            "stats": {
+              "receivingYards": 106,
+              "receptions": 5,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://static.www.nfl.com/image/upload/v1797582319/gamecenter/ac413e34-4feb-11f1-abca-2c54536568a9.pdf",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 5
+          }
+        ],
+        "TE": [
+          {
+            "player_id": "5083076",
+            "player": "Harold Fannin Jr.",
+            "team": "CLE",
+            "position": "TE",
+            "game_id": "2026-W15-CLE-NYG",
+            "stats": {
+              "receivingYards": 114,
+              "receptions": 7,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873130",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "4432665",
+            "player": "Brock Bowers",
+            "team": "LV",
+            "position": "TE",
+            "game_id": "2026-W15-DEN-LV",
+            "stats": {
+              "receivingYards": 110,
+              "receptions": 9,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873137",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "4831959",
+            "player": "Eli Raridon",
+            "team": "NE",
+            "position": "TE",
+            "game_id": "2026-W15-NE-KC",
+            "stats": {
+              "receivingYards": 75,
+              "receptions": 3,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://static.www.nfl.com/image/upload/v1797927921/gamecenter/ac7f6aff-4feb-11f1-abca-2c54536568a9.pdf#page=4",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "4242557",
+            "player": "Colby Parkinson",
+            "team": "LAR",
+            "position": "TE",
+            "game_id": "2026-W15-DAL-LAR",
+            "stats": {
+              "receivingYards": 71,
+              "receptions": 8,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873136",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "4361307",
+            "player": "Trey McBride",
+            "team": "ARI",
+            "position": "TE",
+            "game_id": "2026-W15-NYJ-ARI",
+            "stats": {
+              "receivingYards": 71,
+              "receptions": 6,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873135",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          }
+        ]
       },
-      "upsets": [],
+      "upsets": [
+        {
+          "game_id": "2026-W15-NE-KC",
+          "winner": "NE",
+          "favorite": "KC",
+          "underdog_spread": 11.5,
+          "winner_score": 23,
+          "loser_score": 20,
+          "line_type": "closing",
+          "provider": "DraftKings via ESPN",
+          "market_as_of": null,
+          "market_verified_at": "2026-12-27T23:04:00.806+00:00",
+          "summary": "NE won by 3 points in a game with 43 total points.",
+          "source_urls": [
+            "https://static.www.nfl.com/image/upload/v1797927921/gamecenter/ac7f6aff-4feb-11f1-abca-2c54536568a9.pdf#page=4",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873139"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        },
+        {
+          "game_id": "2026-W15-NO-TB",
+          "winner": "NO",
+          "favorite": "TB",
+          "underdog_spread": 6.5,
+          "winner_score": 32,
+          "loser_score": 20,
+          "line_type": "closing",
+          "provider": "DraftKings via ESPN",
+          "market_as_of": null,
+          "market_verified_at": "2026-12-27T23:04:00.806+00:00",
+          "summary": "NO won by 12 points in a game with 52 total points.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873134",
+            "https://www.nfl.com/schedules/2026/by-week/week-15"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        },
+        {
+          "game_id": "2026-W15-ATL-WAS",
+          "winner": "ATL",
+          "favorite": "WAS",
+          "underdog_spread": 5.5,
+          "winner_score": 22,
+          "loser_score": 21,
+          "line_type": "closing",
+          "provider": "DraftKings via ESPN",
+          "market_as_of": null,
+          "market_verified_at": "2026-12-27T23:04:00.806+00:00",
+          "summary": "ATL won by 1 points in a game with 43 total points.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873127",
+            "https://www.nfl.com/schedules/2026/by-week/week-15"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        },
+        {
+          "game_id": "2026-W15-CIN-CAR",
+          "winner": "CAR",
+          "favorite": "CIN",
+          "underdog_spread": 3.5,
+          "winner_score": 45,
+          "loser_score": 20,
+          "line_type": "closing",
+          "provider": "DraftKings via ESPN",
+          "market_as_of": null,
+          "market_verified_at": "2026-12-27T23:04:00.806+00:00",
+          "summary": "CAR won by 25 points in a game with 65 total points.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873129",
+            "https://www.nfl.com/schedules/2026/by-week/week-15"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        },
+        {
+          "game_id": "2026-W15-DET-MIN",
+          "winner": "DET",
+          "favorite": "MIN",
+          "underdog_spread": 3.5,
+          "winner_score": 27,
+          "loser_score": 24,
+          "line_type": "closing",
+          "provider": "DraftKings via ESPN",
+          "market_as_of": null,
+          "market_verified_at": "2026-12-27T23:04:00.806+00:00",
+          "summary": "DET won by 3 points in a game with 51 total points.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873138",
+            "https://www.nfl.com/schedules/2026/by-week/week-15"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        },
+        {
+          "game_id": "2026-W15-JAX-HOU",
+          "winner": "JAX",
+          "favorite": "HOU",
+          "underdog_spread": 3.5,
+          "winner_score": 16,
+          "loser_score": 10,
+          "line_type": "closing",
+          "provider": "DraftKings via ESPN",
+          "market_as_of": null,
+          "market_verified_at": "2026-12-27T23:04:00.806+00:00",
+          "summary": "JAX won by 6 points in a game with 26 total points.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873132",
+            "https://www.nfl.com/schedules/2026/by-week/week-15"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        }
+      ],
       "upset_market_unavailable_game_ids": [],
-      "source_urls": [],
-      "verified_at": null
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv"
+      ],
+      "verified_at": "2026-12-29T23:31:06.631Z"
     },
     {
       "week": 16,
-      "status": "in_progress",
+      "status": "final",
       "scheduled_games": 16,
-      "final_games": 0,
+      "final_games": 16,
       "player_coverage": {
-        "verified_box_scores": 0,
+        "games_expected": 16,
+        "games_verified": 16,
+        "complete": true,
         "missing_game_ids": []
       },
       "players": {
-        "QB": [],
-        "RB": [],
-        "WR": [],
-        "TE": []
+        "QB": [
+          {
+            "player_id": "4426338",
+            "player": "Bo Nix",
+            "team": "DEN",
+            "position": "QB",
+            "game_id": "2026-W16-BUF-DEN",
+            "stats": {
+              "passingYards": 311,
+              "passingTouchdowns": 1,
+              "interceptions": 0,
+              "completions": 28,
+              "passingAttempts": 46,
+              "completion_pct": 60.9
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "4426339",
+            "player": "Spencer Rattler",
+            "team": "NO",
+            "position": "QB",
+            "game_id": "2026-W16-ARI-NO",
+            "stats": {
+              "passingYards": 293,
+              "passingTouchdowns": 3,
+              "interceptions": 0,
+              "completions": 18,
+              "passingAttempts": 27,
+              "completion_pct": 66.7
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873148",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "3918298",
+            "player": "Josh Allen",
+            "team": "BUF",
+            "position": "QB",
+            "game_id": "2026-W16-BUF-DEN",
+            "stats": {
+              "passingYards": 291,
+              "passingTouchdowns": 3,
+              "interceptions": 0,
+              "completions": 26,
+              "passingAttempts": 39,
+              "completion_pct": 66.7
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "2577417",
+            "player": "Dak Prescott",
+            "team": "DAL",
+            "position": "QB",
+            "game_id": "2026-W16-JAX-DAL",
+            "stats": {
+              "passingYards": 287,
+              "passingTouchdowns": 3,
+              "interceptions": 2,
+              "completions": 26,
+              "passingAttempts": 41,
+              "completion_pct": 63.4
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873154",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "3046779",
+            "player": "Jared Goff",
+            "team": "DET",
+            "position": "QB",
+            "game_id": "2026-W16-NYG-DET",
+            "stats": {
+              "passingYards": 275,
+              "passingTouchdowns": 1,
+              "interceptions": 0,
+              "completions": 24,
+              "passingAttempts": 32,
+              "completion_pct": 75
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873155",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 5
+          }
+        ],
+        "RB": [
+          {
+            "player_id": "3116389",
+            "player": "Samaje Perine",
+            "team": "CIN",
+            "position": "RB",
+            "game_id": "2026-W16-CIN-IND",
+            "stats": {
+              "rushingYards": 137,
+              "rushingAttempts": 20,
+              "rushingTouchdowns": 1,
+              "yards_per_carry": 6.8
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "4575131",
+            "player": "Jacory Croskey-Merritt",
+            "team": "WAS",
+            "position": "RB",
+            "game_id": "2026-W16-WAS-MIN",
+            "stats": {
+              "rushingYards": 128,
+              "rushingAttempts": 23,
+              "rushingTouchdowns": 1,
+              "yards_per_carry": 5.6
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "4430871",
+            "player": "Sean Tucker",
+            "team": "TB",
+            "position": "RB",
+            "game_id": "2026-W16-TB-ATL",
+            "stats": {
+              "rushingYards": 125,
+              "rushingAttempts": 30,
+              "rushingTouchdowns": 1,
+              "yards_per_carry": 4.2
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873146",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "4241416",
+            "player": "Chuba Hubbard",
+            "team": "CAR",
+            "position": "RB",
+            "game_id": "2026-W16-CAR-PIT",
+            "stats": {
+              "rushingYards": 124,
+              "rushingAttempts": 27,
+              "rushingTouchdowns": 1,
+              "yards_per_carry": 4.6
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873144",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "4887558",
+            "player": "Emanuel Wilson",
+            "team": "SEA",
+            "position": "RB",
+            "game_id": "2026-W16-LAR-SEA",
+            "stats": {
+              "rushingYards": 113,
+              "rushingAttempts": 24,
+              "rushingTouchdowns": 0,
+              "yards_per_carry": 4.7
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 5
+          }
+        ],
+        "WR": [
+          {
+            "player_id": "4869645",
+            "player": "Caleb Douglas",
+            "team": "MIA",
+            "position": "WR",
+            "game_id": "2026-W16-LAC-MIA",
+            "stats": {
+              "receivingYards": 180,
+              "receptions": 8,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873150",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "4600981",
+            "player": "Pat Bryant",
+            "team": "DEN",
+            "position": "WR",
+            "game_id": "2026-W16-BUF-DEN",
+            "stats": {
+              "receivingYards": 131,
+              "receptions": 10,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873142",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "4569618",
+            "player": "Garrett Wilson",
+            "team": "NYJ",
+            "position": "WR",
+            "game_id": "2026-W16-NE-NYJ",
+            "stats": {
+              "receivingYards": 126,
+              "receptions": 7,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873151",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "4430878",
+            "player": "Jaxon Smith-Njigba",
+            "team": "SEA",
+            "position": "WR",
+            "game_id": "2026-W16-LAR-SEA",
+            "stats": {
+              "receivingYards": 121,
+              "receptions": 9,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873143",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "4685472",
+            "player": "Tetairoa McMillan",
+            "team": "CAR",
+            "position": "WR",
+            "game_id": "2026-W16-CAR-PIT",
+            "stats": {
+              "receivingYards": 117,
+              "receptions": 10,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873144",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 5
+          }
+        ],
+        "TE": [
+          {
+            "player_id": "4432665",
+            "player": "Brock Bowers",
+            "team": "LV",
+            "position": "TE",
+            "game_id": "2026-W16-TEN-LV",
+            "stats": {
+              "receivingYards": 99,
+              "receptions": 9,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873152",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 1
+          },
+          {
+            "player_id": "4361050",
+            "player": "Isaiah Likely",
+            "team": "NYG",
+            "position": "TE",
+            "game_id": "2026-W16-NYG-DET",
+            "stats": {
+              "receivingYards": 96,
+              "receptions": 7,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873155",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 2
+          },
+          {
+            "player_id": "4360967",
+            "player": "Brevyn Spann-Ford",
+            "team": "DAL",
+            "position": "TE",
+            "game_id": "2026-W16-JAX-DAL",
+            "stats": {
+              "receivingYards": 93,
+              "receptions": 6,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873154",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 3
+          },
+          {
+            "player_id": "4431459",
+            "player": "Tyler Warren",
+            "team": "IND",
+            "position": "TE",
+            "game_id": "2026-W16-CIN-IND",
+            "stats": {
+              "receivingYards": 83,
+              "receptions": 7,
+              "receivingTouchdowns": 1
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873145",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 4
+          },
+          {
+            "player_id": "4045305",
+            "player": "Ian Thomas",
+            "team": "LV",
+            "position": "TE",
+            "game_id": "2026-W16-TEN-LV",
+            "stats": {
+              "receivingYards": 65,
+              "receptions": 8,
+              "receivingTouchdowns": 0
+            },
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873152",
+            "verified_at": "2026-12-29T23:31:06.631Z",
+            "position_evidence": {
+              "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+            },
+            "market_independent": true,
+            "rank": 5
+          }
+        ]
       },
-      "upsets": [],
+      "upsets": [
+        {
+          "game_id": "2026-W16-WAS-MIN",
+          "winner": "WAS",
+          "favorite": "MIN",
+          "underdog_spread": 7,
+          "winner_score": 17,
+          "loser_score": 10,
+          "line_type": "closing",
+          "provider": "BETTR Edge US sportsbook consensus",
+          "market_as_of": null,
+          "market_verified_at": "2026-12-27T14:58:07.509+00:00",
+          "summary": "WAS finished with 336 total yards and MIN had 335.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873147",
+            "https://www.si.com/nfl/schedule",
+            "https://www.bettredge.com/line-movement/nfl/washington-commanders-vs-minnesota-vikings-2026-12-26"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        },
+        {
+          "game_id": "2026-W16-SF-KC",
+          "winner": "KC",
+          "favorite": "SF",
+          "underdog_spread": 3,
+          "winner_score": 20,
+          "loser_score": 9,
+          "line_type": "last_verified",
+          "provider": "DraftKings",
+          "market_as_of": "2026-12-27T11:01:54.482677722Z",
+          "market_verified_at": "2026-12-28T20:00:06.839Z",
+          "summary": "KC finished with 299 total yards and SF had 221.",
+          "source_urls": [
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873153",
+            "https://amp.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+            "https://www.chiefs.com/news/chiefs-defeat-49ers-20-9-for-10th-victory-of-the-season",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000"
+          ],
+          "verified_at": "2026-12-29T23:31:06.631Z"
+        }
+      ],
       "upset_market_unavailable_game_ids": [],
-      "source_urls": [],
-      "verified_at": null
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=1000",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+        "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+        "https://static.www.nfl.com/gamecenter/ac9e4d51-4feb-11f1-abca-2c54536568a9.pdf"
+      ],
+      "verified_at": "2026-12-29T23:31:06.631Z"
     },
     {
       "week": 17,

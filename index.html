@@ -1041,7 +1041,20 @@ function sundayMatchupSnapshot(g){
  return '<div class="sunday-matchup-snapshot"><b>SUNDAY BOARD · Dec 19 snapshot</b><div>'+safeText(g.away)+' '+p.away_score+'–'+p.home_score+' '+safeText(g.home)+' · '+safeText(p.winner||('NO PICK ('+p.raw_lean+' lean)'))+'</div><div>ATS '+safeText(d.spread)+' · '+safeText(d.total)+' '+m.total+'</div><small>DraftKings via CBS Sports · 9:07 AM ET · Archived comparison</small></div>';
 }
 
-function projectionAccuracyHtml(archive){
+const projectionMetrics=['winner','ats','total'];
+const projectionRecord=()=>({wins:0,losses:0,pushes:0,pending:0,no_picks:0});
+const projectionOutcome=delta=>delta===0?'PUSH':delta>0?'WIN':'LOSS';
+function addProjectionGrade(record,grade){
+ const key={WIN:'wins',LOSS:'losses',PUSH:'pushes',PENDING:'pending','NO PICK':'no_picks'}[grade];
+ if(key)record[key]++;
+}
+function projectionVegasGrade(row,game,metric){
+ if(metric==='total'||![game.away,game.home].includes(row.market?.favorite)||!Number.isFinite(row.market.spread)||row.market.spread>=0)return 'NO PICK';
+ if(!row.final)return 'PENDING';
+ const margin=row.final.away_score-row.final.home_score;
+ return projectionOutcome((row.market.favorite===game.away?margin:-margin)+(metric==='ats'?row.market.spread:0));
+}
+function projectionAccuracyHtml(archive,ledgerGames=[]){
  if(archive?.schema_version!==1||archive.season!==2026||!Array.isArray(archive.snapshots))return '';
  const latest=new Map();
  const validRecord=r=>r&&['wins','losses','pushes','pending','no_picks'].every(k=>Number.isInteger(r[k])&&r[k]>=0)&&r.win_pct===(r.wins+r.losses?Math.round(1000*r.wins/(r.wins+r.losses))/10:null);
@@ -1050,27 +1063,42 @@ function projectionAccuracyHtml(archive){
   latest.set(s.week,s);
  }
  if(!latest.size)return '';
- const cell=r=>'<td><b>'+(r.win_pct===null?'—':r.win_pct.toFixed(1)+'%')+'</b><small>'+r.wins+'–'+r.losses+'–'+r.pushes+'</small><small>'+r.pending+' pending'+(r.no_picks?' · '+r.no_picks+' no pick':'')+'</small></td>';
- const rows=[...latest.values()].sort((a,b)=>b.week-a.week).map(s=>'<tr><td><b>W'+s.week+'</b><small>'+s.final_count+'/'+s.games_count+' final</small></td>'+['winner','ats','total'].map(k=>cell(s.records[k])).join('')+'</tr>').join('');
- return '<details class="sunday-projection-board" open><summary>WTO PROJECTION ACCURACY · WEEKLY</summary><p>Sunday games · Saved pregame calls</p><div class="sunday-board-scroll"><table><thead><tr><th>Week</th><th>Winner</th><th>ATS</th><th>Total</th></tr></thead><tbody>'+rows+'</tbody></table></div><p><small>W–L–P · Accuracy = wins ÷ (wins + losses). Pushes, no-picks and pending games excluded. Graded against the frozen board, not closing lines.</small></p></details>';
+ const cell=r=>'<td><b>'+(r.wins+r.losses?(Math.round(1000*r.wins/(r.wins+r.losses))/10).toFixed(1)+'%':'—')+'</b><small>'+r.wins+'–'+r.losses+'–'+r.pushes+'</small><small>'+r.pending+' pending'+(r.no_picks?' · '+r.no_picks+' no pick':'')+'</small></td>';
+ const games=new Map(ledgerGames.map(g=>[g.id,g]));
+ const labels={winner:'Winner',ats:'ATS',total:'O/U'};
+ const blank=()=>Object.fromEntries(projectionMetrics.map(k=>[k,projectionRecord()]));
+ const total={model:blank(),vegas:blank()};
+ function renderRows(label,model,vegas){
+  return projectionMetrics.map(k=>'<tr><td><b>'+label+' · '+labels[k]+'</b></td>'+cell(model[k])+(k==='total'||!games.size?'<td>—</td>':cell(vegas[k]))+'</tr>').join('');
+ }
+ const rows=[...latest.values()].sort((a,b)=>b.week-a.week).map(s=>{
+  const vegas=blank();
+  for(const row of s.games||[]){
+   const game=games.get(row.game_id);
+   if(!game)continue;
+   for(const k of ['winner','ats'])addProjectionGrade(vegas[k],row.grades?.[k]==='NO PICK'?'NO PICK':projectionVegasGrade(row,game,k));
+  }
+  for(const k of projectionMetrics)for(const counter of Object.keys(total.model[k])){
+   total.model[k][counter]+=s.records[k][counter];
+   total.vegas[k][counter]+=vegas[k][counter];
+  }
+  return renderRows('W'+s.week+' <small>'+s.final_count+'/'+s.games_count+' final</small>',s.records,vegas);
+ }).join('');
+ return '<details class="sunday-projection-board" open><summary>WTO PROJECTION ACCURACY · WEEKLY &amp; SEASON</summary><p>Archived Sunday boards · Saved pregame calls</p><div class="sunday-board-scroll"><table><thead><tr><th>Week / Type</th><th>WTO</th><th>Vegas</th></tr></thead><tbody>'+rows+renderRows('Season to date',total.model,total.vegas)+'</tbody></table></div><p><small>W–L–P · Accuracy = wins ÷ (wins + losses). Vegas uses the favorite on the same archived model calls. Vegas has no O/U direction. Frozen board lines used for grading.</small></p></details>';
 }
 // Private device comparison: only timestamped MY PICKS entries on the frozen board.
 function projectionChallengeRows(archive,ledgerGames,saved){
  const latest=new Map();
  for(const snapshot of archive.snapshots)latest.set(snapshot.week,snapshot);
  const gamesById=new Map(ledgerGames.map(g=>[g.id,g]));
- const count=()=>({wins:0,losses:0,pushes:0,pending:0});
- const metrics=['winner','ats','total'];
- const fresh=()=>Object.fromEntries(metrics.map(k=>[k,{vegas:count(),wto:count(),you:count(),matched:0,otherLine:0}]));
- const add=(r,grade)=>{const key={WIN:'wins',LOSS:'losses',PUSH:'pushes',PENDING:'pending'}[grade];if(key)r[key]++};
- const outcome=delta=>delta===0?'PUSH':delta>0?'WIN':'LOSS';
+ const fresh=()=>Object.fromEntries(projectionMetrics.map(k=>[k,{vegas:projectionRecord(),wto:projectionRecord(),you:projectionRecord(),matched:0,otherLine:0}]));
  const all=fresh(),rows=[];
  for(const snapshot of [...latest.values()].sort((a,b)=>b.week-a.week)){
   const record=fresh();
   for(const row of snapshot.games||[]){
    const game=gamesById.get(row.game_id),m=row.market;
    if(!game||!m||![game.away,game.home].includes(m.favorite)||!Number.isFinite(m.spread)||!Number.isFinite(m.total))continue;
-   for(const metric of metrics){
+   for(const metric of projectionMetrics){
     if(!['WIN','LOSS','PUSH','PENDING'].includes(row.grades?.[metric]))continue;
     const kind=metric==='ats'?'spread':metric;
     const options=saved.filter(p=>p.season===snapshot.season&&Number(p.week)===snapshot.week&&p.game_id===row.game_id&&p.kind===kind&&Number.isFinite(Date.parse(p.saved_at))&&Date.parse(p.saved_at)<Date.parse(game.kickoff)&&((kind==='total'?['over','under']:[game.away,game.home]).includes(p.side))).sort((a,b)=>Date.parse(b.saved_at)-Date.parse(a.saved_at));
@@ -1078,20 +1106,19 @@ function projectionChallengeRows(archive,ledgerGames,saved){
     const line=kind==='spread'?(p.side===m.favorite?-Math.abs(m.spread):Math.abs(m.spread)):m.total;
     if(kind!=='winner'&&(typeof p.line!=='number'||p.line!==line)){record[metric].otherLine++;all[metric].otherLine++;continue;}
     const f=row.final;
-    let you='PENDING',vegas='PENDING';
+    let you='PENDING';
     if(f&&Number.isInteger(f.away_score)&&Number.isInteger(f.home_score)){
      const a=f.away_score,h=f.home_score,margin=side=>side===game.away?a-h:h-a;
-     you=outcome(kind==='total'?(a+h-m.total)*(p.side==='over'?1:-1):margin(p.side)+(kind==='spread'?line:0));
-     if(kind!=='total')vegas=outcome(margin(m.favorite)+(kind==='spread'?-Math.abs(m.spread):0));
+     you=projectionOutcome(kind==='total'?(a+h-m.total)*(p.side==='over'?1:-1):margin(p.side)+(kind==='spread'?line:0));
     }
     for(const target of [record,all]){
-     const r=target[metric];r.matched++;add(r.wto,row.grades[metric]);add(r.you,you);if(kind!=='total')add(r.vegas,vegas);
+     const r=target[metric];r.matched++;addProjectionGrade(r.wto,row.grades[metric]);addProjectionGrade(r.you,you);addProjectionGrade(r.vegas,projectionVegasGrade(row,game,metric));
     }
    }
   }
   rows.push({label:'W'+snapshot.week,record});
  }
- return [...rows,{label:'Total',record:all}];
+ return [...rows,{label:'Season to date',record:all}];
 }
 function projectionChallengeHtml(archive,ledgerGames,saved){
  const rows=projectionChallengeRows(archive,ledgerGames,saved);
@@ -1118,9 +1145,10 @@ function renderProjectionAccuracy(){
  const node=document.getElementById('projectionAccuracy');
  if(!node)return;
  if(!projectionAccuracyEnabled()){node.hidden=true;return;}
- const accuracy=projectionAccuracyHtml(projectionAccuracyArchive);
+ const games=Object.values(data).flat();
+ const accuracy=projectionAccuracyHtml(projectionAccuracyArchive,games);
  let saved=[];try{const raw=JSON.parse(localStorage.getItem('wto-weekly-slip-2026')||'[]');if(Array.isArray(raw))saved=raw.filter(p=>p&&typeof p==='object');}catch(_){}
- const html=accuracy?accuracy+projectionChallengeHtml(projectionAccuracyArchive,Object.values(data).flat(),saved):'';
+ const html=accuracy?accuracy+projectionChallengeHtml(projectionAccuracyArchive,games,saved):'';
  node.hidden=!html;
  if(node.dataset.rendered!==html){node.innerHTML=html;node.dataset.rendered=html;}
 }
@@ -1169,7 +1197,7 @@ addEventListener('beforeinstallprompt',event=>{event.preventDefault();deferredIn
 addEventListener('appinstalled',()=>{deferredInstallPrompt=null;installBtn.classList.remove('show')});
 async function installWto(){if(!deferredInstallPrompt)return null;const prompt=deferredInstallPrompt;deferredInstallPrompt=null;installBtn.classList.remove('show');await prompt.prompt();const choice=await prompt.userChoice;return choice?.outcome??null}
 
-const WTO_RELEASE='2026-12-28-v172';
+const WTO_RELEASE='2026-12-29-v173';
 let wtoUpdateReady=false;
 function wtoUpdateAlertsEnabled(){try{return localStorage.getItem('wto-update-alerts')!=='off'}catch(e){return true}}
 function syncWtoUpdateSettings(){const b=document.getElementById('updateAlertsSwitch');if(b){const on=wtoUpdateAlertsEnabled();b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))}const status=document.getElementById('settingsUpdateStatus');if(status)status.textContent=wtoUpdateReady?'A new version is ready. Tap Update Now.':''}
@@ -1189,7 +1217,7 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('controllerchange',()=>showWtoUpdateNotice(true));
  addEventListener('load',async()=>{
   try{
-   const registration=await navigator.serviceWorker.register('./sw.js?v=172',{updateViaCache:'none'});
+   const registration=await navigator.serviceWorker.register('./sw.js?v=173',{updateViaCache:'none'});
    const check=()=>registration.update().catch(()=>{});
    document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
    addEventListener('online',check);check();

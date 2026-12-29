@@ -40,6 +40,13 @@ test('board renders all twelve matchups and separates raw winner leans from offi
 });
 test('weekly projection accuracy displays no percentage before graded results and compares weeks',()=>{
  const a=JSON.parse(fs.readFileSync(new URL('wto-projection-board-accuracy-2026.json',root),'utf8'));
+ const season=JSON.parse(fs.readFileSync(new URL('ff26-nfl-lines-2026.json',root),'utf8'));
+ const ledger=season.weeks.flatMap(w=>w.games.map(g=>({id:g.game_id,away:g.away,home:g.home,kickoff:g.kickoff_et})));
+ const completed=ctx.projectionAccuracyHtml(a,ledger);
+ assert.match(completed,/W16 <small>9\/9 final<\/small> · ATS/);
+ assert.match(completed,/Season to date · ATS<\/b><\/td><td><b>42\.1%<\/b><small>8–11–1/);
+ assert.match(completed,/Season to date · O\/U.*?47\.6%.*?<td>—<\/td>/);
+ a.snapshots=[a.snapshots[0]];
  const pending=ctx.projectionAccuracyHtml(a);
  assert.match(pending,/WTO PROJECTION ACCURACY/);assert.match(pending,/10 pending · 2 no pick/);assert.match(pending,/12 pending/);assert.doesNotMatch(pending,/0\.0%/);
  const next=structuredClone(a.snapshots[0]);next.week=16;next.final_count=1;next.records.ats={wins:1,losses:0,pushes:0,pending:11,no_picks:0,win_pct:100};
@@ -50,6 +57,7 @@ test('weekly projection accuracy displays no percentage before graded results an
 });
 test('challenge compares only pregame matched picks; Vegas has no totals direction',()=>{
  const a=JSON.parse(fs.readFileSync(new URL('wto-projection-board-accuracy-2026.json',root),'utf8'));
+ a.snapshots=[a.snapshots[0]];
  const s=a.snapshots[0],r=s.games[0];
  r.final={away_score:19,home_score:24};r.grades={winner:'WIN',ats:'WIN',total:'WIN'};
  const base={season:2026,week:15,game_id:r.game_id,saved_at:'2026-12-19T22:00:00Z'};
