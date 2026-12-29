@@ -68,37 +68,86 @@
       }
     }
   }
-  // Independent golden roof fountains, staggered over the existing eight-second loop.
-  const fountains=[
-    {x:104,y:214,starts:[0.15,2.1,4.7,6.6],seed:17},
-    {x:371,y:200,starts:[0.9,3.3,5.0,7.4],seed:43}
+  // Trace the roof rails on the 678 × 452 clean plate. The 3:2 photo is
+  // bottom-aligned inside our 4:3 canvas, leaving 40 stage units above it.
+  const roofs=[
+    {starts:[.77,2.65,4.93,6.97], points:[[94,215],[105,217],[116,219],[128,222],[140,224],
+      [152,227],[165,230],[179,233],[195,236]]},
+    {starts:[.92,3.36,4.82,6.24], points:[[423,203],[438,205],[453,207],[468,208],[482,210],
+      [495,212],[509,214],[522,216],[534,218],[545,219],[554,221],[562,222]]}
   ];
-  function drawFountains(time){
-    for(const {x,y,starts,seed} of fountains){
-      for(const start of starts){
-        const age=(time+8-start)%8;
-        if(age>1.45)continue;
-        for(let i=0;i<24;i++){
-          const t=age-i*.024;
-          if(t<0||t>1.05)continue;
-          const spread=Math.sin(i*2.39996+seed)*18;
-          const speed=65+((i*37+seed)%48);
-          const px=x+spread*t,py=y-speed*t+32*t*t;
-          ctx.globalAlpha=(1-t/1.05)*(.65+.35*Math.sin(i*4+t*31)**2);
-          ctx.strokeStyle=i%3===0?'#fff8cb':'#ffbf42';
-          ctx.lineWidth=i%4===0?1.5:.8;
-          ctx.beginPath();
-          ctx.moveTo(px-spread*.045,py+(speed-64*t)*.045);
-          ctx.lineTo(px,py);ctx.stroke();
-        }
+  // Fire paired comets from each bracket. Offset the ignition along the roof
+  // and reverse the sweep on alternate volleys, without a second frame loop.
+  const jets=[];
+  for(const {starts,points} of roofs){
+    points.forEach(([x,y],i)=>{
+      for(const direction of [-1,1]){
+        const seed=i*2.4+direction+starts[0]*8;
+        jets.push({
+          x,y,starts,phase:seed,sweep:i/(points.length-1),
+          dx:direction*(28+7*Math.sin(seed))+(x<339?6:-6),
+          height:121+14*Math.cos(seed*3),duration:.78+.07*Math.cos(seed)
+        });
+      }
+    });
+  }
+  function drawRoofJets(time){
+    ctx.save();
+    ctx.translate(0,40);
+    ctx.scale(480/678,480/678);
+    ctx.lineCap='butt';
+    for(const {x,y,starts,phase,sweep,dx,height,duration} of jets){
+      let age=8;
+      for(let n=0;n<starts.length;n++){
+        const start=starts[n]+.38*(n%2?1-sweep:sweep);
+        age=Math.min(age,(time+8-start)%8);
+      }
+      if(age<=0||age>duration+.59)continue;
+      // A moving head and a delayed tail, both mapped to the same rising arc.
+      const u=Math.min(1,age/duration), v=Math.max(0,(age-.59)/duration);
+      const px=x+dx*u,py=y-height*u*(1.25-.25*u);
+      const tx=x+dx*v,ty=y-height*v*(1.25-.25*v);
+      const fade=1-Math.max(0,age-duration)/.59;
+      if(age<.38){
+        const glow=ctx.createRadialGradient(x,y,0,x,y,11);
+        glow.addColorStop(0,'#ffe483');glow.addColorStop(1,'#ff660000');
+        ctx.globalAlpha=.38*Math.sin(age/.38*Math.PI);
+        ctx.fillStyle=glow;ctx.fillRect(x-11,y-11,22,22);
+      }
+      const trail=ctx.createLinearGradient(tx,ty,px,py);
+      trail.addColorStop(0,'#ff63000a');
+      trail.addColorStop(.43,'#ff972ac0');
+      trail.addColorStop(.94,'#ffe793');
+      trail.addColorStop(1,'#fffbdc');
+      ctx.strokeStyle=trail;
+      ctx.beginPath();
+      ctx.moveTo(tx,ty);
+      ctx.quadraticCurveTo((tx+px)/2,ty-height*(u-v)*(.625-.25*v),px,py);
+      ctx.globalAlpha=fade*.072;ctx.lineWidth=10;ctx.stroke();
+      ctx.globalAlpha=fade*.23;ctx.lineWidth=4;ctx.stroke();
+      ctx.globalAlpha=fade*.94;ctx.lineWidth=1.65;ctx.stroke();
+      // White-hot tips disintegrate into gold sparks rather than hanging in place.
+      ctx.fillStyle='#fffad2';ctx.globalAlpha=fade**4;
+      ctx.fillRect(px-1.2,py-1.2,2.4,2.4);
+      ctx.fillStyle='#ffce65';
+      for(let i=0;i<13;i++){
+        const birth=(Math.floor(age*22)-i)/22;
+        const t=age-birth, p=birth/duration;
+        if(p<0||p>1)continue;
+        const angle=phase+37*birth;
+        const sx=x+dx*p+Math.sin(angle)*t*15;
+        const sy=y-height*p*(1.25-.25*p)+t*t*28;
+        ctx.globalAlpha=(1-t/.6)*(.72+.28*Math.sin(angle+age*21));
+        ctx.fillRect(sx,sy,1.35,1.8);
       }
     }
+    ctx.restore();
   }
   function draw(time){
     ctx.clearRect(0,0,480,360);
     ctx.globalCompositeOperation='lighter';
     for(const shell of shells)drawShell(shell,time);
-    drawFountains(time);
+    drawRoofJets(time);
     // Tiny tumbling pieces of gold in the sky, kept off the scoreboard.
     ctx.fillStyle='#ffda77';
     for(let i=0;i<32;i++){

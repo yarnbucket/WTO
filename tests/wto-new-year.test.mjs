@@ -56,3 +56,49 @@ test('the installed app caches the complete stadium animation locally', () => {
     assert.ok(fs.statSync(new URL('../' + asset, import.meta.url)).size > 0);
   }
 });
+
+test('gold trails lift in crossing pairs on both rails, clear, and repeat', () => {
+  // Record the canvas paths, not the data that defines the launch positions.
+  let tick, line, trails;
+  const gradient = {addColorStop() {}};
+  const ctx = {
+    clearRect() { trails = []; },
+    moveTo(x, y) { line = {x, y}; },
+    quadraticCurveTo(cx, cy, endX, endY) { trails.push({...line, endX, endY}); },
+    setTransform() {}, save() {}, restore() {}, translate() {}, scale() {},
+    createLinearGradient: () => gradient, createRadialGradient: () => gradient,
+    beginPath() {}, fillRect() {}, lineTo() {}, stroke() {}
+  };
+  const scene = {classList: {toggle() {}}, querySelector: () => ({getContext: () => ctx})};
+  const head = {querySelector: () => scene}, screen = {classList: {contains: () => false}};
+  const document = {
+    body: {dataset: {theme: 'newyear'}}, addEventListener() {},
+    getElementById: id => ({summaryHead: head, summaryScreen: screen})[id]
+  };
+  vm.runInNewContext(read('wto-new-year.js'), {
+    document, window: {}, matchMedia: () => ({matches:false, addEventListener() {}}),
+    MutationObserver: class {observe() {}},
+    requestAnimationFrame(fn) { tick = fn; return 1; },
+  });
+  const frames = [];
+  for (let i = 0; i <= 160; i++) {
+    tick(1000 + i * 50);
+    frames.push(trails);
+  }
+  const pixels = frame => frame.map(t => Object.values(t).map(Math.round));
+  assert.deepEqual(pixels(frames[0]), pixels(frames[160]));
+  for (const left of [true, false]) {
+    // The canvas uses the original roof photo coordinates while drawing jets.
+    const banks = frames.map(f => f.filter(t => (t.x < 339) === left));
+    assert.ok(banks.some(bank => !bank.length), 'each roof clears between volleys');
+    const bases = new Set();
+    for (const bank of banks) for (const t of bank) {
+      assert.ok(t.endY < t.y);
+      if (t.y >= 200 && Number.isInteger(t.x)) bases.add(t.x);
+    }
+    assert.ok(bases.size >= 9, 'separate launch points across each roof');
+    assert.ok(banks.some(bank => bank.some(a => bank.some(b =>
+      a.x < b.x && a.endX > b.endX && a.y-a.endY > 50 && b.y-b.endY > 50
+    ))), 'neighbouring jets cross on the way up');
+  }
+});
