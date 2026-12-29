@@ -68,10 +68,37 @@
       }
     }
   }
+  // Independent golden roof fountains, staggered over the existing eight-second loop.
+  const fountains=[
+    {x:104,y:214,starts:[0.15,2.1,4.7,6.6],seed:17},
+    {x:371,y:200,starts:[0.9,3.3,5.0,7.4],seed:43}
+  ];
+  function drawFountains(time){
+    for(const {x,y,starts,seed} of fountains){
+      for(const start of starts){
+        const age=(time+8-start)%8;
+        if(age>1.45)continue;
+        for(let i=0;i<24;i++){
+          const t=age-i*.024;
+          if(t<0||t>1.05)continue;
+          const spread=Math.sin(i*2.39996+seed)*18;
+          const speed=65+((i*37+seed)%48);
+          const px=x+spread*t,py=y-speed*t+32*t*t;
+          ctx.globalAlpha=(1-t/1.05)*(.65+.35*Math.sin(i*4+t*31)**2);
+          ctx.strokeStyle=i%3===0?'#fff8cb':'#ffbf42';
+          ctx.lineWidth=i%4===0?1.5:.8;
+          ctx.beginPath();
+          ctx.moveTo(px-spread*.045,py+(speed-64*t)*.045);
+          ctx.lineTo(px,py);ctx.stroke();
+        }
+      }
+    }
+  }
   function draw(time){
     ctx.clearRect(0,0,480,360);
     ctx.globalCompositeOperation='lighter';
     for(const shell of shells)drawShell(shell,time);
+    drawFountains(time);
     // Tiny tumbling pieces of gold in the sky, kept off the scoreboard.
     ctx.fillStyle='#ffda77';
     for(let i=0;i<32;i++){
