@@ -81,12 +81,13 @@ test('gold trails lift in crossing pairs on both rails, clear, and repeat', () =
     requestAnimationFrame(fn) { tick = fn; return 1; },
   });
   const frames = [];
-  for (let i = 0; i <= 160; i++) {
+  for (let i = 0; i <= 320; i++) {
     tick(1000 + i * 50);
     frames.push(trails);
   }
   const pixels = frame => frame.map(t => Object.values(t).map(Math.round));
-  assert.deepEqual(pixels(frames[0]), pixels(frames[160]));
+  assert.deepEqual(pixels(frames[0]), pixels(frames[320]));
+  assert.notDeepEqual(pixels(frames[0]), pixels(frames[160]), 'roof volleys must not restart with the eight-second aerial loop');
   for (const left of [true, false]) {
     // The canvas uses the original roof photo coordinates while drawing jets.
     const banks = frames.map(f => f.filter(t => (t.x < 339) === left));

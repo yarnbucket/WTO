@@ -147,7 +147,8 @@
     ctx.clearRect(0,0,480,360);
     ctx.globalCompositeOperation='lighter';
     for(const shell of shells)drawShell(shell,time);
-    drawRoofJets(time);
+    // Half-speed roof sweep, with the same opening frame as the aerial show.
+    drawRoofJets((time+1.6)/2);
     // Tiny tumbling pieces of gold in the sky, kept off the scoreboard.
     ctx.fillStyle='#ffda77';
     for(let i=0;i<32;i++){
@@ -159,7 +160,7 @@
   }
   function tick(now){
     if(!previous || now-previous>=32){
-      if(previous)elapsed=(elapsed+Math.min(100,now-previous)/1000)%8;
+      if(previous)elapsed=(elapsed+Math.min(100,now-previous)/1000)%16;
       previous=now;draw(elapsed+1.6);
     }
     frameId=requestAnimationFrame(tick);
