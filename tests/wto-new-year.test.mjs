@@ -57,17 +57,22 @@ test('the installed app caches the complete stadium animation locally', () => {
   }
 });
 
-test('gold trails lift in crossing pairs on both rails, clear, and repeat', () => {
+function recordShow() {
   // Record the canvas paths, not the data that defines the launch positions.
-  let tick, line, trails;
+  let tick, line, trails, sparks;
   const gradient = {addColorStop() {}};
   const ctx = {
-    clearRect() { trails = []; },
+    clearRect() { trails = []; sparks = []; },
     moveTo(x, y) { line = {x, y}; },
     quadraticCurveTo(cx, cy, endX, endY) { trails.push({...line, endX, endY}); },
     setTransform() {}, save() {}, restore() {}, translate() {}, scale() {},
     createLinearGradient: () => gradient, createRadialGradient: () => gradient,
-    beginPath() {}, fillRect() {}, lineTo() {}, stroke() {}
+    beginPath() {}, lineTo() {}, stroke() {},
+    fillRect(x, y, w, h) {
+      if (this.fillStyle === '#fff5bd' && w === h && w < 3) {
+        sparks.push({x:x+w/2, y:y+h/2, size:w, light:this.globalAlpha});
+      }
+    }
   };
   const scene = {classList: {toggle() {}}, querySelector: () => ({getContext: () => ctx})};
   const head = {querySelector: () => scene}, screen = {classList: {contains: () => false}};
@@ -80,11 +85,18 @@ test('gold trails lift in crossing pairs on both rails, clear, and repeat', () =
     MutationObserver: class {observe() {}},
     requestAnimationFrame(fn) { tick = fn; return 1; },
   });
-  const frames = [];
+  const frames = [], showers = [];
   for (let i = 0; i <= 320; i++) {
     tick(1000 + i * 50);
     frames.push(trails);
+    showers.push(sparks);
   }
+  return {frames, showers};
+}
+
+const {frames, showers} = recordShow();
+
+test('gold trails lift in crossing pairs on both rails, clear, and repeat', () => {
   const pixels = frame => frame.map(t => Object.values(t).map(Math.round));
   assert.deepEqual(pixels(frames[0]), pixels(frames[320]));
   assert.notDeepEqual(pixels(frames[0]), pixels(frames[160]), 'roof volleys must not restart with the eight-second aerial loop');
@@ -101,5 +113,27 @@ test('gold trails lift in crossing pairs on both rails, clear, and repeat', () =
     assert.ok(banks.some(bank => bank.some(a => bank.some(b =>
       a.x < b.x && a.endX > b.endX && a.y-a.endY > 50 && b.y-b.endY > 50
     ))), 'neighbouring jets cross on the way up');
+  }
+});
+
+test('individual gold sparks rise from each roof, twinkle and fade before repeating', () => {
+  const positions = bank => bank.map(s => [s.x, s.y, s.light].map(n => Math.round(n*1000)));
+  assert.deepEqual(positions(showers[0]), positions(showers[320]));
+  for (const left of [true, false]) {
+    const banks = showers.map(frame => frame.filter(s => (s.x < 339) === left));
+    assert.ok(banks.some(bank => !bank.length), 'sparks burn out between volleys');
+    assert.ok(banks.some(bank => bank.length >= 100), 'a spray, not just the comet tips');
+    // Follow the first spark from ignition for 0.4 s, before any can burn out.
+    const start = banks.findIndex((bank, i) => i > 0 && !banks[i-1].length && bank.length);
+    assert.ok(start > 0 && start + 8 < banks.length);
+    // The draw order changes as adjacent brackets ignite; size stays constant.
+    const first = banks[start][0];
+    const path = banks.slice(start, start+9).map(bank => bank.find(s => s.size === first.size));
+    assert.ok(path.every(Boolean), 'the same spark persists across frames');
+    assert.ok(path[0].y >= 195, 'starts on the rail');
+    assert.ok(path.every((p,i) => !i || p.y < path[i-1].y), 'travels upward');
+    assert.ok(path[0].y - path[8].y > 15);
+    const light = path.map(p => p.light);
+    assert.ok(Math.max(...light)-Math.min(...light) > .4, 'brightness varies in flight');
   }
 });
