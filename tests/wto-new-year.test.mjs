@@ -57,15 +57,24 @@ test('the installed app caches the complete stadium animation locally', () => {
   }
 });
 
-function recordShow() {
+function recordShow(steps = 320) {
   // Record the canvas paths, not the data that defines the launch positions.
   let tick, line, trails, sparks;
   const gradient = {addColorStop() {}};
+  const flight = {naturalWidth:540}, passes = [];
+  let x, y, sx, sy;
   const ctx = {
     clearRect() { trails = []; sparks = []; },
     moveTo(x, y) { line = {x, y}; },
     quadraticCurveTo(cx, cy, endX, endY) { trails.push({...line, endX, endY}); },
-    setTransform() {}, save() {}, restore() {}, translate() {}, scale() {},
+    setTransform() {}, save() {}, restore() {}, rotate() {}, ellipse() {}, fill() {},
+    translate(tx, ty) { x=tx; y=ty; sx=sy=1; },
+    scale(ax, ay) { sx*=ax; sy*=ay; },
+    drawImage(image, ...args) {
+      if (image !== flight) return;
+      if (args.length === 4) passes.push({x, y, width:sx*args[2], height:sy*args[3]});
+      else assert.ok(sx > 0, 'the decal reads left to right on the return pass');
+    },
     createLinearGradient: () => gradient, createRadialGradient: () => gradient,
     beginPath() {}, lineTo() {}, stroke() {},
     fillRect(x, y, w, h) {
@@ -74,7 +83,7 @@ function recordShow() {
       }
     }
   };
-  const scene = {classList: {toggle() {}}, querySelector: () => ({getContext: () => ctx})};
+  const scene = {classList: {toggle() {}}, querySelector: name => name === '.ny-flight' ? flight : {getContext: () => ctx}};
   const head = {querySelector: () => scene}, screen = {classList: {contains: () => false}};
   const document = {
     body: {dataset: {theme: 'newyear'}}, addEventListener() {},
@@ -86,12 +95,12 @@ function recordShow() {
     requestAnimationFrame(fn) { tick = fn; return 1; },
   });
   const frames = [], showers = [];
-  for (let i = 0; i <= 320; i++) {
+  for (let i = 0; i <= steps; i++) {
     tick(1000 + i * 50);
     frames.push(trails);
     showers.push(sparks);
   }
-  return {frames, showers};
+  return {frames, showers, passes};
 }
 
 const {frames, showers} = recordShow();
@@ -136,4 +145,22 @@ test('individual gold sparks rise from each roof, twinkle and fade before repeat
     const light = path.map(p => p.light);
     assert.ok(Math.max(...light)-Math.min(...light) > .4, 'brightness varies in flight');
   }
+});
+
+test('one continuous blimp orbit changes heading, elevation and size without changing the fireworks clock', () => {
+  const {passes, frames} = recordShow(640);
+  assert.equal(passes.length, 641, 'one hull per frame, including both turns');
+  const near = passes[80], far = passes[400];
+  assert.ok(passes[79].x < near.x && near.x < passes[81].x && near.width > 0, 'rightbound');
+  assert.ok(passes[399].x > far.x && far.x > passes[401].x && far.width < 0, 'leftbound');
+  assert.ok(near.y - far.y >= 24 && near.height > far.height * 1.5, 'lower and larger up front');
+  for (const [i,p] of passes.entries()) {
+    const half = Math.abs(p.width)/2;
+    assert.ok(p.x-half >= 0 && p.x+half <= 480, 'even the turns are in frame');
+    assert.ok(p.y - p.height/2 > 132, 'clear of the title');
+    if (i) assert.ok(Math.hypot(p.x-passes[i-1].x, p.y-passes[i-1].y) < 2.2, 'no jumps');
+  }
+  const rounded = p => Object.values(p).map(v => Math.round(v*1000));
+  assert.deepEqual(rounded(passes[0]), rounded(passes[640]));
+  assert.deepEqual(frames[0].map(rounded), frames[320].map(rounded));
 });
