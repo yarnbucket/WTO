@@ -76,6 +76,45 @@
     {starts:[.92,3.36,4.82,6.24], points:[[423,203],[438,205],[453,207],[468,208],[482,210],
       [495,212],[509,214],[522,216],[534,218],[545,219],[554,221],[562,222]]}
   ];
+  // Seed each spray once so its sparks keep their paths across frames and loops.
+  function fountain(seed,dx,height,duration){
+    return Array.from({length:21},(_,i)=>{
+      const a=seed+i*2.39996;
+      const rise=.28+.72*(.5+.5*Math.cos(a*3.7));
+      return {
+        delay:(i+.45+.4*Math.sin(a*11))*.036,
+        life:duration*(.53+.46*rise), phase:a,
+        reach:height*rise, drift:dx*rise+Math.sin(a)*(.22*height),
+        size:1.3+.8*Math.cos(a*5)**2
+      };
+    });
+  }
+  function glitter(x,y,size,light){
+    ctx.fillStyle='#ffaf38';ctx.globalAlpha=light*.21;
+    ctx.fillRect(x-size,y-size,2*size,2*size);
+    ctx.fillStyle='#fff5bd';ctx.globalAlpha=light;
+    ctx.fillRect(x-size/2,y-size/2,size,size);
+    if(light>.74){
+      // Thin rays flare only at a twinkle's peak.
+      const ray=size*(1.4+2*(light-.74));
+      ctx.globalAlpha=light*.6;
+      ctx.fillRect(x-.48,y-ray*1.35,.96,ray*2.7);
+      ctx.fillRect(x-ray,y-.48,ray*2,.96);
+    }
+  }
+  function drawFountain(x,y,spray,age){
+    for(const {delay,life,phase,reach,drift,size} of spray){
+      const t=(age-delay)/life;
+      if(t<=0||t>=1)continue;
+      // Each spark shoots up from the rail, slows near its apex and burns out.
+      const sx=x+drift*t, sy=y-reach*t*(1.72-.72*t);
+      const pulse=.5+.5*Math.sin(phase+age*26);
+      const light=Math.min(1,t*10,(1-t)*3)*(.25+.75*pulse**2);
+      ctx.fillStyle='#ffab38';ctx.globalAlpha=light*.55;
+      ctx.fillRect(sx-.56,sy,1.12,1+4*(1-t));
+      glitter(sx,sy,size,light);
+    }
+  }
   // Fire paired comets from each bracket. Offset the ignition along the roof
   // and reverse the sweep on alternate volleys, without a second frame loop.
   const jets=[];
@@ -83,10 +122,11 @@
     points.forEach(([x,y],i)=>{
       for(const direction of [-1,1]){
         const seed=i*2.4+direction+starts[0]*8;
+        const dx=direction*(28+7*Math.sin(seed))+(x<339?6:-6);
+        const height=121+14*Math.cos(seed*3),duration=.78+.07*Math.cos(seed);
         jets.push({
-          x,y,starts,phase:seed,sweep:i/(points.length-1),
-          dx:direction*(28+7*Math.sin(seed))+(x<339?6:-6),
-          height:121+14*Math.cos(seed*3),duration:.78+.07*Math.cos(seed)
+          x,y,starts,sweep:i/(points.length-1),dx,height,duration,
+          spray:fountain(seed,dx,height,duration)
         });
       }
     });
@@ -96,22 +136,24 @@
     ctx.translate(0,40);
     ctx.scale(480/678,480/678);
     ctx.lineCap='butt';
-    for(const {x,y,starts,phase,sweep,dx,height,duration} of jets){
+    for(const {x,y,starts,spray,sweep,dx,height,duration} of jets){
       let age=8;
       for(let n=0;n<starts.length;n++){
         const start=starts[n]+.38*(n%2?1-sweep:sweep);
         age=Math.min(age,(time+8-start)%8);
       }
-      if(age<=0||age>duration+.59)continue;
+      if(age<=0||age>duration+.75)continue;
+      drawFountain(x,y,spray,age);
+      if(age>duration+.59)continue;
       // A moving head and a delayed tail, both mapped to the same rising arc.
       const u=Math.min(1,age/duration), v=Math.max(0,(age-.59)/duration);
       const px=x+dx*u,py=y-height*u*(1.25-.25*u);
       const tx=x+dx*v,ty=y-height*v*(1.25-.25*v);
       const fade=1-Math.max(0,age-duration)/.59;
-      if(age<.38){
+      if(age<.73){
         const glow=ctx.createRadialGradient(x,y,0,x,y,11);
         glow.addColorStop(0,'#ffe483');glow.addColorStop(1,'#ff660000');
-        ctx.globalAlpha=.38*Math.sin(age/.38*Math.PI);
+        ctx.globalAlpha=.38*Math.sin(age/.73*Math.PI);
         ctx.fillStyle=glow;ctx.fillRect(x-11,y-11,22,22);
       }
       const trail=ctx.createLinearGradient(tx,ty,px,py);
@@ -125,21 +167,8 @@
       ctx.quadraticCurveTo((tx+px)/2,ty-height*(u-v)*(.625-.25*v),px,py);
       ctx.globalAlpha=fade*.072;ctx.lineWidth=10;ctx.stroke();
       ctx.globalAlpha=fade*.23;ctx.lineWidth=4;ctx.stroke();
-      ctx.globalAlpha=fade*.94;ctx.lineWidth=1.65;ctx.stroke();
-      // White-hot tips disintegrate into gold sparks rather than hanging in place.
-      ctx.fillStyle='#fffad2';ctx.globalAlpha=fade**4;
-      ctx.fillRect(px-1.2,py-1.2,2.4,2.4);
-      ctx.fillStyle='#ffce65';
-      for(let i=0;i<13;i++){
-        const birth=(Math.floor(age*22)-i)/22;
-        const t=age-birth, p=birth/duration;
-        if(p<0||p>1)continue;
-        const angle=phase+37*birth;
-        const sx=x+dx*p+Math.sin(angle)*t*15;
-        const sy=y-height*p*(1.25-.25*p)+t*t*28;
-        ctx.globalAlpha=(1-t/.6)*(.72+.28*Math.sin(angle+age*21));
-        ctx.fillRect(sx,sy,1.35,1.8);
-      }
+      ctx.globalAlpha=fade*.78;ctx.lineWidth=1.65;ctx.stroke();
+      glitter(px,py,3.4,fade**4);
     }
     ctx.restore();
   }
