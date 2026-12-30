@@ -172,6 +172,52 @@
     }
     ctx.restore();
   }
+  // One circuit spans two fireworks shows. The broadside view narrows at
+  // each end of the oval, where the bow or stern faces the viewer.
+  const orbitSeconds=32;
+  const blimp=scene.querySelector('.ny-flight');
+  function fly(time){
+    if(reduce.matches || !blimp.naturalWidth)return;
+    const angle=(time-1.6)*2*Math.PI/orbitSeconds-Math.PI/4;
+    const side=Math.sin(angle),depth=Math.cos(angle);
+    const scale=.81+.21*depth;
+    const broadside=Math.abs(depth);
+    const width=scale*Math.sqrt(.065+.935*broadside*broadside);
+    const turn=Math.max(0,1-broadside/.36);
+    ctx.save();
+    ctx.globalCompositeOperation='source-over';
+    ctx.translate(240+208*side,164+14*depth);
+    ctx.rotate(-.046*side*depth);
+    ctx.scale(width*156/540,scale*156/540);
+    ctx.globalAlpha=Math.min(1,1+depth*.16,14*broadside);
+    if(depth<0)ctx.scale(-1,1);
+    ctx.drawImage(blimp,-270,-80,540,160);
+    if(depth<0){
+      // Reverse the hull, but restore the decal in its original reading order.
+      ctx.scale(-1,1);
+      ctx.drawImage(blimp,102,38,387,51,-219,-42,387,51);
+      ctx.drawImage(blimp,192,21,175,79,-129,-59,175,79);
+    }
+    if(turn>0){
+      // Round end view conceals the change of heading at the two turns.
+      ctx.globalAlpha=turn*(2-turn);
+      const cap=ctx.createRadialGradient(-48,-41,0,0,-5,74);
+      cap.addColorStop(0,'#558fff');cap.addColorStop(.44,'#123987');
+      cap.addColorStop(.8,'#081749');cap.addColorStop(1,'#04102c');
+      ctx.fillStyle=cap;
+      ctx.beginPath();ctx.ellipse(0,-9,253,67,0,0,Math.PI*2);ctx.fill();
+      const nose=depth*side*420;
+      ctx.fillStyle='#ffe274';ctx.fillRect(nose-10,-70,20,119);
+      if(side>0){
+        ctx.fillStyle='#e9a331';
+        ctx.fillRect(-12,-79,24,136);ctx.fillRect(-257,-10,514,5);
+      }
+      ctx.fillStyle='#e6a229';ctx.fillRect(-55,57,110,4);
+      ctx.fillStyle='#17213b';ctx.fillRect(-52,61,104,15);
+      ctx.fillStyle=side<0?'#fff4ce':'#ff6857';ctx.fillRect(-19,63,38,9);
+    }
+    ctx.restore();
+  }
   function draw(time){
     ctx.clearRect(0,0,480,360);
     ctx.globalCompositeOperation='lighter';
@@ -186,10 +232,11 @@
       ctx.globalAlpha=Math.sin(fall*Math.PI)*.8;
       ctx.fillRect(x,y,1.7*Math.cos(angle),2.7*Math.sin(angle));
     }
+    fly(time);
   }
   function tick(now){
     if(!previous || now-previous>=32){
-      if(previous)elapsed=(elapsed+Math.min(100,now-previous)/1000)%16;
+      if(previous)elapsed=(elapsed+Math.min(100,now-previous)/1000)%orbitSeconds;
       previous=now;draw(elapsed+1.6);
     }
     frameId=requestAnimationFrame(tick);

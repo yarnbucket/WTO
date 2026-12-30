@@ -19,22 +19,13 @@ body[data-theme="newyear"] .ny-scene{
     url('./wto-new-year-stadium.jpg') center bottom / 100% auto no-repeat;
 }
 .ny-sky{display:block;width:100%;height:100%}
+/* Still view for reduced motion. The moving version uses the sky's clock. */
 .ny-flight{
-  position:absolute; left:0; top:42.5%; width:32%; aspect-ratio:540/160;
-  background:url('./wto-goodyear-blimp.webp') center / contain no-repeat;
+  position:absolute; width:29%; height:auto; left:35.5%; top:42.5%;
   filter:drop-shadow(0 3px 3px #020614af);
-  transform:translateX(102%);
-}
-@keyframes wtoBlimpDrift{
-  0%{transform:translate3d(-110%,4%,0) rotate(-2deg)}
-  21%{transform:translate3d(2%,-4%,0) rotate(-1deg)}
-  41%{transform:translate3d(109%,3%,0) rotate(-2deg)}
-  62%{transform:translate3d(221%,-6%,0) rotate(-1deg)}
-  81%,100%{transform:translate3d(322%,4%,0) rotate(-2deg)}
 }
 @media(prefers-reduced-motion:no-preference){
-  body[data-theme="newyear"] .ny-flight{animation:wtoBlimpDrift 20s -4.4s linear infinite}
-  .ny-scene.ny-paused .ny-flight{animation-play-state:paused}
+  .ny-flight{display:none}
 }
 .ny-greeting{
   position:absolute; inset:4.3% 0 auto; display:flex; align-items:center; justify-content:center;
