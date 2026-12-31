@@ -1,0 +1,1176 @@
+{
+  "base_commit": "55c18a3d52b6e3c9aeb7c8561c740a996afbdac6",
+  "checked_at": "2026-12-31T17:04:21.956187+00:00",
+  "decision": "publish_verified_odds_and_opening_backfill; hold_dependent_predictions",
+  "records": [
+    {
+      "game_id": "2026-W17-BAL-CIN",
+      "favorite": "CIN",
+      "favorite_spread": -10.5,
+      "total": 51.5,
+      "away_spread": 10.5,
+      "home_spread": -10.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -106,
+      "home_spread_price": -113,
+      "over_price": -114,
+      "under_price": -105,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-DEN-NE",
+      "favorite": "DEN",
+      "favorite_spread": -2.5,
+      "total": 38.5,
+      "away_spread": -2.5,
+      "home_spread": 2.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -115,
+      "home_spread_price": -104,
+      "over_price": -119,
+      "under_price": -101,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-KC-LAC",
+      "favorite": "KC",
+      "favorite_spread": -7.5,
+      "total": 43.5,
+      "away_spread": -7.5,
+      "home_spread": 7.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -106,
+      "home_spread_price": -113,
+      "over_price": -110,
+      "under_price": -109,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-LAR-TB",
+      "favorite": "LAR",
+      "favorite_spread": -3.5,
+      "total": 40.5,
+      "away_spread": -3.5,
+      "home_spread": 3.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -117,
+      "home_spread_price": -103,
+      "over_price": -105,
+      "under_price": -115,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-WAS-JAX",
+      "favorite": "JAX",
+      "favorite_spread": -6.5,
+      "total": 43.5,
+      "away_spread": 6.5,
+      "home_spread": -6.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -109,
+      "home_spread_price": -110,
+      "over_price": -111,
+      "under_price": -108,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-BUF-MIA",
+      "favorite": "BUF",
+      "favorite_spread": -15.5,
+      "total": 43.5,
+      "away_spread": -15.5,
+      "home_spread": 15.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -113,
+      "home_spread_price": -106,
+      "over_price": -115,
+      "under_price": -104,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-IND-CLE",
+      "favorite": "CLE",
+      "favorite_spread": -6.5,
+      "total": 41.5,
+      "away_spread": 6.5,
+      "home_spread": -6.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -113,
+      "home_spread_price": -106,
+      "over_price": -110,
+      "under_price": -109,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-MIN-NYJ",
+      "favorite": "MIN",
+      "favorite_spread": -4.5,
+      "total": 38.5,
+      "away_spread": -4.5,
+      "home_spread": 4.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": 100,
+      "home_spread_price": -120,
+      "over_price": -106,
+      "under_price": -113,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-NO-ATL",
+      "favorite": "NO",
+      "favorite_spread": -2.5,
+      "total": 45.5,
+      "away_spread": -2.5,
+      "home_spread": 2.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -109,
+      "home_spread_price": -110,
+      "over_price": -106,
+      "under_price": -113,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-NYG-DAL",
+      "favorite": "DAL",
+      "favorite_spread": -3,
+      "total": 53.5,
+      "away_spread": 3,
+      "home_spread": -3,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -120,
+      "home_spread_price": 100,
+      "over_price": -107,
+      "under_price": -112,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-PIT-TEN",
+      "favorite": "PIT",
+      "favorite_spread": -2.5,
+      "total": 38.5,
+      "away_spread": -2.5,
+      "home_spread": 2.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -110,
+      "home_spread_price": -109,
+      "over_price": -106,
+      "under_price": -113,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-SEA-CAR",
+      "favorite": "SEA",
+      "favorite_spread": -3.5,
+      "total": 45.5,
+      "away_spread": -3.5,
+      "home_spread": 3.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -109,
+      "home_spread_price": -110,
+      "over_price": -109,
+      "under_price": -110,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-LV-ARI",
+      "favorite": "LV",
+      "favorite_spread": -5.5,
+      "total": 46.5,
+      "away_spread": -5.5,
+      "home_spread": 5.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -113,
+      "home_spread_price": -106,
+      "over_price": -115,
+      "under_price": -105,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-DET-CHI",
+      "favorite": "CHI",
+      "favorite_spread": -5.5,
+      "total": 49.5,
+      "away_spread": 5.5,
+      "home_spread": -5.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -106,
+      "home_spread_price": -113,
+      "over_price": -111,
+      "under_price": -108,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-PHI-SF",
+      "favorite": "SF",
+      "favorite_spread": -16.5,
+      "total": 41.5,
+      "away_spread": 16.5,
+      "home_spread": -16.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -106,
+      "home_spread_price": -114,
+      "over_price": -109,
+      "under_price": -110,
+      "unavailable_fields": []
+    },
+    {
+      "game_id": "2026-W17-HOU-GB",
+      "favorite": "GB",
+      "favorite_spread": -3.5,
+      "total": 41.5,
+      "away_spread": 3.5,
+      "home_spread": -3.5,
+      "provider": "DraftKings",
+      "captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "retrieved_at": "2026-12-31T17:04:21.956187+00:00",
+      "spread_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "total_captured_at": "2026-12-31T17:04:21.956187+00:00",
+      "provider_timestamp": null,
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "line_type": "market_snapshot",
+      "market_scope": "full_game",
+      "label": "Thursday checkpoint",
+      "source_field_note": "ESPN close-slot retrieved before kickoff represents current full-game quote, not a closing record. Native sportsbook quote time unavailable.",
+      "away_spread_price": -112,
+      "home_spread_price": -107,
+      "over_price": -105,
+      "under_price": -114,
+      "unavailable_fields": []
+    }
+  ],
+  "opening_coverage": {
+    "checked_at": "2026-12-31T17:04:21.956187+00:00",
+    "total": 272,
+    "complete": 255,
+    "unresolved": [
+      "2026-W16-NYG-DET",
+      "2026-W18-ATL-CAR",
+      "2026-W18-CHI-MIN",
+      "2026-W18-CLE-CIN",
+      "2026-W18-DAL-WAS",
+      "2026-W18-DET-GB",
+      "2026-W18-JAX-IND",
+      "2026-W18-LV-KC",
+      "2026-W18-LAC-DEN",
+      "2026-W18-MIA-NE",
+      "2026-W18-NYJ-BUF",
+      "2026-W18-PHI-NYG",
+      "2026-W18-PIT-BAL",
+      "2026-W18-SF-ARI",
+      "2026-W18-SEA-LAR",
+      "2026-W18-TB-NO",
+      "2026-W18-TEN-HOU"
+    ]
+  },
+  "opening_fields_added": 16,
+  "opening_source_evidence": [
+    {
+      "week": 16,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16",
+      "checked_at": "2026-12-31T17:04:59.274866+00:00",
+      "games": [
+        {
+          "id": "401873140",
+          "date": "2026-12-25T01:15Z",
+          "open": []
+        },
+        {
+          "id": "401873141",
+          "date": "2026-12-25T18:00Z",
+          "open": []
+        },
+        {
+          "id": "401873142",
+          "date": "2026-12-25T21:30Z",
+          "open": []
+        },
+        {
+          "id": "401873143",
+          "date": "2026-12-26T01:15Z",
+          "open": []
+        },
+        {
+          "id": "401873145",
+          "date": "2026-12-26T21:30Z",
+          "open": []
+        },
+        {
+          "id": "401873147",
+          "date": "2026-12-27T01:00Z",
+          "open": []
+        },
+        {
+          "id": "401873146",
+          "date": "2026-12-27T18:00Z",
+          "open": []
+        },
+        {
+          "id": "401873150",
+          "date": "2026-12-27T18:00Z",
+          "open": []
+        },
+        {
+          "id": "401873148",
+          "date": "2026-12-27T18:00Z",
+          "open": []
+        },
+        {
+          "id": "401873151",
+          "date": "2026-12-27T18:00Z",
+          "open": []
+        },
+        {
+          "id": "401873144",
+          "date": "2026-12-27T18:00Z",
+          "open": []
+        },
+        {
+          "id": "401873149",
+          "date": "2026-12-27T18:00Z",
+          "open": []
+        },
+        {
+          "id": "401873152",
+          "date": "2026-12-27T21:05Z",
+          "open": []
+        },
+        {
+          "id": "401873153",
+          "date": "2026-12-27T21:25Z",
+          "open": []
+        },
+        {
+          "id": "401873154",
+          "date": "2026-12-28T01:20Z",
+          "open": []
+        },
+        {
+          "id": "401873155",
+          "date": "2026-12-29T01:15Z",
+          "open": []
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17",
+      "checked_at": "2026-12-31T17:05:02.431974+00:00",
+      "games": [
+        {
+          "id": "401873156",
+          "date": "2027-01-01T01:15Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+1.5",
+                  "odds": "-105"
+                },
+                "home": {
+                  "line": "-1.5",
+                  "odds": "-115"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o51.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u51.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873160",
+          "date": "2027-01-02T21:30Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+3.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-3.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o48.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u48.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873158",
+          "date": "2027-01-03T01:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+1.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-1.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o45.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u45.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873164",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+1.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-1.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o44.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u44.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873162",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "-1.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "+1.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o43.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u43.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873165",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+4.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-4.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o49.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u49.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873166",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "-1.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "+1.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o42.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u42.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873161",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "-7.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "+7.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o48.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u48.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873163",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "-3.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "+3.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o40.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u40.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873159",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "-3.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "+3.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o48.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u48.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873167",
+          "date": "2027-01-03T18:00Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "-5.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "+5.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o42.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u42.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873168",
+          "date": "2027-01-03T21:05Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "-1.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "+1.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o42.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u42.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873169",
+          "date": "2027-01-03T21:25Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+1.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-1.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o49.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u49.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873170",
+          "date": "2027-01-03T21:25Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+1.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-1.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o45.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u45.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873157",
+          "date": "2027-01-04T01:20Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+2.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-2.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o43.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u43.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "401873171",
+          "date": "2027-01-05T01:15Z",
+          "open": [
+            {
+              "provider": "DraftKings",
+              "spread": {
+                "away": {
+                  "line": "+2.5",
+                  "odds": "-110"
+                },
+                "home": {
+                  "line": "-2.5",
+                  "odds": "-110"
+                }
+              },
+              "total": {
+                "over": {
+                  "line": "o42.5",
+                  "odds": "-110"
+                },
+                "under": {
+                  "line": "u42.5",
+                  "odds": "-110"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=18",
+      "checked_at": "2026-12-31T17:05:05.718880+00:00",
+      "games": [
+        {
+          "id": "401873181",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873174",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873179",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873176",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873177",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873178",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873185",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873173",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873180",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873186",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873182",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873184",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873175",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873172",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873183",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        },
+        {
+          "id": "401873187",
+          "date": "2027-01-10T05:00Z",
+          "open": []
+        }
+      ]
+    }
+  ],
+  "quarterback_evidence": {
+    "source_url": "https://www.nfl.com/injuries/",
+    "checked_at": "2026-12-31T17:04:44.600452+00:00",
+    "report_date": null,
+    "qb_rows": [
+      [
+        "Joe Burrow",
+        "QB",
+        "",
+        "Full Participation in Practice",
+        ""
+      ],
+      [
+        "Jayden Daniels",
+        "QB",
+        "",
+        "Full Participation in Practice",
+        ""
+      ],
+      [
+        "Justin Fields",
+        "QB",
+        "",
+        "Full Participation in Practice",
+        ""
+      ],
+      [
+        "Patrick Mahomes",
+        "QB",
+        "",
+        "Full Participation in Practice",
+        ""
+      ],
+      [
+        "Bryce Young",
+        "QB",
+        "",
+        "Full Participation in Practice",
+        ""
+      ],
+      [
+        "Geno Smith",
+        "QB",
+        "",
+        "Limited Participation in Practice",
+        ""
+      ],
+      [
+        "Matthew Stafford",
+        "QB",
+        "",
+        "Full Participation in Practice",
+        ""
+      ],
+      [
+        "J.J. McCarthy",
+        "QB",
+        "",
+        "Did Not Participate In Practice",
+        ""
+      ],
+      [
+        "Tyler Shough",
+        "QB",
+        "",
+        "Did Not Participate In Practice",
+        ""
+      ],
+      [
+        "Mason Rudolph",
+        "QB",
+        "",
+        "Did Not Participate In Practice",
+        ""
+      ],
+      [
+        "Kedon Slovis",
+        "QB",
+        "",
+        "Did Not Participate In Practice",
+        ""
+      ],
+      [
+        "Tommy DeVito",
+        "QB",
+        "",
+        "Limited Participation in Practice",
+        ""
+      ],
+      [
+        "Drake Maye",
+        "QB",
+        "",
+        "Did Not Participate In Practice",
+        ""
+      ]
+    ],
+    "note": "Aggregate individual report dates and team associations require validation; blank designation is not Active."
+  },
+  "checks_passed": [
+    "IDs teams and kickoff match source",
+    "all upcoming games covered using DraftKings only",
+    "spread signs and four side prices validated",
+    "prior market and opener snapshots preserved as exact prefixes",
+    "verified complete openers unchanged",
+    "weather roof results models personal picks untouched"
+  ],
+  "unresolved": [
+    "Week 17 has no archived independent projection set; no dependent WTO EX values can be refreshed from a saved projection.",
+    "QB aggregate report dates, injury descriptions and exact team scope need official team corroboration before new prediction revisions. Practice status is not final availability.",
+    "Unresolved opening markets retained in coverage worklist with source evidence."
+  ],
+  "retry": "Remaining dependent outputs require verification during the next existing update; no new run."
+}
